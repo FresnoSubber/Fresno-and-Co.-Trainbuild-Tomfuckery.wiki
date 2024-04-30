@@ -4,4 +4,4 @@
 * English Electric
 * [Morrison-Knudsen/MotivePower Inc.](https://github.com/FresnoSubber/Trainbuild-Tomfuckery/wiki/Morrison%E2%80%90Knudsen-MotivePower-Inc)
 * National Railway Equipment Co.
-* Railpower Technologies Corp.
+* [Railpower Technologies Corp.]
