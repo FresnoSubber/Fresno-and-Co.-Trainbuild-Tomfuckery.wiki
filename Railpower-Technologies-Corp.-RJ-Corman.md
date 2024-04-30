@@ -12,23 +12,23 @@ One thing that they DID have a problem though was the fact that the company was 
 📄 Denotes a “paper engine”: something that was designed and catalogued, but never built.
 
 ## Four Axles
-*RP7BD 📄
-*RP14BD
-*[[RP20BD]]
-*RS23BD
+* RP7BD 📄
+* RP14BD
+* [[RP20BD]]
+* RS23BD
 
 ## Six Axles
-*[[RP20CD]]
-*RP27CD 📄/RP28CD 
+* [[RP20CD]]
+* RP27CD 📄/RP28CD 
 
 ## Hybrids 
-*GGS2000D 
-*[[GG20B]]
-*GG10B
-*GK10B (My name’s not Shane kid)
+* GGS2000D 
+* [[GG20B]]
+* GG10B
+* GK10B (My name’s not Shane kid)
 
 ## HortonMotive (Oh god oh fuck)
 okay hear me out. imagine that RJ Corman never closed the operations in Erie, PA
 
-*RP40CD ⛔️
-*GG30C ⛔️
+* RP40CD ⛔️
+* GG30C ⛔️
