@@ -18,8 +18,10 @@
 * WAGR R/RA Classes
 
 ## North American market locomotives
-### Mainline
-* M195C ⛔
-* M303C ⛔
-* M342C ⛔
-* M376C ⛔
+### Mainline (1964 Series)
+* [M195C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/M195C) ⛔
+* [M303C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/M303C) ⛔
+
+### Mainline (1973 Series)
+* [ML202C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/ML202C) ⛔/[ML255C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/ML255C) ⛔
+* [ML342C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/ML342C) ⛔/[ML376C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/ML376C) ⛔
