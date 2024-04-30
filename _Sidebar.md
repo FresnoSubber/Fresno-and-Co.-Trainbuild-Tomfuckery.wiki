@@ -5,4 +5,5 @@
 * [Morrison-Knudsen/MotivePower Inc.](https://github.com/FresnoSubber/Trainbuild-Tomfuckery/wiki/Morrison%E2%80%90Knudsen-MotivePower-Inc)
 * National Railway Equipment Co.
 * [[Railpower Technologies Corp./RJ Corman]]
+(https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Railpower-Technolgies-Corp.-and-RJ-Corman)
 * Brookville Equipment Co.
