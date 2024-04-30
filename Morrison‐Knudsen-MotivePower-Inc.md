@@ -1,9 +1,9 @@
 ![](https://static.wikia.nocookie.net/locomotive/images/6/6d/Morrison-Knudsen_logo.jpg/) ![](https://static.wikia.nocookie.net/locomotive/images/a/a2/MK_Rail_logo.jpg/) ![](https://static.wikia.nocookie.net/locomotive/images/3/3b/MotivePower_Industires_logo.jpg/)
 
-<Insert M-K Rail/MotivePower history here>
+<Insert M-K Rail/MotivePower history here. And yes, that includes the bit where M-K had the license to build MLW products for the US market (MLW-US)>
 
 ## GE Rebuilds
-* TE70-4S
+* TE70-4S 🛠
 
 ## Homebrew locomotives
 * MK4000C ⛔
