@@ -39,6 +39,7 @@ As of 2024, none of the RP20BDs on Class Is are still serving them. Nowadays, sh
 |Transition Groups| 1|
 |Transition Shunts| 1|
 |Generator Transition| Yes|
+|Traction Control| ETC|
 |Dynamic Braking Mode| Electronic Blowers|
 |DB Max Current| 700 Amps|
 |DB Max Continuous Current| 700 Amps|
