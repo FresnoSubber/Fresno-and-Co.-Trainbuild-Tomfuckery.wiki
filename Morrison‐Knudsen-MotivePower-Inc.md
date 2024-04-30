@@ -6,7 +6,7 @@
 * AT26C-2M/AT26HC-2M/JT26C-2M (AN CLF/CLP/ALF Classes) 🛠
 
 ## GE Rebuilds
-* TE70-4S 🛠
+* [[TE70-4S]] 🛠
 
 ## 1990s Era Switchers
 * MK1200G
