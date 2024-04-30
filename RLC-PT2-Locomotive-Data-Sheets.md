@@ -5,7 +5,7 @@ Just like [the official RLC PT2 Wiki](https://github.com/MagnumMacKivler/RLCPT2/
 
 🛠 Rebuilt locomotive that is significant enough to warrant a wiki page (e.g. EMD SD70ACU or M-K TE70-4S).
 
-⛔ Locomotive is fictional/does not exist in reality (usually a WestAusMan skunkworks model).
+⛔ Locomotive is fictional/does not exist in reality (usually a WestAusMan skunkworks model or Fresno’s HortonMotive models).
 
 ⚠ Not verified or educated guess.
 
