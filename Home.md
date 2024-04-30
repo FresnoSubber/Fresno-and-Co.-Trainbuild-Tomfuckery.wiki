@@ -1,1 +1,1 @@
-Welcome to the Trainbuild Tomfuckery wiki! This is where WestAusMan will add his shitpost "skunkworks" locomotive configs.
+Welcome to the Trainbuild Tomfuckery wiki! This is where WestAusMan and FresnoSubber will add their locomotive configs, including WAM98’s shitpost "skunkworks" engines and Fresno’s future "HortonMotive" engines.
