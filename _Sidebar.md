@@ -5,7 +5,7 @@
 * [English Electric](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/English-Electric-Co-Ltd)
 * [Morrison-Knudsen/MotivePower Inc.](https://github.com/FresnoSubber/Trainbuild-Tomfuckery/wiki/Morrison%E2%80%90Knudsen-MotivePower-Inc)
 * National Railway Equipment Co.
-* [Progress Rail (Includes EMD)](https://github.com/FresnoSubber/Trainbuild-Tomfuckery/wiki/Electro%E2%80%90Motive-Diesel-(General-Motors-Electro%E2%80%90Motive-Division))
+* [Progress Rail (Includes EMD)](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Progress-Rail-(includes-EMD))
 * [[Railpower Technologies Corp./RJ Corman]]
 * Railserve
 * Wabtec (Includes GE)
