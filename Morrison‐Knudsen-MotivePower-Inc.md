@@ -5,9 +5,32 @@
 ## GE Rebuilds
 * TE70-4S 🛠
 
-## Homebrew locomotives
-* [MK4000C](https://github.com/FresnoSubber/Trainbuild-Tomfuckery/wiki/MK4000C) ⛔ 
+## 1990s Era Switchers
+* MK1200G
+* MK1500D (later MP1500D)
+* MK2000D (later MP2000D)
+
+## MKx000 Series
+* [MK4000C](https://github.com/FresnoSubber/Trainbuild-Tomfuckery/wiki/MK4000C) ⛔
 * [MK4000AC](https://github.com/FresnoSubber/Trainbuild-Tomfuckery/wiki/MK4000AC) ⛔
 * [MK5000C](https://github.com/MagnumMacKivler/RLCPT2/wiki/MK5000C)
 * [MK5000AC](https://github.com/FresnoSubber/Trainbuild-Tomfuckery/wiki/MK5000AC) 📄
 * [MK6000AC](https://github.com/FresnoSubber/Trainbuild-Tomfuckery/wiki/MK6000AC) 📄
+
+## MPXpress Series
+* MP32PH-Q
+* MP36PH-3S
+* MP36PH-3C
+* MP40PH-3C
+* MP54AC
+
+## MotivePower Products
+* HSP46
+* MP8AC-3 (R156)
+* MP14B (Genset)
+* MP20B-3
+* MP21B (Genset)
+* MP40C ⛔
+* MP45C ⛔
+* MP45AC ⛔
+* MP45AC-T4 ⛔
