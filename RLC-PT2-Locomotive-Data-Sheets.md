@@ -24,6 +24,6 @@ Brookville Equipment Company (BEC)
 
 National Railway Equipment Co. (NRE/NREC)
 
-[[Railpower Technologies Corp. (RPT)]]
+[[Railpower Technologies Corp./RJ Corman]] (RPT/RJC)
 
 Wabtec (GE)
