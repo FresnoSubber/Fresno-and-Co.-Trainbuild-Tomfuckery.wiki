@@ -40,9 +40,9 @@ Oddly, BNSF turned their Ex-CP Green Goat to a Hydrogen test bed, the HH20B. Itâ
 |Transition Shunts| 1|
 |Generator Transition| Yes|
 |Traction Control| ETC|
-|Dynamic Braking Mode| Electronic Blowers|
-|DB Max Current| 700 Amps|
-|DB Max Continuous Current| 700 Amps|
+|Dynamic Braking Mode| does it look like batteries can do dynamics yet|
+|DB Max Current| N/A|
+|DB Max Continuous Current| N/A|
 |Blended Braking| No|
 
 | Miscellaneous| -|
