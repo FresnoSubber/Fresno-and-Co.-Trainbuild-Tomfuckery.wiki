@@ -1,3 +1,5 @@
+![poggers rail](https://upload.wikimedia.org/wikipedia/commons/3/36/Logo_Progress_Rail.png)
+
 ## "Enhanced" locomotives
 * SD70ACe
 * SD70ACe-T4/SD70H/SD70J
