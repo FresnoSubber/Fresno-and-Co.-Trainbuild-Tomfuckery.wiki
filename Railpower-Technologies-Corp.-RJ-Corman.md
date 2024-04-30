@@ -39,6 +39,8 @@ GK10B (My name’s not Shane kid)
 
 # HortonMotive (Oh god oh fuck)
 
+okay hear me out. imagine that RJ Corman never closed the operations in Erie, PA
+
 RP40CD ⛔️
 
 GG30C ⛔️
