@@ -36,6 +36,7 @@ Similarly to their 4 axle counterparts and even rival engines, the gensets were 
 |Transition Groups| 1|
 |Transition Shunts| 1|
 |Generator Transition| Yes|
+|Traction Control| ETC|
 |Dynamic Braking Mode| Electronic Blowers|
 |DB Max Current| 700 Amps|
 |DB Max Continuous Current| 700 Amps|
