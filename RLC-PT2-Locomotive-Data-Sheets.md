@@ -10,7 +10,7 @@ Just like [the official RLC PT2 Wiki](https://github.com/MagnumMacKivler/RLCPT2/
 ⚠ Not verified or educated guess.
 
 ## Data sheets by manufacturer
-China Railway Rolling Stock Corp. (CRRC)
+[China Railway Rolling Stock Corp. (CRRC)](https://github.com/FresnoSubber/Trainbuild-Tomfuckery/wiki/China-Railway-Rolling-Stock-Corporation)
 
 English Electric (EE)
 
