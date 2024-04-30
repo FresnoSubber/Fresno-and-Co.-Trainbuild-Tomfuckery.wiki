@@ -15,6 +15,8 @@ Just like [the official RLC PT2 Wiki](https://github.com/MagnumMacKivler/RLCPT2/
 
 Brookville Equipment Company (BEC)
 
+CalNev Locomotion ⛔ (This whole company is just something I made up lol - Fresno)
+
 [China Railway Rolling Stock Corp. (CRRC)](https://github.com/FresnoSubber/Trainbuild-Tomfuckery/wiki/China-Railway-Rolling-Stock-Corporation)
 
 [Electro-Motive Corporation (EMC) / Electro-Motive Division (EMD) / General Motors Diesel Division (GMDD) / Electro-Motive Diesel (EMD)](https://github.com/FresnoSubber/Trainbuild-Tomfuckery/wiki/Electro%E2%80%90Motive-Diesel-(General-Motors-Electro%E2%80%90Motive-Division))
