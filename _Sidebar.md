@@ -1,5 +1,5 @@
 [Data Sheets](https://github.com/FresnoSubber/Trainbuild-Tomfuckery/wiki/RLC-PT2-Locomotive-Data-Sheets)
-* Brandt
+* [[Brandt]]
 * Brookville Equipment Co.
 * [CRRC (includes CNR and CSR)](https://github.com/FresnoSubber/Trainbuild-Tomfuckery/wiki/China-Railway-Rolling-Stock-Corporation)
 * [English Electric](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/English-Electric-Co-Ltd)
