@@ -14,7 +14,7 @@ Just like [the official RLC PT2 Wiki](https://github.com/MagnumMacKivler/RLCPT2/
 
 [Electro-Motive Corporation (EMC) / Electro-Motive Division (EMD) / General Motors Diesel Division (GMDD) / Electro-Motive Diesel (EMD)](https://github.com/FresnoSubber/Trainbuild-Tomfuckery/wiki/Electro%E2%80%90Motive-Diesel-(General-Motors-Electro%E2%80%90Motive-Division))
 
-English Electric (EE)
+[English Electric Co Ltd (EE)](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/The-English-Electric-Co-Ltd)
 
 [Morrison-Knudsen (M-K) / MotivePower Inc. (MPI)](https://github.com/FresnoSubber/Trainbuild-Tomfuckery/wiki/Morrison%E2%80%90Knudsen-MotivePower-Inc)
 
