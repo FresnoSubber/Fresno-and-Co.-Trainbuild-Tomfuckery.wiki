@@ -1,0 +1,13 @@
+![](https://static.wikia.nocookie.net/locomotive/images/6/6d/Morrison-Knudsen_logo.jpg/) ![](https://static.wikia.nocookie.net/locomotive/images/a/a2/MK_Rail_logo.jpg/) ![](https://static.wikia.nocookie.net/locomotive/images/3/3b/MotivePower_Industires_logo.jpg/)
+
+<Insert M-K Rail/MotivePower history here>
+
+## GE Rebuilds
+* TE70-4S
+
+## Homebrew locomotives
+* MK4000C ⛔
+* MK4000AC ⛔
+* [MK5000C](https://github.com/MagnumMacKivler/RLCPT2/wiki/MK5000C)
+* MK5000AC 📄
+* MK6000AC 📄
