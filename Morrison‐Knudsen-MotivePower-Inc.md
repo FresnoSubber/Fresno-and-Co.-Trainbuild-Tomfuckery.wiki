@@ -29,6 +29,8 @@
 * MP14B (Genset)
 * MP20B-3
 * MP21B (Genset)
+* MP27CN
+* MP33C/MP33CN
 * MP40C ⛔
 * MP45C ⛔
 * MP45AC ⛔
