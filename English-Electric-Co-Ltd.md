@@ -9,6 +9,7 @@
 ## The English Electric Co of Australia
 * QR 1300 Class
 * QR 2350/2370 Classes
+* SAR 350 Class
 * SAR 500 Class
 * SAR 800 Class
 * SAR 900 Class
