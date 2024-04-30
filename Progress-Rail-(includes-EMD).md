@@ -1,5 +1,8 @@
 ![poggers rail](https://upload.wikimedia.org/wikipedia/commons/3/36/Logo_Progress_Rail.png)
 
+
+the fuckheads ruin everything they touch. makes hamilton and turner roll in their graves after all EMD has become
+
 ## "Enhanced" locomotives
 * SD70ACe
 * SD70ACe-T4/SD70H/SD70J
