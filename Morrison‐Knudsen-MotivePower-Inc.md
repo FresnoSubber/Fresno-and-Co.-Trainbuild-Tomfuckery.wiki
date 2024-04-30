@@ -2,6 +2,9 @@
 
 <Insert M-K Rail/MotivePower history here. And yes, that includes the bit where M-K had the license to build MLW products for the US market (MLW-US)>
 
+## EMD Rebuilds
+* AT26C-2M/AT26HC-2M/JT26C-2M (AN CLF/CLP/ALF Classes) 🛠
+
 ## GE Rebuilds
 * TE70-4S 🛠
 
