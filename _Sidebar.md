@@ -6,3 +6,6 @@
 * National Railway Equipment Co.
 * [[Railpower Technologies Corp./RJ Corman]]
 * Brookville Equipment Co.
+* Progress Rail (ew)
+* Railserve
+* Brandt
