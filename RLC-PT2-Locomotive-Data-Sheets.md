@@ -13,7 +13,7 @@ Just like [the official RLC PT2 Wiki](https://github.com/MagnumMacKivler/RLCPT2/
 
 [[Brandt]]
 
-Brookville Equipment Company (BEC)
+[[Brookville Equipment Co.]] (BEC)
 
 CalNev Locomotion ⛔ (This whole company is just something I made up lol - Fresno)
 
