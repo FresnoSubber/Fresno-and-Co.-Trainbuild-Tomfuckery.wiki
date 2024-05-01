@@ -1,4 +1,5 @@
 ![](https://lh3.googleusercontent.com/proxy/g-Teasgh6jJI8HaXSTNOeJu7l3FQnlmOcfDd-4HoU6fn6MKs099yGiArVjqDmHaoOhIDzhsG78CUo3RIEU33yb38wgKoImEFxQ)
+
 _BNSF was weird with these things lol. This was just a BNSF thing only. Freshly converted from a GP7u, this unit is bound for BNSF’s North Yard. Photo Credit: Doug Mackenzie_
 
 The whole point of Railpower was to revolutionize rail transport with the concept of Hybrid locomotives using a diesel generator and a battery bank. They were one of, if not, the first North American locomotive manufacturers to do this, starting with the GGS2000D, which could be considered the predecessor to the GG20B. Only difference was that the long hood was made higher for a taller generator and more batteries, and, of course, the cab (which BNSF opted not to have them lol!!!! funny!!!!).
