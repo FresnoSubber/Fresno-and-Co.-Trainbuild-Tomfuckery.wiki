@@ -19,13 +19,13 @@ Just like [the official RLC PT2 Wiki](https://github.com/MagnumMacKivler/RLCPT2/
 
 [China Railway Rolling Stock Corp. (CRRC)](https://github.com/FresnoSubber/Trainbuild-Tomfuckery/wiki/China-Railway-Rolling-Stock-Corporation)
 
-[Electro-Motive Corporation (EMC) / Electro-Motive Division (EMD) / General Motors Diesel Division (GMDD) / Electro-Motive Diesel (EMD)](https://github.com/FresnoSubber/Trainbuild-Tomfuckery/wiki/Electro%E2%80%90Motive-Diesel-(General-Motors-Electro%E2%80%90Motive-Division))
-
 [English Electric Co Ltd (EE)](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/English-Electric-Co-Ltd)
 
 [Morrison-Knudsen (M-K) / MotivePower Inc. (MPI)](https://github.com/FresnoSubber/Trainbuild-Tomfuckery/wiki/Morrison%E2%80%90Knudsen-MotivePower-Inc)
 
 National Railway Equipment Co. (NRE/NREC)
+
+[Progress Rail (includes EMD, derivatives and license holders)](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Progress-Rail-(includes-EMD))
 
 [[Railpower Technologies Corp./RJ Corman]] (RPT/RJC)
 
