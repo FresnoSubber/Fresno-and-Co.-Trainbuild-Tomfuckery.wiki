@@ -4,7 +4,7 @@
 * [CRRC (includes CNR and CSR)](https://github.com/FresnoSubber/Trainbuild-Tomfuckery/wiki/China-Railway-Rolling-Stock-Corporation)
 * [[CalNev Locomotion]]
 * [English Electric](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/English-Electric-Co-Ltd)
-* Knoxville Locomotive Works
+* [[Knoxville Locomotive Works]]
 * [Morrison-Knudsen/MotivePower Inc.](https://github.com/FresnoSubber/Trainbuild-Tomfuckery/wiki/Morrison%E2%80%90Knudsen-MotivePower-Inc)
 * National Railway Equipment Co.
 * [Progress Rail (Includes EMD)](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Progress-Rail-(includes-EMD))
