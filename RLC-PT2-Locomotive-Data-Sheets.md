@@ -15,7 +15,7 @@ Just like [the official RLC PT2 Wiki](https://github.com/MagnumMacKivler/RLCPT2/
 
 [[Brookville Equipment Co.]] (BEC)
 
-CalNev Locomotion ⛔ (This whole company is just something I made up lol - Fresno)
+[[CalNev Locomotion]] ⛔ (This whole company is just something I made up lol - Fresno)
 
 [China Railway Rolling Stock Corp. (CRRC)](https://github.com/FresnoSubber/Trainbuild-Tomfuckery/wiki/China-Railway-Rolling-Stock-Corporation)
 
