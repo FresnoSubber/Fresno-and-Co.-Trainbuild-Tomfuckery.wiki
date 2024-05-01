@@ -26,7 +26,7 @@ Today, contrary to what sources say, 2101 is found mostly at the Port of Stockto
 | Max TM Current  | 1500 Amps |
 | Max Continuous TM Current | 1050 Amps |
 | Traction Motor Type | DC |
-|Adhesion| 25% (6)|
+|Adhesion| 25%|
 |Transition Mode| Automatic with no Selector|
 |Transition Groups| 1|
 |Transition Shunts| 1|
