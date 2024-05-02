@@ -13,7 +13,7 @@ One thing that they DID have a problem though was the fact that the company was 
 
 ## Four Axles
 * RP7BD 📄
-* RP14BD
+* [[RP14BD]]
 * [[RP20BD]]
 * RS23BD
 
@@ -30,5 +30,5 @@ One thing that they DID have a problem though was the fact that the company was 
 ## HortonMotive (Oh god oh fuck)
 okay hear me out. imagine that RJ Corman never closed the operations in Erie, PA
 
-* RP40CD ⛔️
+* RP40DD ⛔️
 * GG30C ⛔️
