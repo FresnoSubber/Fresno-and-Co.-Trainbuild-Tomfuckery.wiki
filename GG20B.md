@@ -1,6 +1,6 @@
-![](https://lh3.googleusercontent.com/proxy/g-Teasgh6jJI8HaXSTNOeJu7l3FQnlmOcfDd-4HoU6fn6MKs099yGiArVjqDmHaoOhIDzhsG78CUo3RIEU33yb38wgKoImEFxQ)
+![](https://static.wikia.nocookie.net/locomotive/images/e/e1/1886.1138590000.jpg/revision/latest?cb=20170410205625)
 
-_BNSF was weird with these things lol. This was just a BNSF thing only. Freshly converted from a GP7u, this unit is bound for BNSF’s North Yard. Photo Credit: Doug Mackenzie_
+_BNSF was weird with these things lol. This was just a BNSF thing only. Freshly converted from a GP7u, this unit is bound for BNSF’s North Yard. Photo Credit: David Hawkins_
 
 The whole point of Railpower was to revolutionize rail transport with the concept of Hybrid locomotives using a diesel generator and a battery bank. They were one of, if not, the first North American locomotive manufacturers to do this, starting with the GGS2000D, which could be considered the predecessor to the GG20B. Only difference was that the long hood was made higher for a taller generator and more batteries, and, of course, the cab (which BNSF opted not to have them lol!!!! funny!!!!).
 
@@ -13,6 +13,11 @@ UP ditched theirs during the mid-2010s, BNSF and KCS converted theirs to RP14BDs
 Of course though this wasn’t it, as GE and later Progess Rail, and even Union Pacific again in 2024, would experiment with this. _knowing Progress Rail, they’re gonna kill hybrid technology like how they killed the Genset trend. Fuck Progress Rail._
 
 Oddly, BNSF turned their Ex-CP Green Goat to a Hydrogen test bed, the HH20B. It’s preserved at the Oklahoma Railway Museum in Oklahoma City, having been so since mid-2023, not only marking the first Hydrogen Fuel Cell Locomotive preserved, but also, so far, the only Railpower locomotive preserved.
+
+
+![](https://i.pinimg.com/736x/dd/e3/69/dde36973edc3e9c5f32b6581b70e6e79.jpg)
+
+_The BNSF Hydrogen test unit. Photo Credit: Nathan Zachman_
 
 # Technical Specifications 
 
