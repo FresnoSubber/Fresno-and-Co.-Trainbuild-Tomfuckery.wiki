@@ -9,6 +9,8 @@ Not like they had a problem with diesel however. In fact, most of their products
 
 One thing that they DID have a problem though was the fact that the company was about to get swallowed by R.J. Corman and shat out as a subsidiary, in which they did in 2009 after they went bankrupt. Despite this, production continued in the plant at Erie, Pennsylvania, and the designs were even revised a bit. However, of course, as we know, the Genset was mainly a gimmick, and after R.J. Corman caught wind of this in 2020, Railpower was shut down, as was the production in Erie.
 
+If you want to know what to use for these guys, follow this link [[here]]
+
 📄 Denotes a “paper engine”: something that was designed and catalogued, but never built.
 
 ## Four Axles
