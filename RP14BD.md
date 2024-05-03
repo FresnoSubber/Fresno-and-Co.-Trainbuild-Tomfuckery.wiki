@@ -57,7 +57,7 @@ Today, BNSF made sure those things never saw the light of day ever again, NS 212
 |TM Overload Protection| No|
 |Start Mode| Fully Automatic Start|
 |Air Brake Schedule| 26-L|
-|Compressor CFM| 357 (Gardner Denver WBO @ 2100 RPM)(6) ⚠️|
+|Compressor CFM| 159 (Atlas GAR37 @ 2750 RPM|
 |Main Air Reservoir| 33.8 Cubic Feet ⚠️|
 
 Notes:
@@ -72,6 +72,6 @@ Notes:
 
 (5): Look up the traction motor crap of those two too.
 
-(6): If Cummins Prime Mover, then 306 CFM @ 1800 RPM
+
 
 
