@@ -46,5 +46,5 @@ Today, contrary to what sources say, 2101 is found mostly at the Port of Stockto
 |TM Overload Protection| No|
 |Start Mode| Fully Automatic Start|
 |Air Brake Schedule| 26-L|
-|Compressor CFM| 159 (Atlas GAR37 @ 2750 RPM|
+|Compressor CFM| 159 (Atlas GAR37 @ 2750 RPM)|
 |Main Air Reservoir| 33.8 Cubic Feet ⚠️|
