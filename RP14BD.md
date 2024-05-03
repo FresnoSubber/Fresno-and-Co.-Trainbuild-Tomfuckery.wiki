@@ -57,7 +57,7 @@ Today, BNSF made sure those things never saw the light of day ever again, NS 212
 |TM Overload Protection| No|
 |Start Mode| Fully Automatic Start|
 |Air Brake Schedule| 26-L|
-|Compressor CFM| 159 (Atlas GAR37 @ 2750 RPM|
+|Compressor CFM| 159 (Atlas GAR37 @ 2750 RPM)|
 |Main Air Reservoir| 33.8 Cubic Feet ⚠️|
 
 Notes:
