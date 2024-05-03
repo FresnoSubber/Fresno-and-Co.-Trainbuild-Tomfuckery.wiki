@@ -55,7 +55,7 @@ Oddly, BNSF turned their Ex-CP Green Goat to a Hydrogen test bed, the HH20B. It�
 |TM Overload Protection| No|
 |Start Mode| Fully Automatic Start|
 |Air Brake Schedule| 26-L|
-|Compressor CFM| 306 CFM (Gardner Denver WBO @ 1800 RPM) ⚠️|
+|Compressor CFM| 159 (Atlas GAR37 @ 2750 RPM)|
 |Main Air Reservoir| 35 Cubic Feet ⚠️|
 
 Notes:
