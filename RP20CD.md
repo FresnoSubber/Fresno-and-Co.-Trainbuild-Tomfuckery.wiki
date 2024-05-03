@@ -15,7 +15,7 @@ Similarly to their 4 axle counterparts and even rival engines, the gensets were 
 
 | General Info  |-|
 | ------------- | ------------- |
-| Prime Mover  | Duetz TCD2015V08 x3 (1)|
+| Prime Mover  | Deutz TCD2015V08 x3 (1)|
 | Horsepower  | 2001 (2)|
 | Truck Type  | EMD HTC |
 | Axles | 6|
@@ -51,7 +51,7 @@ Similarly to their 4 axle counterparts and even rival engines, the gensets were 
 |TM Overload Protection| No|
 |Start Mode| Fully Automatic Start|
 |Air Brake Schedule| 26-L|
-|Compressor CFM| 357 (Gardner Denver WBO @ 2100 RPM)(3) ⚠️|
+|Compressor CFM| 159 (Atlas GAR37 @ 2750 RPM|
 |Main Air Reservoir| 35 Cubic Feet ⚠️|
 
 Notes:
@@ -60,4 +60,3 @@ Notes:
 
 (2): If the above applies to what you’re doing, the horsepower would be increased to 2100 Horsepower, as the QSK19s are rated for 700 HP each.
 
-(3): If Cummins Prime Mover, then 306 CFM @ 1800 RPM
