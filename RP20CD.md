@@ -51,7 +51,7 @@ Similarly to their 4 axle counterparts and even rival engines, the gensets were 
 |TM Overload Protection| No|
 |Start Mode| Fully Automatic Start|
 |Air Brake Schedule| 26-L|
-|Compressor CFM| 159 (Atlas GAR37 @ 2750 RPM|
+|Compressor CFM| 159 (Atlas GAR37 @ 2750 RPM)|
 |Main Air Reservoir| 35 Cubic Feet ⚠️|
 
 Notes:
