@@ -54,7 +54,7 @@ As of 2024, none of the RP20BDs on Class Is are still serving them. Nowadays, sh
 |TM Overload Protection| No|
 |Start Mode| Fully Automatic Start|
 |Air Brake Schedule| 26-L|
-|Compressor CFM| 357 (Gardner Denver WBO @ 2100 RPM)(7) ⚠️|
+|Compressor CFM| 159 (Atlas GAR37 @ 2750 RPM|
 |Main Air Reservoir| 35 Cubic Feet ⚠️|
 
 Notes:
@@ -71,6 +71,6 @@ Notes:
 
 (6): Adhesion is 33.5% for the FB-2.
 
-(7): If Cummins Prime Mover, then 306 CFM @ 1800 RPM
+
 
 
