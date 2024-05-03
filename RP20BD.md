@@ -18,7 +18,7 @@ As of 2024, none of the RP20BDs on Class Is are still serving them. Nowadays, sh
 
 | General Info  |-|
 | ------------- | ------------- |
-| Prime Mover  | Duetz TCD2015V08 x3 (1)|
+| Prime Mover  | Deutz TCD2015V08 x3 (1)|
 | Horsepower  | 2001 (2)|
 | Truck Type  | Blomberg B (3)|
 | Axles | 4 |
