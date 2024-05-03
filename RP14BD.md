@@ -21,7 +21,7 @@ Today, BNSF made sure those things never saw the light of day ever again, NS 212
 
 | General Info  |-|
 | ------------- | ------------- |
-| Prime Mover  | Duetz TCD2015V08 x2 (1)|
+| Prime Mover  | Deutz TCD2015V08 x2 (1)|
 | Horsepower  | 1334 (2)|
 | Truck Type  | AAR Type A (3)|
 | Axles | 4 |
