@@ -8,5 +8,6 @@ Insert BREL history here
 * Class 58 (Standard Export Locomotive)
 
 ## Export
-* idfk yet ⛔
-* idfk yet part 2 electric boogaloo ⛔
+* [Standard Export Locomotive before it was cool](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Standard-Export-Locomotive-before-it-was-cool) ⛔
+* [Standard Export Locomotive part 2 electric boogaloo](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Standard-Export-Locomotive-part-2-electric-boogaloo) ⛔
+* [Standard Export Locomotive on steroids](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Standard-Export-Locomotive-on-steroids) ⛔
