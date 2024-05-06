@@ -1,3 +1,7 @@
+![EE](https://upload.wikimedia.org/wikipedia/en/8/8c/English_Electric.png)
+
+Insert EE rail history here
+
 ## British Railways
 * Class 20 (EE Type 1)
 * Class 23 (EE Type 2)
