@@ -1,6 +1,5 @@
 ![poggers rail](https://upload.wikimedia.org/wikipedia/commons/3/36/Logo_Progress_Rail.png)
 
-
 the fuckheads ruin everything they touch. makes hamilton and turner roll in their graves after all EMD has become
 
 ## "Enhanced" locomotives
@@ -15,3 +14,8 @@ the fuckheads ruin everything they touch. makes hamilton and turner roll in thei
 * PR22B
 * PR30C
 * PR43C (why we can’t have nice things)
+
+## Rebuilds
+* SD70ACU
+* SD80ACU
+* GBRf Class 69 (EMD JT42CMR)
