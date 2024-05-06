@@ -16,6 +16,6 @@ the fuckheads ruin everything they touch. makes hamilton and turner roll in thei
 * PR43C (why we can’t have nice things)
 
 ## Rebuilds
-* SD70ACU
+* SD70ACU 🛠
 * SD80ACU 📄
-* GBRf Class 69 (EMD JT42CMR)
+* GBRf Class 69 🛠 (EMD JT42CMR)
