@@ -1,5 +1,6 @@
 [Data Sheets](https://github.com/FresnoSubber/Trainbuild-Tomfuckery/wiki/RLC-PT2-Locomotive-Data-Sheets)
 * [[Brandt]]
+* [British Rail Engineering Limited](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/British-Rail-Engineering-Limited)
 * [[Brookville Equipment Co.]]
 * [CRRC (includes CNR and CSR)](https://github.com/FresnoSubber/Trainbuild-Tomfuckery/wiki/China-Railway-Rolling-Stock-Corporation)
 * [[CalNev Locomotion]]
