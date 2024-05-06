@@ -17,5 +17,5 @@ the fuckheads ruin everything they touch. makes hamilton and turner roll in thei
 
 ## Rebuilds
 * SD70ACU
-* SD80ACU
+* SD80ACU 📄
 * GBRf Class 69 (EMD JT42CMR)
