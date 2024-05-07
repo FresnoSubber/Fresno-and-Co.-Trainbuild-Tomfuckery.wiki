@@ -38,7 +38,7 @@ Basically a North American market loco with British Class 56 guts - June 1976-No
 | TM Overload Protection | No ⚠ |
 | Starter Mode | Latched Prime, Manual Start |
 | Air Brake Schedule | 26L |
-| Compressor CFM | 191.25cfm ([WABCo 3CDC](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 850rpm) |
+| Compressor CFM | 202.5cfm ([WABCo 3CDC](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 900rpm) |
 | Main Reservoir Volume | 32.4cu-ft ⚠ |
 ***
 ### Notes
