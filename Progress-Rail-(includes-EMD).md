@@ -3,7 +3,7 @@
 the fuckheads ruin everything they touch. makes hamilton and turner roll in their graves after all EMD has become
 
 ## "Enhanced" locomotives
-* SD70ACe
+* [SD70ACe](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/SD70ACe)
 * SD70ACe-T4/SD70H/SD70J
 
 ## Clyde Engineering
