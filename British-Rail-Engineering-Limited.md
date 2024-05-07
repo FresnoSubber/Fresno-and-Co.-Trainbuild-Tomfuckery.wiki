@@ -9,5 +9,6 @@ Insert BREL history here
 
 ## Export
 * [Standard Export Locomotive before it was cool](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Standard-Export-Locomotive-before-it-was-cool) ⛔
+* [Standard Export Locomotive before it was cool but on steroids](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Standard-Export-Locomotive-before-it-was-cool-but-on-steroids) ⛔
 * [Standard Export Locomotive part 2 electric boogaloo](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Standard-Export-Locomotive-part-2-electric-boogaloo) ⛔
 * [Standard Export Locomotive on steroids](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Standard-Export-Locomotive-on-steroids) ⛔
