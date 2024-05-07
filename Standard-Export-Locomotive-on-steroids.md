@@ -20,9 +20,9 @@ Basically a North American market loco with British Class 58 guts, except the en
 | Traction Motor Type | DC (BT TM73-62) |
 | Factor Of Adhesion | 25% |
 | Transition Mode | Automatic, no Selector |
-| Transition Groups | 2, 1 ⚠ |
-| Transition Shunts | 1, 1 ⚠ |
-| Alternator Transition | No ⚠ |
+| Transition Groups | 2, 1 |
+| Transition Shunts | 1, 1 |
+| Alternator Transition | No |
 | Traction Control | APR + Sand |
 | Dynamic Braking (DB) Mode (if used) | Electrical Blowers |
 | DB Max Current | 700A ⚠ |
