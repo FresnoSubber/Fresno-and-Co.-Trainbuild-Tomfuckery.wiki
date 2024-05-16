@@ -8,7 +8,10 @@ Insert BREL history here
 * Class 58 (Standard Export Locomotive)
 
 ## Export
-* [Standard Export Locomotive before it was cool](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Standard-Export-Locomotive-before-it-was-cool) ⛔
-* [Standard Export Locomotive before it was cool but on steroids](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Standard-Export-Locomotive-before-it-was-cool-but-on-steroids) ⛔
-* [Standard Export Locomotive part 2 electric boogaloo](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Standard-Export-Locomotive-part-2-electric-boogaloo) ⛔
-* [Standard Export Locomotive on steroids](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Standard-Export-Locomotive-on-steroids) ⛔
+### 2nd Generation
+* D22BF ⛔/D32BF ⛔/D35BF ⛔
+* [D22CF](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/D22CF) ⛔/[D32CF](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/D32CF) ⛔/[D35CF](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/D35CF) ⛔
+
+### 3rd Generation
+* D33BF ⛔/D40BF ⛔
+* [D33CF](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/D33CF) ⛔/[D40CF](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/D40CF) ⛔
