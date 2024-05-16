@@ -20,7 +20,7 @@ NO ALEC NO STOP WHAT ARE YOU DOING-
 | Max TM Current  | 1500 Amps |
 | Max Continuous TM Current | 1050 Amps |
 | Traction Motor Type | DC |
-|Adhesion| 27% |
+|Adhesion| 25% |
 |Transition Mode| Automatic with no Selector|
 |Transition Groups| 1|
 |Transition Shunts| 1|
