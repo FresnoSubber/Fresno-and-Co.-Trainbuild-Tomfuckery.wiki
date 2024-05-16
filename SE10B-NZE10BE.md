@@ -1,7 +1,7 @@
 
 ![](http://www.trainweb.org/rosters/images/omlx1050ste.jpg)
 
-_Omnitrax 1050 on the Stockton Terminal & Eastern Railroad. The unit here is undergoing inspections at the STE’s facility in Stockton. Photo Credit: Jeff Black_
+_Omnitrax 1050 on the Stockton Terminal & Eastern Railroad. The unit here is undergoing inspections at the STE’s facility in Stockton, shortly after its arrival in 2019. This is now ST&E’s main unit, replacing an ex-RDG SW1200. When 1050 is down, the ST&E calls in its "Lucky 7s" MP15 to deal with it. Photo Credit: Jeff Black_
 
 The SE10B, nowadays known as the NZE10BE (there is no difference between the two), is the Knoxville Locomotive Work’s answer of a light-duty switcher. 
 
