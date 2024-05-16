@@ -32,5 +32,5 @@ If you want to know what to use for these guys, follow this link [[here]]
 ## HortonMotive (Oh god oh fuck)
 okay hear me out. imagine that RJ Corman never closed the operations in Erie, PA
 
-* RP40DD ⛔️
+* [[RP40DD]] ⛔️
 * GG30C ⛔️
