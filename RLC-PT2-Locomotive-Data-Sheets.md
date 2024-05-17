@@ -25,7 +25,7 @@ Just like [the official RLC PT2 Wiki](https://github.com/MagnumMacKivler/RLCPT2/
 
 National Railway Equipment Co. (NRE/NREC)
 
-Nippon Sharyo
+[[Nippon Sharyo, Ltd.]]
 
 [Progress Rail (includes EMD, derivatives and license holders)](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Progress-Rail-(includes-EMD))
 
