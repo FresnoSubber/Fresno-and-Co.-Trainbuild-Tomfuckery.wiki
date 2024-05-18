@@ -7,7 +7,7 @@ hi there, would you like to sign my petition?
 
 ## Diesel Multiple Units (There’s only one)
 
-* DMU (There is no name)
+* [[DMU]] (There is no name)
 
 ## Is it Electric?
 
