@@ -27,7 +27,7 @@ Interestingly, the units were also designed in mind to be easily converted to El
 |Transition Mode| Automatic with no Selector|
 |Generator Transition| No|
 |Traction Control| ETC|
-|Dynamic Braking Mode| Electronic Blowers|
+|Dynamic Braking Mode| nuh uh|
 |DB Max Current| N/A|
 |DB Max Continuous Current| N/A|
 |Blended Braking| No|
