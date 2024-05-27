@@ -7,7 +7,7 @@ hi there, would you like to sign my petition?
 
 ## Diesel Multiple Units (There’s only one)
 
-* [[DMU]] (There is no name)
+* [[FRA DMU]] (There is no name)(https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Nippon-Sharyo-FRA-DMU)
 
 ## Is it Electric?
 
