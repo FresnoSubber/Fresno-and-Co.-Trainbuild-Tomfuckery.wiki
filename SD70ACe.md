@@ -10,7 +10,7 @@ _SD70ACe demonstrator EMDX 1201 stands still with NS 055 at Huntingburg, IN on O
 | Truck Type | EMD HTSC-2 (2) |
 | Axles | 6 |
 | Traction Motors | 6 |
-| Minimum Weight | 420,000lbs ⚠ |
+| Minimum Weight | 408,000lbs |
 | Maximum Weight | 432,000lbs |
 | Model Base Speed | 70mph |
 | Top Speed | 70mph |
