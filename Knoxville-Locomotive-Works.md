@@ -7,7 +7,7 @@ The Knoxville Locomotive Works is in… well… Knoxville, Tennessee. It was for
 
 ## MTU
 * [[SE10B/NZE10BE]]
-* SE15B/NZE15BE
+* [[SE15B/NZE15BE]]
 * SE24B/NZE24BE
 * SE32C/NZE32CE
 
