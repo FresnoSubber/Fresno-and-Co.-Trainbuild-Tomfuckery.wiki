@@ -30,9 +30,9 @@ The SE15B, later the NZE15B, is Knoxville’s response for a heavy duty switcher
 |Transition Shunts| 1|
 |Generator Transition| Yes|
 |Traction Control| ETC|
-|Dynamic Braking Mode| nope.avi|
-|DB Max Current| N/A|
-|DB Max Continuous Current| N/A|
+|Dynamic Braking Mode| Electronic Blowers|
+|DB Max Current| 700 Amps|
+|DB Max Continuous Current| 700 Amps|
 |Blended Braking| No|
 
 | Miscellaneous| -|
