@@ -26,14 +26,14 @@ The RP7BD is a weird one. Out of all of Railpower’s products, it was this one 
 |Transition Shunts| 1|
 |Generator Transition| Yes|
 |Traction Control| ETC|
-|Dynamic Braking Mode| I don’t think any of them had them|
+|Dynamic Braking Mode| yes not|
 |DB Max Current| N/A|
 |DB Max Continuous Current| N/A|
 |Blended Braking| No|
 
 | Miscellaneous| -|
 | ------------- | ------------- |
-|Head-End Power (HEP)| not unless you want to half your horsepower|
+|Head-End Power (HEP)| god GOD no|
 |HEP Power Consumption| N/A|
 |HEP Standby/Run Mode| N/A|
 |Load Ramp Speed| 5 Amps/Tick ⚠️|
