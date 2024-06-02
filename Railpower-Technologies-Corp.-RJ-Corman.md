@@ -14,7 +14,7 @@ If you want to know what to use for these guys, follow this link [[here]]
 📄 Denotes a “paper engine”: something that was designed and catalogued, but never built.
 
 ## Four Axles
-* RP7BD 📄
+* [[RP7BD]] 📄
 * [[RP14BD]]
 * [[RP20BD]]
 * RS23BD
