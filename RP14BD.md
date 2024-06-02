@@ -50,7 +50,7 @@ Today, BNSF made sure those things never saw the light of day ever again, NS 212
 
 | Miscellaneous| -|
 | ------------- | ------------- |
-|Head-End Power (HEP)| not unless you want to half you horsepower|
+|Head-End Power (HEP)| not unless you want to half your horsepower|
 |HEP Power Consumption| N/A|
 |HEP Standby/Run Mode| N/A|
 |Load Ramp Speed| 5 Amps/Tick ⚠️|
