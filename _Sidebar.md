@@ -12,5 +12,6 @@
 * [Progress Rail (Includes EMD)](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Progress-Rail-(includes-EMD))
 * [[Railpower Technologies Corp./RJ Corman]]
 * Railserve
+* Republic Locomotive Works
 * Siemens Mobility 
 * Wabtec (Includes GE)
