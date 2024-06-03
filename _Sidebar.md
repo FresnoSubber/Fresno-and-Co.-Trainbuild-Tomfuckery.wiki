@@ -8,7 +8,7 @@
 * Ingalls
 * [[Knoxville Locomotive Works]]
 * [Morrison-Knudsen/MotivePower Inc.](https://github.com/FresnoSubber/Trainbuild-Tomfuckery/wiki/Morrison%E2%80%90Knudsen-MotivePower-Inc)
-* National Railway Equipment Co.
+* [[National Railway Equipment Co.]]
 * [Nippon Sharyo](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Nippon-Sharyo,-Ltd.)
 * [Progress Rail (Includes EMD)](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Progress-Rail-(includes-EMD))
 * [[Railpower Technologies Corp./RJ Corman]]
