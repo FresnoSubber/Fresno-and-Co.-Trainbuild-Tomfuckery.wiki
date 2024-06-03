@@ -21,3 +21,5 @@ The National Railway Equipment Company or NRE for short was formed in 1984 and i
 ## Export
 
 * E3000CC-DC (Narrow Gauge)
+* 2GS16B-AU
+* 3GS24C-DE-AU
