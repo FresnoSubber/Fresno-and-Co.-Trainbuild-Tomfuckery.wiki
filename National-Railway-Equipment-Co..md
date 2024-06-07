@@ -11,7 +11,7 @@ The National Railway Equipment Company or NRE for short was formed in 1984 and i
 * 2GS12B
 * 2GS14B
 * [[3GS18B]]
-* 3GS21B
+* [[3GS21B]]
 
 ## Six Axle Gensets
 
