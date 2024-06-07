@@ -7,6 +7,7 @@
 * [English Electric](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/English-Electric-Co-Ltd)
 * Ingalls
 * [[Knoxville Locomotive Works]]
+* Krauss-Maffei 
 * [Morrison-Knudsen/MotivePower Inc.](https://github.com/FresnoSubber/Trainbuild-Tomfuckery/wiki/Morrison%E2%80%90Knudsen-MotivePower-Inc)
 * [[National Railway Equipment Co.]]
 * [Nippon Sharyo](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Nippon-Sharyo,-Ltd.)
@@ -14,5 +15,5 @@
 * [[Railpower Technologies Corp./RJ Corman]]
 * Railserve
 * Republic Locomotive Works
-* Siemens Mobility 
+* [[Siemens Mobility]]
 * Wabtec (Includes GE)
