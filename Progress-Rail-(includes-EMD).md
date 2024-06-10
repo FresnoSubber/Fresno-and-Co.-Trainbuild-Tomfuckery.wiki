@@ -16,6 +16,7 @@ the fuckheads ruin everything they touch. makes hamilton and turner roll in thei
 * PR43C (why we can’t have nice things)
 
 ## Rebuilds
+* [GP2xECO](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/GP2XECO) 🛠
 * SD70ACU 🛠
 * SD80ACU 📄
 * GBRf Class 69 🛠 (EMD JT42CMR)
