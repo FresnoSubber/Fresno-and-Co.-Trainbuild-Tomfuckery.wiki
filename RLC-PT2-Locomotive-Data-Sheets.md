@@ -13,24 +13,34 @@ Just like [the official RLC PT2 Wiki](https://github.com/MagnumMacKivler/RLCPT2/
 
 [[Brandt]]
 
-[[Brookville Equipment Co.]] (BEC)
+[Brookville Equipment Co. (BEC)](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Brookville-Equipment-Co.)
 
-[[CalNev Locomotion]] ⛔ (This whole company is just something I made up lol - Fresno)
+[CalNev Locomotion (CLNV)](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/CalNev-Locomotion) ⛔ (This whole company is just something I made up lol - Fresno)
 
 [China Railway Rolling Stock Corp. (CRRC)](https://github.com/FresnoSubber/Trainbuild-Tomfuckery/wiki/China-Railway-Rolling-Stock-Corporation)
 
 [English Electric Co Ltd (EE)](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/English-Electric-Co-Ltd)
 
+Ingalls Shipbuilding (IS)
+
+[Knoxville Locomotive Works (KLW)](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Knoxville-Locomotive-Works)
+
+Krauss-Maffei (KM)
+
 [Morrison-Knudsen (M-K) / MotivePower Inc. (MPI)](https://github.com/FresnoSubber/Trainbuild-Tomfuckery/wiki/Morrison%E2%80%90Knudsen-MotivePower-Inc)
 
-National Railway Equipment Co. (NRE/NREC)
+[National Railway Equipment Co. (NRE/NREC)](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/National-Railway-Equipment-Co.)
 
 [[Nippon Sharyo, Ltd.]]
 
 [Progress Rail (includes EMD, derivatives and license holders)](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Progress-Rail-(includes-EMD))
 
-[[Railpower Technologies Corp./RJ Corman]] (RPT/RJC)
+[Railpower Technologies Corp./RJ Corman (RPT/RJC)](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Railpower-Technologies-Corp.-RJ-Corman)
 
 Railserve (RSSX)
+
+Republic Locomotive (RL)
+
+[Siemens Mobility (SM)](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Siemens-Mobility)
 
 Wabtec (GE)
