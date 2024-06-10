@@ -13,11 +13,11 @@ So far, CalNev has 6 locomotives on their catalogue, 3 all new, 3 rebuilds.
 # Locomotives
 
 ## New Builds
-* C46T4 (MK4000C but Tier 4)
+* [[C46T4]] (MK4000C but Tier 4)
 * C48TM (Tri-Mode HR616)
 * HR406WAB (HR406 but GEVO I6)
 
 ## Rebuilds
-* M424M (MTU Engine) 🛠️
+* [[M424M]] (MTU Engine) 🛠️
 * HR616WAB (HR616 but GEVO I6) 🛠️
 * HELLCAT (HR616 but Caterpillar) 🛠️
