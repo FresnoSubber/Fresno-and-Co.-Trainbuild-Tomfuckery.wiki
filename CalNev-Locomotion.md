@@ -8,7 +8,7 @@ CalNev Locomotion was formed in 1990 as a Morrison Knudsen subsidiary. It allowe
 
 Then of course you know what happened to MK, and CalNev decided to spin off of it and become its own independent entity, even getting some MK spoils from it.
 
-So far, CalNev has 6 locomotives on their catalogue, 3 all new, 3 rebuilds.
+So far, CalNev has 5 locomotives on their catalogue, 3 all new, 2 rebuilds.
 
 # Locomotives
 
@@ -18,6 +18,5 @@ So far, CalNev has 6 locomotives on their catalogue, 3 all new, 3 rebuilds.
 * HR406WAB (HR406 but GEVO I6)
 
 ## Rebuilds
-* [[M424M]] (MTU Engine) 🛠️
 * HR616WAB (HR616 but GEVO I6) 🛠️
 * HELLCAT (HR616 but Caterpillar) 🛠️
