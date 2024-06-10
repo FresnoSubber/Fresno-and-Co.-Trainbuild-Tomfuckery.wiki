@@ -14,3 +14,6 @@ The Knoxville Locomotive Works is in… well… Knoxville, Tennessee. It was for
 ## Cummins
 * QST30
 * 44AC-T4
+
+## Ficticious
+* [[M424M]]
