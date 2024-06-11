@@ -40,5 +40,5 @@ _Class leader 60 001 sits at BR's Toton depot on the 28th December, 1989, nearly
 | TM Overload Protection | Yes |
 | Starter Mode | Latched Prime, Manual Start |
 | Air Brake Schedule | 26L |
-| Compressor CFM | 225 ([Gardner Denver WLN](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 1,000rpm) ⚠ |
+| Compressor CFM | 225 ([Some electric compressor that I don't know the name of](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 1,000rpm) ⚠ |
 | Main Reservoir Volume | 35cu-ft ⚠ |
