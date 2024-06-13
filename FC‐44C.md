@@ -10,7 +10,7 @@ Are you a passenger rail operator who owns the Siemens ACS-64 and/or any one of 
 | Truck Type | SIE SF6 |
 | Axles | 6 |
 | Traction Motors | 6 |
-| Minimum Weight | 408,000lbs ⚠ |
+| Minimum Weight | 390,000lbs |
 | Maximum Weight | 432,000lbs |
 | Model Base Speed | 75mph |
 | Top Speed | 75mph |
