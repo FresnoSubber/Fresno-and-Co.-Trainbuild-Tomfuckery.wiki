@@ -16,7 +16,7 @@ While Siemens’s first locomotive for the U.S. was the ACS64 in 2014, Siemens e
 * SCV-42
 
 ### Freight
-* FC-23B ⛔/FC-30B ⛔
+* FC-23B ⛔/[FC-30B](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/FC%E2%80%9030B) ⛔
 * FC-23C ⛔/FC-30C ⛔/[FC-44C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/FC%E2%80%9044C) ⛔
 
 ## Electric Locomotives
