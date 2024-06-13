@@ -25,12 +25,10 @@ Insert EE loco history here
 ## Export market locomotives
 ### Road Switcher (A1A-A1A/Bo-Bo)
 * RS66A-B ⛔/RS75A-B
-* [RS88A-B ⛔/RS110A-B](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/BR-Class-20)
-* RS139A-B ⛔/RS153A-B ⛔
+* [RS88A-B ⛔/RS110A-B](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/BR-Class-20) ⛔
 ### Road Switcher (Co-Co)
 * RS66C ⛔/RS75C ⛔
 * RS88C ⛔/RS110C
-* RS139C ⛔/RS153C ⛔
 
 ### Mainline (1964 Series)
 * [M195C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/M195C) ⛔
