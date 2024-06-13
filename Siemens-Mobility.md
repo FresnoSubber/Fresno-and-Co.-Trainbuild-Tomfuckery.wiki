@@ -8,14 +8,19 @@ While Siemens’s first locomotive for the U.S. was the ACS64 in 2014, Siemens e
 
 # Locomotives
 
-## Charger Series
-* SC44/SC42DM
-* SCB40
-* ALC42/ALC42E
-* SCV42
+## Diesel Locomotives
+### Passenger
+* ALC-42/ALC-42E
+* SC-44/SC-42DM
+* SCB-40
+* SCV-42
 
-# Electrics
+### Freight
+* FC-23B ⛔/FC-30B ⛔
+* FC-23C ⛔/FC-30C ⛔/[FC-44C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/FC%E2%80%9044C) ⛔
+
+## Electric Locomotives
 * ACS-64
 
-# Multiple Units
+## Electric Multiple Units
 * Desiro 
