@@ -41,7 +41,7 @@ Are you a passenger rail operator who owns the Siemens ACS-64 and/or any one of 
 | TM Overload Protection | N/A |
 | Starter Mode | Fully Automatic Start |
 | Air Brake Schedule | 26L |
-| Compressor CFM | 153cfm (Atlas Copco GAR 37 Screw Type Compressor) (2) ⚠ |
+| Compressor CFM | 153cfm (Atlas Copco GAR 37 Screw Type Compressor) (3) ⚠ |
 | Main Reservoir Volume | 35cu-ft ⚠ |
 ***
 ### Notes
