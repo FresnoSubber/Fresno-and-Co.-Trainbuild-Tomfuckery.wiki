@@ -9,6 +9,9 @@ The first locomotive was unveiled at their Ziyang factory in 2011. Final assembl
 
 In 2021, thanks to customer feedback, CRRC heavily refined the design to create the Gen 2 variant of the NJM1. Over 200 changes were made, including a new exhaust muffler, revised grille arrangement and updated electronics.
 
+![gm_sunsetgulch_rsg1277](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/assets/168465068/53a6ff2c-23e5-4961-be54-2e33732ca943)
+_An SSE NJM1 in their Old Town Shops, waiting for finishing touches. This unit demonstrates the Second-Generation changes, notably the exhaust._
+
 ## RLC PT2 Specific Information
 | General Info | - |
 | - | - |
