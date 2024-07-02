@@ -9,7 +9,7 @@ The National Railway Equipment Company or NRE for short was formed in 1984 and i
 * 1GS7B
 * 1GS8B
 * 2GS12B
-* 2GS14B
+* [[2GS14B]]
 * [[3GS18B]]
 * [[3GS21B]]
 
