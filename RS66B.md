@@ -37,7 +37,7 @@ The RS66B would've been the base model in EE's "Road Switcher" line of locomotiv
 | Load Ramp Speed | 4A/Tick |
 | TM Overload Protection | No |
 | Starter Mode | Latched Prime, Manual Start |
-| Air Brake Schedule | 26L |
+| Air Brake Schedule | AH7 |
 | Compressor CFM | 168.75cfm ([WABCo 3CDC](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 750rpm) |
 | Main Reservoir Volume | 32.4cu-ft ⚠ |
 ***
