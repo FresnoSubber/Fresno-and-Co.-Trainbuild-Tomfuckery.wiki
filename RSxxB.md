@@ -6,10 +6,10 @@
 | Bogie Type | EE Swinghanger (2) |
 | Axles | 4 (3) |
 | Traction Motors | 4 |
-| Minimum Weight | 160,000lbs |
+| Minimum Weight | 185,000lbs |
 | Maximum Weight | 240,000lbs |
 | Model Base Speed | 60mph (5) |
-| Top Speed | 60mph, 70mph, 75mph, 80mph, 90mph, 100mph (5) ⚠ |
+| Top Speed | 60mph, 70mph, 75mph, 80mph, 90mph, 100mph (5) |
 ***
 | Electrical System | - |
 | - | - |
