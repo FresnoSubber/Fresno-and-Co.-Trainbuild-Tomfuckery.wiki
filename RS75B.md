@@ -1,0 +1,45 @@
+The RS75B is the base model in EE's "Road Switcher" line of locomotives from 1956 to 1968.
+## RLC PT2 Specific Information
+| General Info | - |
+| - | - |
+| Engine | EE 6SRKT |
+| Power Output | 750hp (685hp for traction) |
+| Bogie Type | EE Swing Bolster (1) |
+| Axles | 4 |
+| Traction Motors | 4 |
+| Minimum Weight | 185,000lbs |
+| Maximum Weight | 240,000lbs |
+| Model Base Speed | 55mph |
+| Top Speed | 55mph, 60mph, 65mph, 70mph, 75mph |
+***
+| Electrical System | - |
+| - | - |
+| Generator Max Current | 2,140A |
+| Max Traction Motor (TM) Current | 1,070A |
+| Max Continuous TM Current | 600A |
+| Traction Motor Type | DC (EE 526) |
+| Factor Of Adhesion | 25% |
+| Transition Mode | Fully Automatic |
+| Transition Groups | 2, 1, 1 ⚠ |
+| Transition Shunts | 1, 1, 0.5 ⚠ |
+| Alternator Transition | No |
+| Traction Control | APR |
+| Dynamic Braking (DB) Mode (if used) | No |
+| DB Max Current | N/A |
+| DB Max Continuous Current | N/A |
+| Blended Braking | No |
+***
+| Miscellaneous | - |
+| - | - |
+| Head End Power (HEP) | No |
+| HEP Consumption | N/A |
+| HEP Stand By/Run Mode | N/A |
+| Load Ramp Speed | 4A/Tick |
+| TM Overload Protection | No |
+| Starter Mode | Latched Prime, Manual Start |
+| Air Brake Schedule | AH7 |
+| Compressor CFM | 191.25cfm ([WABCo 3CDC](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 850rpm) |
+| Main Reservoir Volume | 32.4cu-ft ⚠ |
+***
+### Notes
+(1) EE's BP2s replaced their older Swing Bolster bogie in June 1957. AAR Type As continued to be offered as a factory option alongside the standard bogies.
