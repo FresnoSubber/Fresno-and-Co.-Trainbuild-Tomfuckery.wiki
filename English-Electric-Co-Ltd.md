@@ -22,16 +22,27 @@ Insert EE loco history here
 * WAGR K Class/GML3-9
 * WAGR R/RA Classes
 
-## North American Market Locomotives
-### Road Switcher (Bo-Bo)
-* [RS66B](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/RS66B) ⛔/[RS75B](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/RS75B) ⛔
-* [RS88B](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/RS88B) ⛔/[RS110B](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/RS110B) ⛔
-### Road Switcher (A1A-A1A)
-* [RS66A](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/RS66A) ⛔/[RS75A](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/RS75A) ⛔
-* [RS88A](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/RS88A) ⛔/[RS110A](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/RS110A) ⛔
-### Road Switcher (Co-Co)
-* [RS66C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/RS66C) ⛔/[RS75C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/RS75C) ⛔
-* [RS88C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/RS88C) ⛔/[RS110C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/RS110C) ⛔
+## North American Market Locomotives (Pre-1956)
+### Road Switchers
+* [DE660B](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/DE660B) ⛔/[DE880B](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/DE880B) ⛔
+* [DE660A](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/DE660A) ⛔/[DE880A](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/DE880A) ⛔
+* [DE660C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/DE660C) ⛔/[DE880C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/DE880C) ⛔
+
+### Cab Units
+* DE1290B ⛔/DE1760B ⛔
+* DE1290A1A ⛔/DE1760A1A ⛔
+* DE1290C ⛔/DE1760C ⛔
+
+### Hood Units
+* DE1290B ⛔/DE1760B ⛔
+* DE1290A1A ⛔/DE1760A1A ⛔
+* DE1290C ⛔/DE1760C ⛔
+
+## North American Market Locomotives (Post-1956)
+### Road Switchers
+* [RS75B](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/RS75B) ⛔/[RS110B](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/RS110B) ⛔
+* [RS75A](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/RS75A) ⛔/[RS110A](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/RS110A) ⛔
+* [RS75C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/RS75C) ⛔/[RS110C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/RS110C) ⛔
 
 ### Mainline (1964 Series)
 * [M195C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/M195C) ⛔
