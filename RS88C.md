@@ -1,4 +1,4 @@
-The RS88C is the high tractive effort, high horsepower offering of EE's "Road Switcher" line of locomotives from 1947 to 1956.
+The RS88C is the top of the range, high tractive effort, high horsepower offering of EE's "Road Switcher" line of locomotives from 1947 to 1956.
 ## RLC PT2 Specific Information
 | General Info | - |
 | - | - |
