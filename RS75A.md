@@ -1,4 +1,4 @@
-The RS75A is the low axle load offering of EE's "Road Switcher" line of locomotives from 1956 to 1968.
+The RS75A is the low axle load, low horsepower offering of EE's "Road Switcher" line of locomotives from 1956 to 1968.
 ## RLC PT2 Specific Information
 | General Info | - |
 | - | - |
