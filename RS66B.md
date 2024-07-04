@@ -1,15 +1,16 @@
+The RS66B would've been the base model in EE's "Road Switcher" line of locomotives up until 1956.
 ## RLC PT2 Specific Information
 | General Info | - |
 | - | - |
-| Engine | EE 6SRKT (1) |
-| Power Output | 600hp (550hp for traction) (1) |
-| Bogie Type | EE Swinghanger (2) |
-| Axles | 4 (3) |
+| Engine | EE 6SRKT |
+| Power Output | 660hp (600hp for traction) |
+| Bogie Type | EE Swing Bolster (1) |
+| Axles | 4 |
 | Traction Motors | 4 |
 | Minimum Weight | 185,000lbs |
 | Maximum Weight | 240,000lbs |
-| Model Base Speed | 60mph (5) |
-| Top Speed | 60mph, 70mph, 75mph, 80mph, 90mph, 100mph (5) |
+| Model Base Speed | 55mph |
+| Top Speed | 55mph, 60mph, 65mph, 70mph, 75mph |
 ***
 | Electrical System | - |
 | - | - |
@@ -18,11 +19,11 @@
 | Max Continuous TM Current | 600A |
 | Traction Motor Type | DC (EE 526) |
 | Factor Of Adhesion | 25% |
-| Transition Mode | Automatic w/ Selector |
+| Transition Mode | Fully Automatic |
 | Transition Groups | 2, 1, 1 ⚠ |
 | Transition Shunts | 1, 1, 0.5 ⚠ |
 | Alternator Transition | No |
-| Traction Control | APR (4) |
+| Traction Control | APR |
 | Dynamic Braking (DB) Mode (if used) | No |
 | DB Max Current | N/A |
 | DB Max Continuous Current | N/A |
@@ -37,14 +38,8 @@
 | TM Overload Protection | No |
 | Starter Mode | Latched Prime, Manual Start |
 | Air Brake Schedule | 26L |
-| Compressor CFM | 191.25cfm ([WABCo 3CDC](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 850rpm) |
+| Compressor CFM | 168.75cfm ([WABCo 3CDC](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 750rpm) |
 | Main Reservoir Volume | 32.4cu-ft ⚠ |
 ***
 ### Notes
-(1) Post-1956 locomotives were rated for 750hp at the flywheel and 685hp for traction.
-
-(2) A number of different bogies were available depending on what was ordered. Pre-1956 models had a choice of either the EE Swinghanger, AAR Type A or <insert 3-axle bogie here> while post-1956 units rode on either the EE BP2 or CP7.
-
-(3) For obvious reasons, the axle count changes to 6 if you ordered an A1A-A1A loco.
-
-(4) APR + Sand was optional on the later models.
+(1) AAR Type As were optional.
