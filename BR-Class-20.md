@@ -1,4 +1,5 @@
 ![One of two seen by the SuSMeng himself](https://www.lakesiderailway.co.uk/wp-content/uploads/2013/03/20214_1.jpg)
+
 _Preserved 20 214 trundles along at the Lakeside & Haverthwaite Railway. Credit: L&HR Website_
 
 Originally designated as the English Electric Type 1 by British Railways before the adoption of TOPS, the Class 20s were the most successful Type 1 locomotives ordered as part of BR's 1955 Modernisation Plan. 228 examples were built from 1957 to 1968, by far the most numerous of the Type 1s. This is partly due to the failure of other locomotives within the same power range such as the Class 16 and Class 17.
