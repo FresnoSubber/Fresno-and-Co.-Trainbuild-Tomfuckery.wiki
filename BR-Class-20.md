@@ -7,7 +7,7 @@ Originally designated as the English Electric Type 1 by British Railways before 
 | General Info | - |
 | - | - |
 | Engine | EE 8SVT |
-| Power Output | 1,080hp (1,000hp for traction) |
+| Power Output | 1,100hp (1,000hp for traction) |
 | Bogie Type | EE BP2 |
 | Axles | 4 |
 | Traction Motors | 4 |
