@@ -1,4 +1,4 @@
-The RS66B would've been the base model in EE's "Road Switcher" line of locomotives up until 1956.
+The RS66B is the base model in EE's "Road Switcher" line of locomotives up until 1956.
 ## RLC PT2 Specific Information
 | General Info | - |
 | - | - |
