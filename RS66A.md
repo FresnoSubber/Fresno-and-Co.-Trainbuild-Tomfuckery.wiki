@@ -37,9 +37,11 @@ The RS66A is the low axle load offering of EE's "Road Switcher" line of locomoti
 | Load Ramp Speed | 4A/Tick |
 | TM Overload Protection | No |
 | Starter Mode | Latched Prime, Manual Start |
-| Air Brake Schedule | AH7 |
+| Air Brake Schedule | AH7 (2) |
 | Compressor CFM | 168.75cfm ([WABCo 3CDC](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 750rpm) |
 | Main Reservoir Volume | 32.4cu-ft ⚠ |
 ***
 ### Notes
-(1) EE CP7s became available in October 1955.
+(1) EE's CP7s replaced the Outside Swing Hangers in October 1955.
+
+(2) 24RL was optional.
