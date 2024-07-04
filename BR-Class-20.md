@@ -2,19 +2,18 @@
 
 _Preserved 20 214 trundles along at the Lakeside & Haverthwaite Railway. Credit: L&HR Website_
 
-This page can also be used for the RS88A/B and RS110A/B export models.
+Originally designated as the English Electric Type 1 by British Railways before the adoption of TOPS, the Class 20s were the most successful Type 1 locomotives ordered as part of BR's 1955 Modernisation Plan. 228 examples were built from 1957 to 1968, by far the most numerous of the Type 1s. This is partly due to the failure of other locomotives within the same power range such as the Class 16 and Class 17.
 ## RLC PT2 Specific Information
 | General Info | - |
 | - | - |
 | Engine | EE 8SVT |
-| Power Output | 1,080hp (1,000hp for traction) (1) |
-| Bogie Type | EE BP2 (2) |
-| Axles | 4 (3) |
+| Power Output | 1,080hp (1,000hp for traction) |
+| Bogie Type | EE BP2 |
+| Axles | 4 |
 | Traction Motors | 4 |
-| Minimum Weight | 160,000lbs (4) |
-| Maximum Weight | 246,000lbs ⚠ |
-| Model Base Speed | 60mph (5) |
-| Top Speed | 60mph, 70mph, 75mph, 80mph, 90mph, 100mph (5) ⚠ |
+| Weight | 160,000lbs |
+| Model Base Speed | 75mph |
+| Top Speed | 75mph |
 ***
 | Electrical System | - |
 | - | - |
@@ -27,7 +26,7 @@ This page can also be used for the RS88A/B and RS110A/B export models.
 | Transition Groups | 2, 1, 1 ⚠ |
 | Transition Shunts | 1, 1, 0.5 ⚠ |
 | Alternator Transition | No |
-| Traction Control | APR (6) |
+| Traction Control | APR |
 | Dynamic Braking (DB) Mode (if used) | No |
 | DB Max Current | N/A |
 | DB Max Continuous Current | N/A |
@@ -46,14 +45,4 @@ This page can also be used for the RS88A/B and RS110A/B export models.
 | Main Reservoir Volume | 32.4cu-ft ⚠ |
 ***
 ### Notes
-(1) Pre-1956 locomotives were rated for (880hp at the flywheel and 800hp for traction)
-
-(2) A number of different bogies were available depending on what was ordered. Pre-1956 models had a choice of either the EE Swinghanger, AAR Type A or <insert 3-axle bogie here> while post-1956 units rode on either the EE BP2 or CP7.
-
-(3) This changes to 6 if you ordered an A1A-A1A loco.
-
-(4) BR's Class 20s weighed in at 73t (metric) or 160,000lbs.
-
-(5) BR's Class 20s had a Model Base Speed and Top Speed of 75mph.
-
-(6) APR + Sand was optional on the later models.
+⚠ Not verified or educated guess.
