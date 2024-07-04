@@ -22,18 +22,21 @@ Insert EE loco history here
 * WAGR K Class/GML3-9
 * WAGR R/RA Classes
 
-## Export market locomotives
-### Road Switcher (A1A-A1A/Bo-Bo)
-* RS66A-B/RS75A-B
-* [RS88A-B 📄/RS110A-B](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/BR-Class-20) 📄
+## North American Market Locomotives
+### Road Switcher (Bo-Bo)
+* [RS66B](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/RS66B) ⛔/[RS75B](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/RS75B) ⛔
+* [RS88B](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/RS88B) ⛔/[RS110B](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/RS110B) ⛔
+### Road Switcher (A1A-A1A)
+* [RS66A](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/RS66A) ⛔/[RS75A](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/RS75A) ⛔
+* [RS88A](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/RS88A) ⛔/[RS110A](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/RS110A) ⛔
 ### Road Switcher (Co-Co)
-* RS66C 📄/RS75C 📄
-* RS88C 📄/RS110C
+* [RS66C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/RS66C) ⛔/[RS75C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/RS75C) ⛔
+* [RS88C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/RS88C) ⛔/[RS110C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/RS110C) ⛔
 
 ### Mainline (1964 Series)
-* [M195C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/M195C)
-* [M303C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/M303C) 📄
+* [M195C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/M195C) ⛔
+* [M303C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/M303C) ⛔
 
 ### Mainline (1973 Series)
-* [ML202C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/ML202C) 📄/[ML255C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/ML255C)
-* [ML342C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/ML342C) 📄/[ML376C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/ML376C) 📄
+* [ML202C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/ML202C) ⛔/[ML255C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/ML255C) ⛔
+* [ML342C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/ML342C) ⛔/[ML376C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/ML376C) ⛔
