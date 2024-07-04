@@ -1,4 +1,4 @@
-The RS66A was the low axle load offering of EE's "Road Switcher" line of locomotives up until 1956.
+The RS66A is the low axle load offering of EE's "Road Switcher" line of locomotives up until 1956.
 ## RLC PT2 Specific Information
 | General Info | - |
 | - | - |
