@@ -16,4 +16,4 @@
 * Railserve
 * Republic Locomotive Works
 * [[Siemens Mobility]]
-* Wabtec (Includes GE)
+* [Wabtec (Includes GE)] (https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Wabtec-(GE))
