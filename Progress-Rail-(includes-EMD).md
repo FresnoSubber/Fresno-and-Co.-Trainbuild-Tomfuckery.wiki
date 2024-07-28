@@ -66,7 +66,7 @@ now for the better stuff. this will not include the Winton one-off engines witho
 ### 645 Engined Units
 * F40C
 * GP15-1/GP15T/GP15AC
-* GP40TC
+* [[GP40TC]]
 * MP15DC
 * MP15AC
 * MP15T
