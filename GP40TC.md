@@ -42,9 +42,9 @@ When the F59PHs came in during the 1980s to get everything else off the roster, 
 
 | Miscellaneous| -|
 | ------------- | ------------- |
-|Head-End Power (HEP)| Yes|
-|HEP Power Consumption| 700|
-|HEP Standby/Run Mode| N4, N8|
+|Head-End Power (HEP)| Yes (it is fucking complicated god why)|
+|HEP Power Consumption| N/A|
+|HEP Standby/Run Mode| N/A |
 |Load Ramp Speed| 2 Amps/Tick ⚠️|
 |TM Overload Protection| No|
 |Start Mode| Manual Prime, Manual Start|
