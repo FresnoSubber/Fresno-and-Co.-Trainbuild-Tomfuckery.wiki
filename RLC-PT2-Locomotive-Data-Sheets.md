@@ -39,7 +39,7 @@ Krauss-Maffei (KM)
 
 Railserve (RSSX)
 
-[Republic Locomotive (RL)] (https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Republic-Locomotive)
+[Republic Locomotive (RL)](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Republic-Locomotive)
 
 [Siemens Mobility (SM)](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Siemens-Mobility)
 
