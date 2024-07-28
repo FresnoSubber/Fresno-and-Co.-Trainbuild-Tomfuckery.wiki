@@ -20,3 +20,7 @@ the fuckheads ruin everything they touch. makes hamilton and turner roll in thei
 * SD70ACU 🛠
 * SD80ACU 📄
 * GBRf Class 69 🛠 (EMD JT42CMR)
+
+## a reason to nuke muncie 
+* SD40JR
+* SD70J
