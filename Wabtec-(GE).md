@@ -10,6 +10,6 @@ In 2019, Wabtec acquired GE Transportation. Basically anything you hear come fro
 SD23T4 (ET23DCM)
 
 
-# fine take your fucking battery powered engine
+# a reason to nuke erie 
 
 BP44 (stupid fucking battery powered thing)
