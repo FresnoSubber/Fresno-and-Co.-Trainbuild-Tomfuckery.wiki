@@ -16,8 +16,8 @@ The BL36PH is compliant with EPA Tier 3 Emissions Standards. Given how the locom
 | Traction Motors | 4 |
 | Minimum Weight | 244,000lbs |
 | Maximum Weight | 278,000lbs |
-| Model Base Speed | 62mph |
-| Top Speed | 62mph, 71mph |
+| Model Base Speed | 70mph |
+| Top Speed | 70mph, 76mph, 82mph, 88mph (GONNA SEE SOME SERIOUS SCHITE MATE) |
 ***
 | Electrical System | - |
 | - | - |
