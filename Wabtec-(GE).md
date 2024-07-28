@@ -7,9 +7,9 @@ Wabtec is the merger between WABCO and Motive Power Incorporated (previously Mor
 In 2019, Wabtec acquired GE Transportation. Basically anything you hear come from GE is Wabtec’s doing. Wabtec’s like a slightly less terrible Progress Rail. 
 
 # Locomotives
-SD23T4 (ET23DCM)
+* SD23T4 (ET23DCM)
 
 
 # a reason to nuke erie 
 
-BP44 (stupid fucking battery powered thing)
+* BP44 (stupid fucking battery powered thing)
