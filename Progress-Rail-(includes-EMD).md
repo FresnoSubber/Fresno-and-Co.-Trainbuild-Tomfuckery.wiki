@@ -101,6 +101,7 @@ now for the better stuff. this will not include the Winton one-off engines witho
 * GP40FH-2 🛠️
 * GP40PH-2 🛠️
 * GP40WH-2 🛠️
+* GP49H-3 🛠️
 * SD20 🛠️
 * SD20-2 🛠️
 * SD26 🛠️
