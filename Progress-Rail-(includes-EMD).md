@@ -4,7 +4,7 @@ the fuckheads ruin everything they touch. makes hamilton and turner roll in thei
 
 ## "Enhanced" locomotives
 * [SD70ACe](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/SD70ACe)
-* SD70ACe-T4/SD70H/SD70J
+* SD70ACe-T4/SD70H
 
 ## Clyde Engineering
 * G6B (VR Y Class)
@@ -17,10 +17,87 @@ the fuckheads ruin everything they touch. makes hamilton and turner roll in thei
 
 ## Rebuilds
 * [GP2xECO](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/GP2xECO) 🛠
+* SD3xECO 🛠️
 * SD70ACU 🛠
 * SD80ACU 📄
 * GBRf Class 69 🛠 (EMD JT42CMR)
+* SD70MAC-H 🛠️
 
 ## a reason to nuke muncie 
 * SD40JR
 * SD70J
+
+## EMD Stuff (back when it was decent)
+
+now for the better stuff. this will not include the Winton one-off engines without actual designations (ATSF 1, B&O 50, CB&Q 9900, etc), nor CB&Q 9908, or exports. Maybe in the future I will, but not now.
+
+### Winton Engined Units
+* pre-SC
+* SC
+* SW
+* pre-NC
+* NC
+* NC1
+* NC2
+* NW
+* NW1
+* NW1A
+* NW4
+* T (Transfer)
+* EA/E1
+* E2
+
+
+### 567 Engined Units
+* BL2
+* DH2
+* E3/E4/E5/E6
+* E7
+* FT
+* F2/F3
+* FL9
+* FP7/FP9
+* SW1
+* SW8
+* SW9
+* LWT12
+
+
+### 645 Engined Units
+* F40C
+* GP15-1/GP15T/GP15AC
+* GP40TC
+
+### 710 Engined Units
+* F59PH/F59PHI
+* F69PHAC
+
+### Miscellaneous 
+* Model 40
+* GMD-1
+* GMDH-1
+* GMDH-2 📄
+* GMDH-3
+* DH1
+* MRS-1
+
+### Rebuilds (god why me)
+* Beep 🛠️
+* CF7 🛠️
+* GP5 🛠️
+* GP8 🛠️/GP10 🛠️/GP11 🛠️
+* GP15C 🛠️
+* GP16 🛠️
+* GP28M 🛠️
+* GP28P 🛠️
+* GP30C 🛠️
+* GP38H-3 🛠️
+* GP39H-2 🛠️
+* GP39M 🛠️
+* GP40-2H 🛠️
+* GP40FH-2 🛠️
+* GP40PH-2 🛠️
+* GP40WH-2 🛠️
+* SD20 🛠️
+* SD20-2 🛠️
+* SD26 🛠️
