@@ -15,7 +15,7 @@ When the F59PHs came in during the 1980s to get everything else off the roster, 
 | ------------- | ------------- |
 | Prime Mover  | EMD 645E3 V16|
 | Horsepower  | 3000|
-| Truck Type  | Blomberg B |
+| Truck Type  | HT-B |
 | Axles | 4 |
 |Traction Motors| 4|
 |Minimum Weight| 244,800 lbs |
