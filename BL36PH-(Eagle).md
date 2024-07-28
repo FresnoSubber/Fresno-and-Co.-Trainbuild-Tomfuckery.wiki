@@ -14,8 +14,8 @@ The BL36PH is compliant with EPA Tier 3 Emissions Standards. Given how the locom
 | Truck Type | Blomberg M |
 | Axles | 4 |
 | Traction Motors | 4 |
-| Minimum Weight | 368,000lbs ⚠ |
-| Maximum Weight | 432,000lbs |
+| Minimum Weight | 244,000lbs |
+| Maximum Weight | 278,000lbs |
 | Model Base Speed | 62mph |
 | Top Speed | 62mph, 71mph |
 ***
