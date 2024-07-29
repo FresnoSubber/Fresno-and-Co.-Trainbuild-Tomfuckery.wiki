@@ -16,7 +16,7 @@ _An SSE NJM1 in SSE's Old Town Shops, waiting for finishing touches. This unit d
 | General Info | - |
 | - | - |
 | Engine | MTU 20V4000R04 |
-| Power Output | 4,250hp |
+| Power Output | 4,250hp (3,750hp for traction) |
 | Truck Type | CRRC Semi-Steering Radial |
 | Axles | 6 |
 | Traction Motors | 6 |
