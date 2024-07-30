@@ -24,7 +24,7 @@ The BL36PH is compliant with EPA Tier 3 Emissions Standards. Given how the locom
 | Alternator Max Current | 6000 Amps |
 | Max Traction Motor (TM) Current | 1500 Amps  |
 | Max Continuous TM Current | 1050 Amps |
-| Traction Motor Type | AC (CRRC CDJD113) |
+| Traction Motor Type | AC |
 | Factor Of Adhesion | 25% |
 | Transition Mode | Automatic, no Selector |
 | Transition Groups | 1 |
