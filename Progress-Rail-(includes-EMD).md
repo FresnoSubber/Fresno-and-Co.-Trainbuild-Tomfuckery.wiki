@@ -57,6 +57,7 @@ now for the better stuff. this will not include the Winton one-off engines witho
 * F2/F3
 * FL9
 * FP7/FP9
+* RS1325
 * SW1
 * SW8
 * SW9
