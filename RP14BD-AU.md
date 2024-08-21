@@ -5,8 +5,8 @@ Donor Units are Victorian Railways Y Classes.
 ## RLC PT2 Specific Information
 | General Info | - |
 | - | - |
-| Engine | Deutz TCD2015V08 (x2) |
-| Power Output | 1,334 HP |
+| Engine | Deutz TCD2015V08 (x2) (1) |
+| Power Output | 1,334 HP (2) |
 | Bogie Type | EE BP2 ⚠ |
 | Axles | 4 |
 | Traction Motors | 4 |
@@ -45,3 +45,7 @@ Donor Units are Victorian Railways Y Classes.
 ***
 ### Notes
 ⚠ Not verified or educated guess.
+
+(1): Although Railpowers are known well for using Deutz engines, Cummins engines like the QSK19 were readily available.
+
+(2): If above applies to you, the HP is 1400 exactly.
