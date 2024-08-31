@@ -21,7 +21,7 @@ Donor Units are Victorian Railways Y Classes.
 | Max Continuous TM Current | 600A |
 | Traction Motor Type | DC (GE 237 ⚠) |
 | Factor Of Adhesion | 25% |
-| Transition Mode | Automatic w/ Selector |
+| Transition Mode | Automatic w/o Selector |
 | Transition Groups | 2, 1, 1 ⚠ |
 | Transition Shunts | 1, 1, 0.5 ⚠ |
 | Alternator Transition | No |
