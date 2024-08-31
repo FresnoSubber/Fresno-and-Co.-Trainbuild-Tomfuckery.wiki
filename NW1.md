@@ -49,4 +49,5 @@ The NW1 is one of a few Winton-Engined Switchers built by the Electro Motive Cor
 ***
 
 (1) [heh. number 6.](https://www.youtube.com/watch?v=E6LDQcLnRUg)
+
 (2) 14EL was available around this time.
