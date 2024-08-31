@@ -39,7 +39,8 @@ now for the better stuff. this will not include the Winton one-off engines witho
 * NC
 * NC1
 * NC2
-* [[NW]]
+* NW
+* [[NW1]]
 * NW1A
 * NW4
 * T (Transfer)
