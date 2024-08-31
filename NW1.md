@@ -43,9 +43,10 @@ The NW1 is one of a few Winton-Engined Switchers built by the Electro Motive Cor
 | Load Ramp Speed | 2 Amps/Tick |
 | TM Overload Protection | N/A |
 | Starter Mode | Manual Primer, Manual Start |
-| Air Brake Schedule | Number 6 (1)|
+| Air Brake Schedule | Number 6 (1)(2)|
 | Compressor CFM | 230 (Gardner-Denver WBO @ 835 RPM) |
 | Main Reservoir Volume | 34cu-ft |
 ***
 
 (1) [heh. number 6.](https://www.youtube.com/watch?v=E6LDQcLnRUg)
+(2) 14EL was available around this time.
