@@ -75,6 +75,7 @@ now for the better stuff. this will not include the Winton one-off engines witho
 ### 710 Engined Units
 * F59PH/F59PHI
 * F69PHAC
+* SD75M
 
 ### Miscellaneous 
 * Model 40
