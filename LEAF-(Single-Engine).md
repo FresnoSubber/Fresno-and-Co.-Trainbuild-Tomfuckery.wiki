@@ -22,9 +22,9 @@ smaller plant
 
 | Electrical System  |-|
 | ------------- | ------------- |
-| Generator Max Current  | 6000 Amps |
-| Max TM Current  | 1500 Amps |
-| Max Continuous TM Current | 1050 Amps |
+| Generator Max Current  | 1500 Amps |
+| Max TM Current  | 1000 Amps |
+| Max Continuous TM Current | 700 Amps |
 | Traction Motor Type | DC |
 |Adhesion| 25% |
 |Transition Mode| Automatic with no Selector|
