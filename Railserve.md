@@ -10,6 +10,8 @@ The company was formed in 1981 and since then has been working on more sustainab
 Currently they are headquartered in Atlanta, Georgia, and are currently owned by Berkshire Hathaway. Recognize that name? BH also owns BNSF. So much for "safety being the first priority." The conniving fucks.
 
 
-# one. locomotive.
+# one. locomotive. (They’re just the same fucking thing one just has 2 prime movers)
 
+
+[[LEAF (Single Engine)]]
 [[LEAF (Dual Engine)]]
