@@ -32,7 +32,7 @@ smaller plant
 |Transition Shunts| 1|
 |Generator Transition| Yes|
 |Traction Control| ETC|
-|Dynamic Braking Mode| try it and i will blast you like team rocket|
+|Dynamic Braking Mode| *insert team rocket intro script*|
 |DB Max Current| N/A|
 |DB Max Continuous Current| N/A|
 |Blended Braking| No|
