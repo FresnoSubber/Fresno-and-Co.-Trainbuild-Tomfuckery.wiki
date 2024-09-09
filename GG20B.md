@@ -12,7 +12,7 @@ UP ditched theirs during the mid-2010s, BNSF and KCS converted theirs to RP14BDs
 
 Of course though this wasn’t it, as GE and later Progess Rail, and even Union Pacific again in 2024, would experiment with this. _knowing Progress Rail, they’re gonna kill hybrid technology like how they killed the Genset trend. Fuck Progress Rail._
 
-Oddly, BNSF turned their Ex-CP Green Goat to a Hydrogen test bed, the HH20B. It’s preserved at the Oklahoma Railway Museum in Oklahoma City, having been so since mid-2023, not only marking the first Hydrogen Fuel Cell Locomotive preserved, but also, so far, the only Railpower locomotive preserved.
+Oddly, BNSF turned their Ex-CP Green Goat to a Hydrogen test bed, the HH20B. It’s preserved at the Oklahoma Railway Museum in Oklahoma City, having been so since mid-2023, not only marking the first Hydrogen Fuel Cell Locomotive preserved, but also, so far,  only one of two Railpower locomotives currently preserved.
 
 
 ![](https://i.pinimg.com/736x/dd/e3/69/dde36973edc3e9c5f32b6581b70e6e79.jpg)
