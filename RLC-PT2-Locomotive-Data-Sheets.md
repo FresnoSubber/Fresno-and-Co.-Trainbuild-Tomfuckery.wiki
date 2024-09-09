@@ -37,7 +37,7 @@ Krauss-Maffei (KM)
 
 [Railpower Technologies Corp./RJ Corman (RPT/RJC)](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Railpower-Technologies-Corp.-RJ-Corman)
 
-Railserve (RSSX)
+[Railserve (RSSX)](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Railserve)
 
 [Republic Locomotive (RL)](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Republic-Locomotive)
 
