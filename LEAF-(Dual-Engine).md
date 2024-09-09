@@ -11,7 +11,7 @@ plant
 | General Info  |-|
 | ------------- | ------------- |
 | Prime Mover  | Cummins QSX15 x2 |
-| Horsepower  | 1400|
+| Horsepower  | 1200|
 | Truck Type  | Blomberg B |
 | Axles | 4 |
 |Traction Motors| 4|
