@@ -1,4 +1,49 @@
-Alright. Think of this as [Laz’s Guide to Limaisms](https://github.com/MagnumMacKivler/RLCPT2/wiki/Laz's-Guide-To-Limaisms) but instead with Railpowers. That is what this is.
+Alright. Think of this as a spiritual (Hi Spiritual Dragon :trollface:) successor to [Laz’s Guide to Limaisms](https://github.com/MagnumMacKivler/RLCPT2/wiki/Laz's-Guide-To-Limaisms) but instead with Railpowers. That is what this is.
 
 Now why don’t we start off with the more common ones and work our way down to the RP7BD, which had no examples built?
 
+
+## Prologue: History Lesson!!! (and shit like that).
+
+### The world’s shittiest history lesson. 
+
+Railpower was formed in 2001 solely to improve railroad motive power to be cleaner yet just as efficient as the locomotives at that time. They figured a good start would be with switchers. That was Railpower’s main gimmick.
+
+Then RJ Corman ate it in 2009. 
+
+
+
+lol.
+
+
+
+oh and RJ Corman thought enough was enough and killed them in 2020.
+
+
+### Engines & Mechs
+
+
+So, let’s address  the Hybrid Elephant in the room first. The GG20B, GK10B, and GG10B all used the Caterpillar C9 diesel engine to generate electricity for the batteries. The batteries are what is powering the locomotive.
+These engines produced 300 horsepower.
+
+![](https://d2uhsaoc6ysewq.cloudfront.net/45361/Engines-Caterpillar-C9-21101002.jpg)
+
+
+If you didn’t want to feel the dread of thinking that you committed a sin like 95% of you probably, there’s what the gensets have. Railpower, with the help from Deutz AG, usually equipped their locomotives with Deutz TCD 2015 series V8s. One engine produces 667 horsepower, with 3 of them producing 2001 horsepower.
+
+
+![](https://www.elsbett.com/WebRoot/Store2/Shops/63102114/560E/2446/0D54/8AA4/46DD/C0A8/2BBA/3C25/TCD2015V8.png)
+
+
+All Railpower genset products are diesel-electrics, and all are usually rebuilt from EMD GP9s and GE U-Boats, although, in theory, you could turn ANY hood unit into a genset (although why would you turn an ES44AC into one if I see one I will ask if you are genuinely okay). 
+
+### Electricals
+
+This one is a little weird. I guess Railpower did their own electronics??? I have no clue. One thing that remains the same however is the traction motors, which is why it’s CRITICAL that you do research on the core unit too, and not just what you want.
+
+
+## Chapter 1: 4 Axles
+
+
+### RP20BD
+By far, Railpower’s most popular diesel product was the RP20BD, with 129 units. 
