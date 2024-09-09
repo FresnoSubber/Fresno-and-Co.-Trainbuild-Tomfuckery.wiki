@@ -13,5 +13,5 @@ Currently they are headquartered in Atlanta, Georgia, and are currently owned by
 # one. locomotive. (They’re just the same fucking thing one just has 2 prime movers)
 
 
-[[LEAF (Single Engine)]]
-[[LEAF (Dual Engine)]]
+* [[LEAF (Single Engine)]]
+* [[LEAF (Dual Engine)]]
