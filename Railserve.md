@@ -12,4 +12,4 @@ Currently they are headquartered in Atlanta, Georgia, and are currently owned by
 
 # one. locomotive.
 
-[[LEAF]]
+[[LEAF (Dual Engine)]]
