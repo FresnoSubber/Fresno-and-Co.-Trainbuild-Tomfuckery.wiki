@@ -47,3 +47,12 @@ This one is a little weird. I guess Railpower did their own electronics??? I hav
 
 ### RP20BD
 By far, Railpower’s most popular diesel product was the RP20BD, with 129 units. 
+
+| Component  | Equivalent Model|
+| ------------- | ------------- |
+| Base  | Use Anyone’s GP9 or Laz’s BXX-7|
+| Trucks  | The GP9 uses a Blomberg B, the B-Boat uses an FB-2|
+| Engine Sounds | The Maybach MD650 is the prime choice as it sounds like a semi-truck engine, but the MD870 works too. If you want something that has the same amount of cylinders though, people have recommended the VO8, albeit it runs at lower RPMs.|
+| Control Stand | EMD Modern is the usual choice for Railpower products.|
+|Traction Motor sounds| Blomberg B equipped units tend to use the D77 traction motor, while the FB-2 use 752s.|
+
