@@ -89,3 +89,17 @@ an rj cormanism is an rj cormanism
 | Control Stand | EMD Modern|
 |Traction Motor sounds| EMD D77 |
 
+## Chapter 2: 6 Axles
+
+
+### RP20CD
+
+literally only exists because UP, NS, and CSX complained about not being able to use the 4 axle shits for hump service
+
+| Component  | Equivalent Model|
+| ------------- | ------------- |
+| Base  | Use Fox's SD40-2 Frame|
+| Trucks  | Flexicoil Cs (since we don't have HTC models yet)|
+| Engine Sounds | The Maybach MD650 is the prime choice as it sounds like a semi-truck engine, but the MD870 works too. If you want something that has the same amount of cylinders though, people have recommended the VO8, albeit it runs at lower RPMs.|
+| Control Stand | EMD Modern|
+|Traction Motor sounds| EMD D77|
