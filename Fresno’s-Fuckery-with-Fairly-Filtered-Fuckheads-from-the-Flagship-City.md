@@ -52,7 +52,7 @@ By far, Railpower’s most popular diesel product was the RP20BD, with 129 units
 | ------------- | ------------- |
 | Base  | Use EMD General Purpose units or the BXX-7|
 | Trucks  | The GPs use Blomberg Bs, the B-Boat uses an FB-2|
-| Engine Sounds | The Maybach MD650 is the prime choice as it sounds like a semi-truck engine, but the MD870 works too. If you want something that has the same amount of cylinders though, people have recommended the VO8, albeit it runs at lower RPMs.|
+| Engine Sounds | The Maybach MD650 or the CAT 3512 are the prime choices as they sound like semi-truck engines, but the MD870 works too. If you want something that has the same amount of cylinders though, people have recommended the VO8, albeit it runs at lower RPMs.|
 | Control Stand | EMD Modern is the usual choice for Railpower products.|
 |Traction Motor sounds| Blomberg B equipped units tend to use the D77 traction motor, while the FB-2 use 752s.|
 
@@ -63,7 +63,7 @@ a lie. there's only 1334 horsepower.
 | ------------- | ------------- |
 | Base  | EMD General Purpose or SW1500|
 | Trucks  | Blomberg B, *maybe* Flexicoil B|
-| Engine Sounds | The Maybach MD650 is the prime choice as it sounds like a semi-truck engine, but the MD870 works too. If you want something that has the same amount of cylinders though, people have recommended the VO8, albeit it runs at lower RPMs.|
+| Engine Sounds | The Maybach MD650 or the CAT 3512 are the prime choices as they sound like semi-truck engines, but the MD870 works too. If you want something that has the same amount of cylinders though, people have recommended the VO8, albeit it runs at lower RPMs.|
 | Control Stand | EMD Modern|
 |Traction Motor sounds| EMD D77 |
 
@@ -74,7 +74,7 @@ why in the ever-loving fuck would you make this
 | ------------- | ------------- |
 | Base  | EMD General Purpose or SW1500|
 | Trucks  | Blomberg B, *maybe* Flexicoil B|
-| Engine Sounds | The Maybach MD650 is the prime choice as it sounds like a semi-truck engine, but the MD870 works too. If you want something that has the same amount of cylinders though, people have recommended the VO8, albeit it runs at lower RPMs.|
+| Engine Sounds | The Maybach MD650 or the CAT 3512 are the prime choices as they sound like semi-truck engines, but the MD870 works too. If you want something that has the same amount of cylinders though, people have recommended the VO8, albeit it runs at lower RPMs.|
 | Control Stand | EMD Modern|
 |Traction Motor sounds| EMD D77 |
 
@@ -85,7 +85,7 @@ an rj cormanism is an rj cormanism
 | ------------- | ------------- |
 | Base  |EMD General Purpose or SW1500|
 | Trucks  | Blomberg B, *maybe* Flexicoil B|
-| Engine Sounds | This sounds closer to its 95 Liter Cousin so just use the QSK95. Using anything else is punishable by death.|
+| Engine Sounds | The Cummins QSK95 or the CAT 3512 work. Using anything else is punishable by death.|
 | Control Stand | EMD Modern|
 |Traction Motor sounds| EMD D77 |
 
@@ -100,6 +100,32 @@ literally only exists because UP, NS, and CSX complained about not being able to
 | ------------- | ------------- |
 | Base  | Use Fox's SD40-2 Frame|
 | Trucks  | Flexicoil Cs (since we don't have HTC models yet)|
-| Engine Sounds | The Maybach MD650 is the prime choice as it sounds like a semi-truck engine, but the MD870 works too. If you want something that has the same amount of cylinders though, people have recommended the VO8, albeit it runs at lower RPMs.|
+| Engine Sounds | The Maybach MD650 or the CAT 3512 are the prime choices as they sound like semi-truck engines, but the MD870 works too. If you want something that has the same amount of cylinders though, people have recommended the VO8, albeit it runs at lower RPMs.|
 | Control Stand | EMD Modern|
 |Traction Motor sounds| EMD D77|
+
+### RP27CD/RP28CD
+| Component  | Equivalent Model|
+| ------------- | ------------- |
+| Base  | Use Fox's SD40-2 Frame|
+| Trucks  | Flexicoil Cs (since we don't have HTC models yet)|
+| Engine Sounds | The Maybach MD650 or the CAT 3512 are the prime choices as they sound like semi-truck engines, but the MD870 works too. If you want something that has the same amount of cylinders though, people have recommended the VO8, albeit it runs at lower RPMs.|
+| Control Stand | EMD Modern|
+|Traction Motor sounds| EMD D77|
+
+## Chapter 3: Hybrids
+
+Railpower's main goal was to ~~blow up~~ come up with a railroad alternative to diesel. They caught on a bit less than Hybrid Cars but whatever.
+
+### GG20B
+the only thing that could even be considered close to a success with this hybrid tomfuckery.
+
+| Component  | Equivalent Model|
+| ------------- | ------------- |
+| Base  | Use EMD General Purpose units or the BXX-7|
+| Trucks  | The GPs use Blomberg Bs, the B-Boat uses an FB-2|
+| Engine Sounds | Don't use an engine sound. Use Mag's HEP Soundulator and slap in a KTA-19 or a 4BT into that sucker. The C9 was used purely as a generator for the batteries.|
+| Control Stand | EMD Modern is the usual choice for Railpower products.|
+|Traction Motor sounds| Blomberg B equipped units tend to use the D77 traction motor, while the FB-2 use 752s.|
+
+
