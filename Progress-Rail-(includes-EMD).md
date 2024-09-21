@@ -89,6 +89,10 @@ now for the better stuff. this will not include the Winton one-off engines witho
 ### Rebuilds (god why me)
 * Beep 🛠️
 * CF7 🛠️
+* F9PH 🛠️
+* F40PH-2C (ew) 🛠️
+* F40PH-3C (what the fuck) 🛠️
+* F40PH-4C (FUCKING WHY) 🛠️
 * GP5 🛠️
 * GP8 🛠️/GP10 🛠️/GP11 🛠️
 * GP15C 🛠️
