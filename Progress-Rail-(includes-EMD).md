@@ -5,6 +5,7 @@ the fuckheads ruin everything they touch. makes hamilton and turner roll in thei
 ## "Enhanced" locomotives
 * [SD70ACe](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/SD70ACe)
 * SD70ACe-T4/SD70H
+* F125 (kill)
 
 ## Clyde Engineering
 * G6B (VR Y Class)
