@@ -34,6 +34,10 @@ If you didn’t want to feel the dread of thinking that you committed a sin like
 
 ![](https://www.elsbett.com/WebRoot/Store2/Shops/63102114/560E/2446/0D54/8AA4/46DD/C0A8/2BBA/3C25/TCD2015V8.png)
 
+Except if you’re talking about the RS23BD. What the fuck were they doing in Erie? Anyways, the RS23BD uses a QSK60… Wait RJ actually made a normal locomotive? What the fuck???
+
+![image](https://github.com/user-attachments/assets/5ed5e8ae-5dc4-4d74-8c0d-6b4f54b4ac2f)
+
 
 All Railpower genset products are diesel-electrics, and all are usually rebuilt from EMD GP9s and GE U-Boats, although, in theory, you could turn ANY hood unit into a genset (although why would you turn an ES44AC into one if I see one I will ask if you are genuinely okay). 
 
@@ -79,7 +83,7 @@ why in the ever-loving fuck would you make this
 |Traction Motor sounds| EMD D77 |
 
 ### RS23BD
-an rj cormanism is an rj cormanism
+an rj cormanism is an rj cormanism. the only normal locomotive that Railpower ever fucking made.
 
 | Component  | Equivalent Model|
 | ------------- | ------------- |
