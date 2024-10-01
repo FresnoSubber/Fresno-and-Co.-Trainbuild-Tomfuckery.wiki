@@ -5,6 +5,7 @@ the fuckheads ruin everything they touch. makes hamilton and turner roll in thei
 ## "Enhanced" locomotives
 * [SD70ACe](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/SD70ACe)
 * SD70ACe-T4/SD70H
+* GT38H (Export)
 * F125 (kill)
 
 ## Clyde Engineering
@@ -24,9 +25,12 @@ the fuckheads ruin everything they touch. makes hamilton and turner roll in thei
 * GBRf Class 69 🛠 (EMD JT42CMR)
 * SD70MAC-H 🛠️
 
-## a reason to nuke muncie 
+## reasons to nuke muncie 
 * SD40JR
 * SD70J
+* SD70J-BB (Export)
+* GT38JB (Export)
+* GT38JC (Export)
 
 ## EMD Stuff (back when it was decent)
 
