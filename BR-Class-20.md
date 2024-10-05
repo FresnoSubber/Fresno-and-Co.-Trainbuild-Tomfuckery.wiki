@@ -17,7 +17,7 @@ Originally designated as the English Electric Type 1 by British Railways before 
 ***
 | Electrical System | - |
 | - | - |
-| Generator Max Current | 1,070A |
+| Generator Max Current | 2,140A |
 | Max Traction Motor (TM) Current | 1,070A |
 | Max Continuous TM Current | 600A |
 | Traction Motor Type | DC (EE 526) |
