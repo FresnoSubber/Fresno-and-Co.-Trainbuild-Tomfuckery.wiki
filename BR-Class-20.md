@@ -17,14 +17,14 @@ Originally designated as the English Electric Type 1 by British Railways before 
 ***
 | Electrical System | - |
 | - | - |
-| Generator Max Current | 2,140A |
+| Generator Max Current | 1,070A |
 | Max Traction Motor (TM) Current | 1,070A |
 | Max Continuous TM Current | 600A |
 | Traction Motor Type | DC (EE 526) |
 | Factor Of Adhesion | 25% |
 | Transition Mode | Automatic w/ Selector |
-| Transition Groups | 2, 1, 1 ⚠ |
-| Transition Shunts | 1, 1, 0.5 ⚠ |
+| Transition Groups | 4, 2, 2 ⚠ |
+| Transition Shunts | 1, 1, 0.75 ⚠ |
 | Alternator Transition | No |
 | Traction Control | APR |
 | Dynamic Braking (DB) Mode (if used) | No |
