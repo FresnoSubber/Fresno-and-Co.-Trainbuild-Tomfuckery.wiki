@@ -53,3 +53,4 @@ The first units started arriving on Metra property in late-2022, with Metra prom
 ### Notes
 
 (1) I HATE INVERTER TAP I HATE INVERTER TAP I HATE INVERTER TAP
+(HEP is on the unit, subtract 1900 HP from it, and have it N2-N4)
