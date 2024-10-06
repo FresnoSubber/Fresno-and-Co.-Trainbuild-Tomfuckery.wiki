@@ -23,7 +23,7 @@ Originally designated as the English Electric Type 1 by British Railways before 
 | Traction Motor Type | DC (EE 526) |
 | Factor Of Adhesion | 25% |
 | Transition Mode | Automatic w/ Selector |
-| Transition Groups | 4, 2, 2 ⚠ |
+| Transition Groups | 2, 1, 1 ⚠ |
 | Transition Shunts | 1, 1, 0.75 ⚠ |
 | Alternator Transition | No |
 | Traction Control | APR |
