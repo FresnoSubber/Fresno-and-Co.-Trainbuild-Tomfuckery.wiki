@@ -23,7 +23,7 @@ the fuckheads ruin everything they touch. makes hamilton and turner roll in thei
 * SD70ACU 🛠
 * SD80ACU 📄
 * GBRf Class 69 🛠 (EMD JT42CMR)
-* SD70MAC-H 🛠️
+* [[SD70MAC-H]] 🛠️
 * 24B (GP22T4)🛠️
 
 ## reasons to nuke muncie 
