@@ -13,9 +13,9 @@ The first units started arriving on Metra property in late-2022, with Metra prom
 | - | - |
 | Engine | EMD 16-710G3C-T3 |
 | Power Output | 4300 HP|
-| Truck Type | EMD HTSC-2 (2) |
+| Truck Type | EMD HTCR-II|
 | Axles | 6 |
-| Traction Motors | 4 (For Traction) |
+| Traction Motors | 4 (For Traction) (1) |
 | Minimum Weight | 410,000lbs |
 | Maximum Weight | 430,000lbs |
 | Model Base Speed | 74 MPH |
@@ -23,9 +23,9 @@ The first units started arriving on Metra property in late-2022, with Metra prom
 ***
 | Electrical System | - |
 | - | - |
-| Alternator Max Current | 4530 Amps (3) |
-| Max Traction Motor (TM) Current | 755 Amps |
-| Max Continuous TM Current | 755 Amps |
+| Alternator Max Current | 4530 Amps (2)|
+| Max Traction Motor (TM) Current | 755 Amps (2) |
+| Max Continuous TM Current | 755 Amps (2)|
 | Traction Motor Type | AC (SM 1TB2630) |
 | Factor Of Adhesion | 35% |
 | Transition Mode | Automatic, no Selector |
@@ -40,7 +40,7 @@ The first units started arriving on Metra property in late-2022, with Metra prom
 ***
 | Miscellaneous | - |
 | - | - |
-| Head End Power (HEP) | kill (1) |
+| Head End Power (HEP) | kill (3) |
 | HEP Consumption | kill |
 | HEP Stand By/Run Mode | kill |
 | Load Ramp Speed | 1A/Tick |
@@ -52,5 +52,9 @@ The first units started arriving on Metra property in late-2022, with Metra prom
 
 ### Notes
 
-(1) I HATE INVERTER TAP I HATE INVERTER TAP I HATE INVERTER TAP
-(HEP is on the unit, subtract 1900 HP from it, and have it N2-N4)
+(1) C-3 for the Alaska Units = 3 motors.
+
+(2) Multiply all this shit by 3 for 3 Phase. It’s not how it works but it’s close enough.
+
+(3) I HATE INVERTER TAP I HATE INVERTER TAP I HATE INVERTER TAP
+(HEP is on the unit, subtract 1900 HP from it, and have it N2-N4. This is not how it works but remember, this is inverter tap we are talking about.)
