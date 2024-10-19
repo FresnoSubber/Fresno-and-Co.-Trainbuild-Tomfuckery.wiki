@@ -10,19 +10,33 @@ Insert EE loco history here
 * Class 50 (EE Type 4)
 * Class 55 (EE Type 5)
 
-## The English Electric Co of Australia
+## The English Electric Company Of Australia
+* MRWA F Class
+* MRWA G Class
+* QR 1200 Class
+* QR 1250 Class
+* QR 1270 Class
 * QR 1300 Class
+* QR 1600 Class
+* QR 1620 Class
 * QR 2350/2370 Classes
 * SAR 350 Class
 * SAR 500 Class
 * SAR 800 Class
 * SAR 900 Class
+* TGR X/XA Class
+* TGR Y Class
 * TGR Z Class
 * TGR ZA Class
+* WAGR C Class
+* WAGR H Class
 * WAGR K Class/GML3-9
-* WAGR R/RA Classes
+* WAGR KA/R/RA Classes
 
-## North American Market Locomotives (Pre-1956)
+## Export Locomotives
+* JRC Class 81
+
+## North American Market Locomotives (1947-1952)
 ### Road Switchers
 * [DE660B](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/DE660B) ⛔/[DE880B](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/DE880B) ⛔
 * [DE660A](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/DE660A) ⛔/[DE880A](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/DE880A) ⛔
@@ -38,7 +52,7 @@ Insert EE loco history here
 * DE1290A1A ⛔/DE1760A1A ⛔
 * DE1290C ⛔/DE1760C ⛔
 
-## North American Market Locomotives (Post-1956)
+## North American Market Locomotives (1953-1956)
 ### Road Switchers
 * [RS75B](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/RS75B) ⛔/[RS110B](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/RS110B) ⛔
 * [RS75A](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/RS75A) ⛔/[RS110A](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/RS110A) ⛔
