@@ -1,6 +1,6 @@
 ![One of two seen by the SuSMeng himself](https://www.lakesiderailway.co.uk/wp-content/uploads/2013/03/20214_1.jpg)
 
-_Preserved 20 214 trundles along at the Lakeside & Haverthwaite Railway. Credit: L&HR Website_
+_Preserved 20 214 sits at the Lakeside & Haverthwaite Railway. Credit: L&HR Website_
 
 Originally designated as the English Electric Type 1 by British Railways before the adoption of TOPS, the Class 20s were the most successful Type 1 locomotives ordered as part of BR's 1955 Modernisation Plan. 228 examples were built from 1957 to 1968, by far the most numerous of the Type 1s. This is partly due to the failure of other locomotives within the same power range such as the Class 16 and Class 17.
 ## RLC PT2 Specific Information
@@ -17,14 +17,14 @@ Originally designated as the English Electric Type 1 by British Railways before 
 ***
 | Electrical System | - |
 | - | - |
-| Generator Max Current | 2,140A |
+| Generator Max Current | 1,070A |
 | Max Traction Motor (TM) Current | 1,070A |
 | Max Continuous TM Current | 600A |
 | Traction Motor Type | DC (EE 526) |
 | Factor Of Adhesion | 25% |
-| Transition Mode | Automatic w/ Selector |
-| Transition Groups | 2, 1, 1 ⚠ |
-| Transition Shunts | 1, 1, 0.75 ⚠ |
+| Transition Mode | Fully Automatic |
+| Transition Groups | 4, 2, 2 |
+| Transition Shunts | 1, 1, 0.5 |
 | Alternator Transition | No |
 | Traction Control | APR |
 | Dynamic Braking (DB) Mode (if used) | No |
@@ -40,7 +40,7 @@ Originally designated as the English Electric Type 1 by British Railways before 
 | Load Ramp Speed | 4A/Tick |
 | TM Overload Protection | No |
 | Starter Mode | Latched Prime, Manual Start |
-| Air Brake Schedule | 26L |
+| Air Brake Schedule | AH7 ⚠ |
 | Compressor CFM | 191.25cfm ([WABCo 3CDC](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 850rpm) |
 | Main Reservoir Volume | 32.4cu-ft ⚠ |
 ***
