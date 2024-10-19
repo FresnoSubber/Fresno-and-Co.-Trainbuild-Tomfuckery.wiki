@@ -1,4 +1,4 @@
-The RS75B is the base model in EE's "Road Switcher" line of locomotives from 1956 to 1968.
+The DE750B (renamed to RS75B in 1956) is the base model in EE's "Road Switcher" line of locomotives from 1953 to 1968.
 ## RLC PT2 Specific Information
 | General Info | - |
 | - | - |
@@ -9,19 +9,19 @@ The RS75B is the base model in EE's "Road Switcher" line of locomotives from 195
 | Traction Motors | 4 |
 | Minimum Weight | 185,000lbs |
 | Maximum Weight | 240,000lbs |
-| Model Base Speed | 55mph |
-| Top Speed | 55mph, 60mph, 65mph, 70mph, 75mph |
+| Model Base Speed | 45mph |
+| Top Speed | 45mph, 50mph, 55mph, 60mph, 65mph, 70mph, 75mph |
 ***
 | Electrical System | - |
 | - | - |
-| Generator Max Current | 2,140A |
+| Generator Max Current | 1,070A |
 | Max Traction Motor (TM) Current | 1,070A |
 | Max Continuous TM Current | 600A |
 | Traction Motor Type | DC (EE 526) |
 | Factor Of Adhesion | 25% |
 | Transition Mode | Fully Automatic |
-| Transition Groups | 2, 1, 1 ⚠ |
-| Transition Shunts | 1, 1, 0.5 ⚠ |
+| Transition Groups | 4, 2, 2 |
+| Transition Shunts | 1, 1, 0.5 |
 | Alternator Transition | No |
 | Traction Control | APR (2) |
 | Dynamic Braking (DB) Mode (if used) | No |
