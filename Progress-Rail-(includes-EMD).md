@@ -35,7 +35,7 @@ the fuckheads ruin everything they touch. makes hamilton and turner roll in thei
 
 ## EMD Stuff (back when it was decent)
 
-now for the better stuff. this will not include the Winton one-off engines without actual designations (ATSF 1, B&O 50, CB&Q 9900, etc), nor CB&Q 9908, or exports. Maybe in the future I will, but not now.
+now for the better stuff. this will not include exports. Maybe in the future I will, but not now.
 
 ### One offs
 * B&O 50
