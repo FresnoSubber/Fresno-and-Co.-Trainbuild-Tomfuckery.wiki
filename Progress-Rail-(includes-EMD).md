@@ -37,6 +37,12 @@ the fuckheads ruin everything they touch. makes hamilton and turner roll in thei
 
 now for the better stuff. this will not include the Winton one-off engines without actual designations (ATSF 1, B&O 50, CB&Q 9900, etc), nor CB&Q 9908, or exports. Maybe in the future I will, but not now.
 
+### One offs
+* B&O 50
+* ATSF 1
+* [[CB&Q 9900]]
+* CB&Q 9908
+
 ### Winton Engined Units
 * pre-SC
 * SC
@@ -90,6 +96,7 @@ now for the better stuff. this will not include the Winton one-off engines witho
 * GMDH-2 📄
 * GMDH-3
 * DH1
+* DH2
 * MRS-1
 
 ### Rebuilds (god why me)
