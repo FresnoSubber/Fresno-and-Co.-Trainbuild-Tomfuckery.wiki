@@ -1,4 +1,4 @@
-Just like [the official RLC PT2 Wiki](https://github.com/MagnumMacKivler/RLCPT2/wiki/Locomotive-Data-Sheets), this one also provides data sheets to allow people to replicate each diesel-electric locomotive model as realistically as possible.
+Just like [the official RLC PT2 Wiki](https://github.com/MagnumMacKivler/RLCPT2/wiki/Locomotive-Data-Sheets), this one also provides data sheets to allow people to replicate each diesel-electric locomotive model as realistically as possible. This one just sweeps up what the official one didn't, from certain locomotives to entire companies.
 
 ### Key
 📄 Locomotive that was catalogued but never built.
