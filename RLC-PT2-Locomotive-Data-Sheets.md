@@ -45,4 +45,6 @@ Krauss-Maffei (KM)
 
 Stadler Rail AG (SRAIL)
 
+Vulcan Iron Works (VIW)
+
 [[Wabtec (GE)]]
