@@ -17,4 +17,5 @@
 * [[Republic Locomotive]]
 * [[Siemens Mobility]]
 * Stadler
+* Vulcan Iron Works
 * [Wabtec (Includes GE)](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Wabtec-(GE))
