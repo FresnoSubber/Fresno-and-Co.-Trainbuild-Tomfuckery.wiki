@@ -33,7 +33,7 @@ The RP7BD is a weird one. Out of all of Railpower’s products, it was this one 
 
 | Miscellaneous| -|
 | ------------- | ------------- |
-|Head-End Power (HEP)| god GOD no|
+|Head-End Power (HEP)| good GOD no|
 |HEP Power Consumption| N/A|
 |HEP Standby/Run Mode| N/A|
 |Load Ramp Speed| 5 Amps/Tick ⚠️|
