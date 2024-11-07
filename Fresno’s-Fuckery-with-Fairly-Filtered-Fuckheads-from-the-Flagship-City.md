@@ -103,7 +103,7 @@ literally only exists because UP, NS, and CSX complained about not being able to
 | Component  | Equivalent Model|
 | ------------- | ------------- |
 | Base  | Use Fox's SD40-2 Frame|
-| Trucks  | Flexicoil Cs (since we don't have HTC models yet)|
+| Trucks  | HTC|
 | Engine Sounds | The Maybach MD650 or the CAT 3512 are the prime choices as they sound like semi-truck engines, but the MD870 works too. If you want something that has the same amount of cylinders though, people have recommended the VO8, albeit it runs at lower RPMs.|
 | Control Stand | EMD Modern|
 |Traction Motor sounds| EMD D77|
@@ -112,7 +112,7 @@ literally only exists because UP, NS, and CSX complained about not being able to
 | Component  | Equivalent Model|
 | ------------- | ------------- |
 | Base  | Use Fox's SD40-2 Frame|
-| Trucks  | Flexicoil Cs (since we don't have HTC models yet)|
+| Trucks  | HTC|
 | Engine Sounds | The Maybach MD650 or the CAT 3512 are the prime choices as they sound like semi-truck engines, but the MD870 works too. If you want something that has the same amount of cylinders though, people have recommended the VO8, albeit it runs at lower RPMs.|
 | Control Stand | EMD Modern|
 |Traction Motor sounds| EMD D77|
