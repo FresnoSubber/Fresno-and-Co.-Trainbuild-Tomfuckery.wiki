@@ -12,4 +12,4 @@ In 2019, Wabtec acquired GE Transportation. Basically anything you hear come fro
 
 # a reason to nuke erie 
 
-* BP44 (stupid fucking battery powered thing)
+* [[BP44]] (stupid fucking battery powered thing)
