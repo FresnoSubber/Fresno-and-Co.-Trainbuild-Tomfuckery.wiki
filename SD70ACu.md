@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/ed0be578-bac1-49b8-baac-9cd73e30731a)
+![image](https://github.com/user-attachments/assets/f8865384-3327-445b-914f-c6819a73cc29)
 
 _Canadian Pacific SD70ACU No. 7029 pulling many cargo (there's, like... 5 tankers)_
 
@@ -24,7 +24,7 @@ The SD70ACU is a rebuild performed by Norfolk Southern (those bastards) and Prog
 | Max Traction Motor (TM) Current | 1910 Amps (1) |
 | Max Continuous TM Current | 1910 Amps (1)|
 | Traction Motor Type | AC|
-| Factor Of Adhesion | 35% |
+| Factor Of Adhesion | 35% ⚠|
 | Transition Mode | Automatic, no Selector |
 | Transition Groups | 1 |
 | Transition Shunts | 1 |
