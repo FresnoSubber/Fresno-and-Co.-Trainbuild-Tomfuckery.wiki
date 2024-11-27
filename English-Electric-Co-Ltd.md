@@ -39,7 +39,7 @@ Insert EE loco history here
 ## North American Market Locomotives (1947-1952)
 ### Road Switchers
 * [DE660B](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/DE660B) ⛔/[DE880B](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/DE880B) ⛔
-* [DE660A](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/DE660A) ⛔/[DE880A](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/DE880A) ⛔
+* DE660A ⛔/DE880A ⛔
 * DE660C ⛔/DE880C ⛔
 
 ### Cab Units
