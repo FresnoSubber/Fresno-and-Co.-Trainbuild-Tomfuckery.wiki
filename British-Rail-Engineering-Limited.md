@@ -9,9 +9,9 @@ Insert BREL history here
 
 ## Export
 ### 2nd Generation
-* [D22BF](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/D22BF) ⛔/[D32BF](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/D32BF) ⛔/[D35BF](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/D35BF) ⛔
-* [D22CF](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/D22CF) ⛔/[D32CF](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/D32CF) ⛔/[D35CF](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/D35CF) ⛔
+* D22BF ⛔/D32BF ⛔/D35BF ⛔
+* D22CF ⛔/D32CF ⛔/D35CF ⛔
 
 ### 3rd Generation
-* [D33BF](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/D33BF) ⛔/[D40BF](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/D40BF) ⛔
-* [D33CF](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/D33CF) ⛔/[D40CF](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/D40CF) ⛔
+* D33BF ⛔/D40BF ⛔
+* D33CF ⛔/D40CF ⛔
