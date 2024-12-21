@@ -22,7 +22,7 @@ Insert EE loco history here
 * QR 2350/2370 Classes
 * SAR 350 Class
 * SAR 500 Class
-* SAR 800 Class
+* [SAR 800 Class](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/DE750B)
 * SAR 900 Class
 * TGR X/XA Class
 * TGR Y Class
@@ -34,7 +34,7 @@ Insert EE loco history here
 * WAGR KA/R/RA Classes
 
 # Export Locomotives
-* JRC Class 81
+* [JRC Class 81](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/DE750B)
 
 # North American Market Locomotives ⛔
 Basically the Australian market units on steroids.
@@ -46,7 +46,7 @@ Basically the Australian market units on steroids.
 
 ### 1953-1956
 * DE750A/DE1100A
-* DE750B/DE1100B
+* [DE750B](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/DE750B)/[DE1100B](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/DE1100B)
 * DE750C/DE1100C
 
 ### 1957-1959
