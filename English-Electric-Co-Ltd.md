@@ -70,7 +70,7 @@ TBD
 ## Mainline
 ### 1947-1952
 * DE1290B/DE1760B
-* DE1290C/DE1760C
+* DE1290C/[DE1760C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/DE1760C)
 
 ### 1953-1956
 * DE1395B/DE2045B
@@ -82,34 +82,20 @@ TBD
 
 ### 1960-1961
 * M153B/M195B/M204B
-* M153C/M195C/M204C
+* M153C/[M195C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/M195C)/M204C
 
 ### 1962-1965
 * M153B/M195B/M270B
-* M153C/M195C/M270C
+* M153C/[M195C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/M195C)/M270C
 
 ### 1966-1967
 * M153B/M195B/M303B
-* M153C/M195C/M303C
+* M153C/[M195C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/M195C)/[M303C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/M303C)
 
 ### 1968-1972
 * M195B/M303B
-* M195C/M303C
+* [M195C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/M195C)/[M303C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/M303C)
 
 ### 1973-1976
 * ML255B/ML342B/ML376B
-* ML255C/ML342C/ML376C
-
-## North American Market Locomotives (1953-1976)
-### Road Switchers
-* RS75B ⛔/RS110B ⛔
-* RS75A ⛔/RS110A ⛔
-* RS75C ⛔/RS110C ⛔
-
-### Mainline (1964 Series)
-* M195C ⛔
-* M303C ⛔
-
-### Mainline (1973 Series)
-* ML202C ⛔/ML255C ⛔
-* ML342C ⛔/ML376C ⛔
+* [ML255C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/ML255C)/[ML342C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/ML342C)/[ML376C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/ML376C)
