@@ -1,4 +1,4 @@
-The chonkiest loco EE could ever dream of.
+Britain's SD45-2, M636 or U36C/C36-7.
 ## RLC PT2 Specific Information
 | General Info | - |
 | - | - |
