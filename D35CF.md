@@ -9,8 +9,8 @@ Britain's SD45-2.
 | Traction Motors | 6 |
 | Minimum Weight | 360,000lbs |
 | Maximum Weight | 420,000lbs |
-| Model Base Speed | 50mph |
-| Top Speed | 50mph, 55mph, 60mph, 65mph, 70mph, 75mph, 80mph, 85mph, 90mph, 95mph, 100mph |
+| Model Base Speed | 60mph |
+| Top Speed | 60mph, 65mph, 70mph, 75mph, 80mph, 85mph, 90mph, 95mph, 100mph |
 ***
 | Electrical System | - |
 | - | - |
