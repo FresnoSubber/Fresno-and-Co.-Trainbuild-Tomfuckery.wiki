@@ -4,8 +4,8 @@ Insert BREL history here
 ## British Rail
 * Class 41 (HSDT)
 * Class 43 (HST)
-* Class 56
-* Class 58 (Standard Export Locomotive)
+* [Class 56](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/BR-Class-56)
+* [Class 58 (Standard Export Locomotive)](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/BR-Class-58)
 
 ## Export
 ### 2nd Generation
