@@ -14,8 +14,8 @@ Likely would have had been using the cores of secondhand ALCOs, notably the SAR 
 ***
 | Electrical System | - |
 | - | - |
-| Generator Max Current | 2,140A |
-| Max Traction Motor (TM) Current | 1,070A |
+| Generator Max Current | 5,400A  |
+| Max Traction Motor (TM) Current | 1,000A |
 | Max Continuous TM Current | 600A |
 | Traction Motor Type | DC (GE 761 ⚠) |
 | Factor Of Adhesion | 25% |
