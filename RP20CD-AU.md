@@ -1,4 +1,4 @@
-Likely would have had been using the cores of secondhand ALCOs, notably the SAR 830 Class.
+Likely would be using the cores of secondhand ALCOs, notably the SAR 830 Class.
 
 ## RLC PT2 Specific Information
 | General Info | - |
