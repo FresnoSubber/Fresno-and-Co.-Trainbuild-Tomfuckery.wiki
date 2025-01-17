@@ -15,5 +15,8 @@ The Knoxville Locomotive Works is in… well… Knoxville, Tennessee. It was for
 * QST30
 * 44AC-T4
 
+## what the fuck???
+* Q19-2.4GH
+
 ## Ficticious
 * [[M424M]] ⛔ 
