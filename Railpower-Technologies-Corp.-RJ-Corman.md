@@ -16,6 +16,7 @@ If you want to know what to use for these guys, follow this link [here](https://
 ## Four Axles
 * [[RP7BD]] 📄
 * [[RP14BD]]
+* RP18GP (UP Specific Genset)
 * [[RP20BD]]
 * RS23BD
 
