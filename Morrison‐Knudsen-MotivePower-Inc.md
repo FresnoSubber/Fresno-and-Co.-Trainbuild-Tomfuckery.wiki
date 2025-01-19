@@ -7,6 +7,7 @@
 
 ## GE Rebuilds
 * [[TE70-4S]] 🛠
+* TE53-4E 🛠
 
 ## 1990s Era Switchers
 * MK1200G
