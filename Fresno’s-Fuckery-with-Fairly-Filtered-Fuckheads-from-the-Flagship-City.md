@@ -38,12 +38,16 @@ Except if you’re talking about the RS23BD. What the fuck were they doing in Er
 
 ![image](https://github.com/user-attachments/assets/5ed5e8ae-5dc4-4d74-8c0d-6b4f54b4ac2f)
 
+then there’s Sierra 193. what the fuck is this.
+
+![image](https://github.com/user-attachments/assets/4f56b30d-02bd-4008-8fb8-628a84144dcd)
+
 
 All Railpower genset products are diesel-electrics, and all are usually rebuilt from EMD GP9s and GE B-Boats, although, in theory, you could turn ANY hood unit into a genset (although why would you turn an ES44AC into one if I see one I will ask if you are genuinely okay). 
 
 ### Electricals
 
-This one is a little weird. I guess Railpower did their own electronics??? I have no clue. One thing that remains the same however is the traction motors, which is why it’s CRITICAL that you do research on the core unit too, and not just what you want.
+This one is a little weird. I guess Railpower did their own electronics??? I have no clue. One thing that remains the same however is the traction motors, which is why it’s CRITICAL that you do research on the core unit too, and not just what you want from Railpower.
 
 
 ## Chapter 1: 4 Axles
@@ -117,7 +121,7 @@ literally only exists because UP, NS, and CSX complained about not being able to
 | Control Stand | EMD Modern|
 |Traction Motor sounds| EMD D77|
 
-## Chapter 3: Hybrids
+## Chapter 3: Hybrids and Horseshit
 
 Railpower's main goal was to ~~blow up~~ come up with a railroad alternative to diesel. They caught on a bit less than Hybrid Cars but whatever.
 
@@ -131,5 +135,16 @@ the only thing that could even be considered close to a success with this hybrid
 | Engine Sounds | Don't use an engine sound. Use Mag's HEP Soundulator and slap in a KTA-19 or a 4BT into that sucker. The C9 was used purely as a generator for the batteries.|
 | Control Stand | EMD Modern is the usual choice for Railpower products.|
 |Traction Motor sounds| Blomberg B equipped units tend to use the D77 traction motor, while the FB-2 use 752s.|
+
+### Sierra Northern 193 (No designation yet)
+demon.
+
+| Component  | Equivalent Model|
+| ------------- | ------------- |
+| Base  | Use the BXX-7|
+| Trucks  |  FB-2|
+| Engine Sounds | Dude I don’t fucking know, fan sounds????|
+| Control Stand | EMD Modern is the usual choice for Railpower products.|
+|Traction Motor sounds| 752|
 
 
