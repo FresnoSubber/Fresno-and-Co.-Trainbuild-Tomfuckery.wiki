@@ -7,7 +7,9 @@ Railpower Technologies was formed in 2001 in Vancouver, British Columbia by a Fr
 
 Not like they had a problem with diesel however. In fact, most of their products were actually diesel powered gensets such as their very popular RP20BDs. These usually used GE Dash 7 and GP9 bases, and similar approaches for other models such as the SD40-2 for the RP20CD.
 
-One thing that they DID have a problem though was the fact that the company was about to get swallowed by R.J. Corman and shat out as a subsidiary, in which they did in 2009 after they went bankrupt. Despite this, production continued in the plant at Erie, Pennsylvania, and the designs were even revised a bit. However, of course, as we know, the Genset was mainly a gimmick, and after R.J. Corman caught wind of this in 2020, Railpower was shut down, as was the production in Erie.
+One thing that they DID have a problem though was the fact that the company was about to get swallowed by R.J. Corman and shat out as a subsidiary, in which they did in 2009 after they went bankrupt. Despite this, production continued in the plant at Erie, Pennsylvania, and the designs were even revised a bit. However, of course, as we know, the Genset was mainly a gimmick, and after R.J. Corman caught wind of this in 2020, Railpower was shut down, as was the production in Erie
+
+Most recently in Early February of 2025, the Sierra Northern Railroad of West Sacramento, California acquired the assets to Railpower. Does it mean that it’s back? Maybe, maybe not. Only time will tell.
 
 If you want to know what to use for these guys, follow this link [here](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Fresno%E2%80%99s-Fuckery-with-Fairly-Filtered-Fuckheads-from-the-Flagship-City). (WORK IN PROGRESS!!!)
 
