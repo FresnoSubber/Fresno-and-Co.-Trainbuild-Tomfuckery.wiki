@@ -4,7 +4,7 @@
 * [[Brookville Equipment Co.]]
 * [CRRC (includes CNR and CSR)](https://github.com/FresnoSubber/Trainbuild-Tomfuckery/wiki/China-Railway-Rolling-Stock-Corporation)
 * [[CalNev Locomotion]]
-* [English Electric](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/English-Electric-Co-Ltd)
+* [English Electric](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/The-English-Electric-Co.-Ltd)
 * Ingalls
 * [[Knoxville Locomotive Works]]
 * Krauss-Maffei 
