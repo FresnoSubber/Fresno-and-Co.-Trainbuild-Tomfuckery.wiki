@@ -9,6 +9,8 @@ Just like [the official RLC PT2 Wiki](https://github.com/MagnumMacKivler/RLCPT2/
 
 ⚠ Not verified or educated guess.
 
+`1957-1967` Timeline of when a certain locomotive model is available for (usually used when similar models were offered in two different time periods).
+
 ## Data sheets by manufacturer
 
 [[Brandt]]
@@ -19,7 +21,7 @@ Just like [the official RLC PT2 Wiki](https://github.com/MagnumMacKivler/RLCPT2/
 
 [China Railway Rolling Stock Corp. (CRRC)](https://github.com/FresnoSubber/Trainbuild-Tomfuckery/wiki/China-Railway-Rolling-Stock-Corporation)
 
-[English Electric Co Ltd (EE)](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/English-Electric-Co-Ltd)
+[The English Electric Co. Ltd (EE)](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/The-English-Electric-Co.-Ltd)
 
 Ingalls Shipbuilding (IS)
 
