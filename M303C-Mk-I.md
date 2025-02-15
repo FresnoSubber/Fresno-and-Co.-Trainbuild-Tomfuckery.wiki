@@ -4,29 +4,29 @@ Basically an American hood unit with Class 50 guts.
 | - | - |
 | Engine | EE 16CSVT Mk II |
 | Power Output | 3,035hp (2,700hp for traction) |
-| Bogie Type | EE CP7 (1) |
+| Bogie Type | EE CP7 |
 | Axles | 6 |
 | Traction Motors | 6 |
-| Minimum Weight | 350,000lbs |
+| Minimum Weight | 340,000lbs |
 | Maximum Weight | 400,000lbs |
 | Model Base Speed | TBD |
 | Top Speed | TBD |
 ***
 | Electrical System | - |
 | - | - |
-| Generator Max Current | 1,800A (EE 840/4B) (2) |
-| Max Traction Motor (TM) Current | 600A (2) |
-| Max Continuous TM Current | 500A ⚠ (2) |
+| Generator Max Current | 1,800A (EE 840/4B) |
+| Max Traction Motor (TM) Current | 600A |
+| Max Continuous TM Current | 500A ⚠ |
 | Traction Motor Type | DC (EE 538) |
-| Factor Of Adhesion | 25% (1) |
+| Factor Of Adhesion | 25% |
 | Transition Mode | Fully Automatic |
 | Transition Groups | 2, 2, 2 |
-| Transition Shunts | 1, 0.66, 0.33 ⚠ |
+| Transition Shunts | 1, 0.75, 0.5 ⚠ |
 | Alternator Transition | No |
-| Traction Control | APR (3) |
+| Traction Control | APR (1) |
 | Dynamic Braking (DB) Mode (if used) | Electrically Driven Blowers |
-| DB Max Current | 600A (2) |
-| DB Max Continuous Current | 500A (2) |
+| DB Max Current | 600A |
+| DB Max Continuous Current | 500A |
 | Blended Braking | No |
 ***
 | Miscellaneous | - |
@@ -37,15 +37,11 @@ Basically an American hood unit with Class 50 guts.
 | Load Ramp Speed | 4A/Tick |
 | TM Overload Protection | No |
 | Starter Mode | Latched Prime, Manual Start |
-| Air Brake Schedule | 26-L (4) |
+| Air Brake Schedule | 26-L (2) |
 | Compressor CFM | 191.25cu-ft ([WABCo 3CDC](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 850rpm) |
 | Main Reservoir Volume | 32.4cu-ft ⚠ |
 ***
 ### Notes
-(1) In 1968, EE unveiled and marketed their Low Weight Transfer bogie as a factory option. Choosing this bogie raises the Factor Of Adhesion to 29%.
+(1) APR + Sand is optional.
 
-(2) Post-1968 locomotives use the 548 type traction motor. Therefore, max generator current is 1,950A, max TM and DB current is 650A and max continuous TM and DB current is 520A.
-
-(3) APR + Sand is optional.
-
-(4) 6SL and 24-RL were optional.
+(2) 6SL and 24-RL were optional.
