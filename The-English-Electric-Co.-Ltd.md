@@ -72,14 +72,14 @@ Basically the Australian market units on steroids.
 ### 1957 Series
 * M139B/M139C `[1957-1959]`
 * M153B/M153C `[1960-1967]`
-* M195B/[M195C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/M195C) `[1960-1967]`
+* M195B/[M195C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/M195C-Mk-I) `[1960-1967]`
 * M204B/M204C `[1957-1961]`
 * M270B/M270C `[1962-1965]`
-* M303B/[M303C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/M303C) `[1966-1967]`
+* M303B/[M303C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/M303C-Mk-I) `[1966-1967]`
 
 ### 1968 Series
-* M195B/M195C
-* M303B/M303C
+* M195B/[M195C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/M195C-Mk-II)
+* M303B/[M195C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/M303C-Mk-II)
 
 ### 1973 Series
 * ML188B
