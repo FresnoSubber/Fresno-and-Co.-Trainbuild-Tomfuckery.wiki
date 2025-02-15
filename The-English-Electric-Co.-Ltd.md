@@ -79,7 +79,7 @@ Basically the Australian market units on steroids.
 
 ### 1968 Series
 * M195B/[M195C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/M195C-Mk-II)
-* M303B/[M195C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/M303C-Mk-II)
+* M303B/[M303C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/M303C-Mk-II)
 
 ### 1973 Series
 * ML188B
