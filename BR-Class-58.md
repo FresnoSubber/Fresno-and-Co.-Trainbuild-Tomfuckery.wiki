@@ -12,9 +12,9 @@
 ***
 | Electrical System | - |
 | - | - |
-| Alternator Max Current | 3,045A (BEM BA1101B) |
-| Max Traction Motor (TM) Current | 1,015A |
-| Max Continuous TM Current | 910A |
+| Alternator Max Current | 2,100A ⚠ |
+| Max Traction Motor (TM) Current | 700A ⚠ |
+| Max Continuous TM Current | 550A ⚠ |
 | Traction Motor Type | DC (BEM TM73-62) |
 | Factor Of Adhesion | 25% ⚠ |
 | Transition Mode | Fully Automatic |
@@ -32,12 +32,12 @@
 | Head End Power (HEP) | No |
 | HEP Consumption | N/A |
 | HEP Stand By/Run Mode | N/A |
-| Load Ramp Speed | 2A/Tick ⚠ |
-| TM Overload Protection | Yes ⚠ |
+| Load Ramp Speed | 2A/Tick |
+| TM Overload Protection | No ⚠ |
 | Starter Mode | Latched Prime, Manual Start |
 | Air Brake Schedule | PBL |
 | Compressor CFM | 225cfm ([WABCo 3CDC](https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 1,000rpm) ⚠ |
 | Main Reservoir Volume | 32.4cu-ft ⚠ |
 ***
 ### Notes
-(1) SEPEX (**Sep**arately **Ex**cited) wheelslip control was fitted to 58 050 as part of a trial to cure the Class 58's Achilles' heel, its high tendency to slip. If this is desired, set traction control to the ETC option.
+(1) SEPEX (**Sep**arately **Ex**cited) wheelslip control was fitted to 58 050 as part of a trial to cure the Class 58's Achilles' heel, its high tendency to slip. If this is desired, set traction control to the APR + Sand option.
