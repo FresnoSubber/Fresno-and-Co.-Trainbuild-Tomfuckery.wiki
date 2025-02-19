@@ -20,7 +20,7 @@
 | Factor Of Adhesion | 25% (1) |
 | Transition Mode | Fully Automatic (2) |
 | Transition Groups | 2, 2 |
-| Transition Shunts | 1, 0.55 ⚠ |
+| Transition Shunts | 1, 0.7 ⚠ |
 | Alternator Transition | No |
 | Traction Control | APR (3) |
 | Dynamic Braking (DB) Mode (if used) | Electrically Driven Blowers |
@@ -37,7 +37,7 @@
 | Factor Of Adhesion | 25% (1) |
 | Transition Mode | Fully Automatic (2) |
 | Transition Groups | 2, 2 |
-| Transition Shunts | 1, 0.55 ⚠ |
+| Transition Shunts | 1, 0.7 ⚠ |
 | Alternator Transition | No |
 | Traction Control | APR (3) |
 | Dynamic Braking (DB) Mode (if used) | Electrically Driven Blowers |
