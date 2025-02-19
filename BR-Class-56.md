@@ -3,7 +3,7 @@
 | - | - |
 | Engine | R-P 16RK3CT |
 | Power Output | 3,520hp (3,250hp for traction) |
-| Bogie Type | BREL/SLM CP2 (1) |
+| Bogie Type | SLM CP2 (1) |
 | Axles | 6 |
 | Traction Motors | 6 |
 | Weight | 276,000lbs |
@@ -12,9 +12,9 @@
 ***
 | Electrical System | - |
 | - | - |
-| Alternator Max Current | 3,045A (BEM BA1101A) |
-| Max Traction Motor (TM) Current | 1,015A |
-| Max Continuous TM Current | 910A |
+| Alternator Max Current | 2,100A ⚠ |
+| Max Traction Motor (TM) Current | 700A ⚠ |
+| Max Continuous TM Current | 550A ⚠ |
 | Traction Motor Type | DC (BEM TM73-62) |
 | Factor Of Adhesion | 25% ⚠ |
 | Transition Mode | Fully Automatic |
@@ -32,7 +32,7 @@
 | Head End Power (HEP) | No |
 | HEP Consumption | N/A |
 | HEP Stand By/Run Mode | N/A |
-| Load Ramp Speed | 2A/Tick ⚠ |
+| Load Ramp Speed | 2A/Tick |
 | TM Overload Protection | No |
 | Starter Mode | Latched Prime, Manual Start |
 | Air Brake Schedule | Davies & Metcalfe E70 |
