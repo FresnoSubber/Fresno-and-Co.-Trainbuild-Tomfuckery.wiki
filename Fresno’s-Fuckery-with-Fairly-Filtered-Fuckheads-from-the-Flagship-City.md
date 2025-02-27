@@ -60,8 +60,7 @@ By far, Railpower’s most popular diesel product was the RP20BD, with 129 units
 | ------------- | ------------- |
 | Base  | Use EMD General Purpose units or the BXX-7|
 | Trucks  | The GPs use Blomberg Bs, the B-Boat uses an FB-2|
-| Engine Sounds | The Maybach MD650 or the CAT 3512 are the prime choices as they sound like semi-truck engines, but the MD870 works too. If you want something that has the same amount of cylinders though, people have recommended the VO8, albeit it runs at lower RPMs.|
-| Control Stand | EMD Modern is the usual choice for Railpower products.|
+| Engine Sounds | Really depends. Railpowers used QSK19s and Deutz TCD2015V08s. We do have a QSK19 soundset so use that, but for the Deutz, you’re best off using the MWM RHS518.|
 |Traction Motor sounds| Blomberg B equipped units tend to use the D77 traction motor, while the FB-2 use 752s.|
 
 ### RP14BD
@@ -71,7 +70,7 @@ a lie. there's only 1334 horsepower.
 | ------------- | ------------- |
 | Base  | EMD General Purpose or SW1500|
 | Trucks  | Blomberg B, *maybe* Flexicoil B|
-| Engine Sounds | The Maybach MD650 or the CAT 3512 are the prime choices as they sound like semi-truck engines, but the MD870 works too. If you want something that has the same amount of cylinders though, people have recommended the VO8, albeit it runs at lower RPMs.|
+| Engine Sounds | Really depends. Railpowers used QSK19s and Deutz TCD2015V08s. We do have a QSK19 soundset so use that, but for the Deutz, you’re best off using the MWM RHS518.|
 | Control Stand | EMD Modern|
 |Traction Motor sounds| EMD D77 |
 
@@ -82,7 +81,7 @@ why in the ever-loving fuck would you make this
 | ------------- | ------------- |
 | Base  | EMD General Purpose or SW1500|
 | Trucks  | Blomberg B, *maybe* Flexicoil B|
-| Engine Sounds | The Maybach MD650 or the CAT 3512 are the prime choices as they sound like semi-truck engines, but the MD870 works too. If you want something that has the same amount of cylinders though, people have recommended the VO8, albeit it runs at lower RPMs.|
+| Engine Sounds | Really depends. Railpowers used QSK19s and Deutz TCD2015V08s. We do have a QSK19 soundset so use that, but for the Deutz, you’re best off using the MWM RHS518.|
 | Control Stand | EMD Modern|
 |Traction Motor sounds| EMD D77 |
 
@@ -108,7 +107,7 @@ literally only exists because UP, NS, and CSX complained about not being able to
 | ------------- | ------------- |
 | Base  | Use Fox's SD40-2 Frame|
 | Trucks  | HTC|
-| Engine Sounds | The Maybach MD650 or the CAT 3512 are the prime choices as they sound like semi-truck engines, but the MD870 works too. If you want something that has the same amount of cylinders though, people have recommended the VO8, albeit it runs at lower RPMs.|
+| Engine Sounds | Really depends. Railpowers used QSK19s and Deutz TCD2015V08s. We do have a QSK19 soundset so use that, but for the Deutz, you’re best off using the MWM RHS518.|
 | Control Stand | EMD Modern|
 |Traction Motor sounds| EMD D77|
 
@@ -117,7 +116,7 @@ literally only exists because UP, NS, and CSX complained about not being able to
 | ------------- | ------------- |
 | Base  | Use Fox's SD40-2 Frame|
 | Trucks  | HTC|
-| Engine Sounds | The Maybach MD650 or the CAT 3512 are the prime choices as they sound like semi-truck engines, but the MD870 works too. If you want something that has the same amount of cylinders though, people have recommended the VO8, albeit it runs at lower RPMs.|
+| Engine Sounds | Really depends. Railpowers used QSK19s and Deutz TCD2015V08s. We do have a QSK19 soundset so use that, but for the Deutz, you’re best off using the MWM RHS518.|
 | Control Stand | EMD Modern|
 |Traction Motor sounds| EMD D77|
 
