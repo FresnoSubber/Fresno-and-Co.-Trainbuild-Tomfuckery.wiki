@@ -17,8 +17,8 @@ Insert BR’s Diesel History and BREL’s history here.
 
 ## Export
 ### 2nd Generation
-* D22BF ⛔/D32BF ⛔/D35BF ⛔
-* D22CF ⛔/D32CF ⛔/D35CF ⛔
+* D22BF ⛔/D38BF ⛔/D38BF ⛔
+* D22CF ⛔/[D35CF](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/D35CF) ⛔/[D38CF](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/D38CF) ⛔
 
 ### 3rd Generation
 * D33BF ⛔/D40BF ⛔
