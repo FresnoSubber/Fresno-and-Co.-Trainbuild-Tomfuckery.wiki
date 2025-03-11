@@ -11,7 +11,7 @@ One thing that they DID have a problem though was the fact that the company was 
 
 Most recently in Early February of 2025, the Sierra Northern Railroad of West Sacramento, California acquired the assets to Railpower. Does it mean that it’s back? Maybe, maybe not. Only time will tell.
 
-If you want to know what to use for these guys, follow this link [here](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Fresno%E2%80%99s-Fuckery-with-Fairly-Filtered-Fuckheads-from-the-Flagship-City). (WORK IN PROGRESS!!!)
+If you want to know what to use for these guys, follow this link [here](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Fresno%E2%80%99s-Fuckery-with-Fairly-Filtered-Fuckheads-from-the-Flagship-City).
 
 📄 Denotes a “paper engine”: something that was designed and catalogued, but never built.
 
