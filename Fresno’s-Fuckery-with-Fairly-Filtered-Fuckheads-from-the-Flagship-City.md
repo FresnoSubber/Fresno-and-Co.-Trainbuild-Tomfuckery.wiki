@@ -122,6 +122,7 @@ literally only exists because UP, NS, and CSX complained about not being able to
 |Traction Motor sounds| EMD D77|
 
 ### RP27CD/RP28CD
+NRE and Brookville would’ve pissed themselves if Railpower ever sold this behemoth.
 | Component  | Equivalent Model|
 | ------------- | ------------- |
 | Base  | Use Fox's SD40-2 Frame|
@@ -144,6 +145,28 @@ the only thing that could even be considered close to a success with this hybrid
 | Engine Sounds | Don't use an engine sound. Use Mag's HEP Soundulator and slap in a KTA-19 or a 4BT into that sucker. The C9 was used purely as a generator for the batteries.|
 | Control Stand | EMD Modern is the usual choice for Railpower products.|
 |Traction Motor sounds| Blomberg B equipped units tend to use the D77 traction motor, while the FB-2 use 752s.|
+
+### GG10B
+*confused unga bunga*
+
+| Component  | Equivalent Model|
+| ------------- | ------------- |
+| Base  | EMD General Purpose or SW|
+| Trucks  | Blomberg B, *maybe* Flexicoil B too|
+| Engine Sounds | Don't use an engine sound. Use Mag's HEP Soundulator and slap in a KTA-19 or a 4BT into that sucker. The C9 was used purely as a generator for the batteries.|
+| Control Stand | EMD Modern is the usual choice for Railpower products.|
+|Traction Motor sounds| D77|
+
+### GK10B
+my name’s not shane kid.
+
+| Component  | Equivalent Model|
+| ------------- | ------------- |
+| Base  | EMD SW series|
+| Trucks  | AAR Type A or Flexicoil B|
+| Engine Sounds | Don't use an engine sound. Use Mag's HEP Soundulator and slap in a KTA-19 or a 4BT into that sucker. The C9 was used purely as a generator for the batteries.|
+| Control Stand | EMD Modern is the usual choice for Railpower products.|
+|Traction Motor sounds| D77|
 
 ### Sierra Northern 193 (No designation yet)
 demon.
