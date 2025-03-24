@@ -23,7 +23,7 @@ Just like [the official RLC PT2 Wiki](https://github.com/MagnumMacKivler/RLCPT2/
 
 [The English Electric Co. Ltd (EE)](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/The-English-Electric-Co.-Ltd)
 
-[[Ingalls Shipbuilding (IS)]]
+[Ingalls Shipbuilding (IS)](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Ingalls-Shipbuilding)
 
 [Knoxville Locomotive Works (KLW)](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/Knoxville-Locomotive-Works)
 
