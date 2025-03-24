@@ -8,7 +8,6 @@ HORRORS
 
 # Locomotives (if only. if only.)
 
-* 3-S
-* 4-S
-* [[16-S]]
+* 3-S/4-S
+* 5-S/[[16-S]]
 * 17-A
