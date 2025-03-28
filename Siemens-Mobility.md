@@ -10,7 +10,7 @@ While Siemens’s first locomotive for the U.S. was the ACS64 in 2014, Siemens e
 
 ## Diesel Locomotives
 ### Passenger
-* ALC-42/ALC-42E
+* [[ALC-42]]/ALC-42E
 * SC-44/SC-42DM
 * SCB-40
 * SCV-42
