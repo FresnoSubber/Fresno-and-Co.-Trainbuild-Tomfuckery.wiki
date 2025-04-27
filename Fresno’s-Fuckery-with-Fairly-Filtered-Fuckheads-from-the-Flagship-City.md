@@ -66,6 +66,7 @@ By far, Railpower’s most popular diesel product was the RP20BD, with 129 units
 | Base  | Use EMD General Purpose units or the BXX-7|
 | Trucks  | The GPs use Blomberg Bs, the B-Boat uses an FB-2|
 | Engine Sounds | Really depends. Railpowers used QSK19s and Deutz TCD2015V08s. We do have a QSK19 soundset so use that, but for the Deutz, you’re best off using the MWM RHS518.|
+| Control Stand | EMD Modern|
 |Traction Motor sounds| Blomberg B equipped units tend to use the D77 traction motor, while the FB-2 use 752s.|
 
 ### RP18GP
@@ -75,6 +76,7 @@ god fucking damnit up. at least it’s a lot more specific than the norm.
 | ------------- | ------------- |
 | Base  | EMD General Purpose|
 | Trucks  | Blomberg Bs|
+| Control Stand | EMD Modern|
 | Engine Sounds | Cummins QSK19 (you really couldn’t Tier 4 a Deutz Railpower?)|
 |Traction Motor sounds| EMD D77|
 
