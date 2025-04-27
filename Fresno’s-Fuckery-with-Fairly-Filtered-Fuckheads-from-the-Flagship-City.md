@@ -34,6 +34,11 @@ If you didn’t want to feel the dread of thinking that you committed a sin like
 
 ![](https://www.elsbett.com/WebRoot/Store2/Shops/63102114/560E/2446/0D54/8AA4/46DD/C0A8/2BBA/3C25/TCD2015V8.png)
 
+You could technically throw any small engine in a Railpower as a genset, but if you didn't want a Deutz in your Railpower, they'll likely give you a unit with QSK19s on deck. These were mandatory post-2015, when EPA Tier 4 Emissions Standards came into effect.
+
+![image](https://github.com/user-attachments/assets/2e4ec5d2-cb5a-4e42-803b-a0674d97b6d5)
+
+
 Except if you’re talking about the RS23BD. What the fuck were they doing in Erie? Anyways, the RS23BD uses a QSK60… Wait RJ actually made a normal locomotive? What the fuck???
 
 ![image](https://github.com/user-attachments/assets/5ed5e8ae-5dc4-4d74-8c0d-6b4f54b4ac2f)
