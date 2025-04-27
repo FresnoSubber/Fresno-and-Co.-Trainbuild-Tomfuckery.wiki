@@ -16,7 +16,7 @@ The RP18GP can be somewhat considered as a spiritual successor to the RP20BD, or
 |Minimum Weight| 240,000 lbs (1)|
 |Maximum Weight| 285,000 lbs (1)|
 |Model Base Speed| 65 MPH|
-|Top Speed| 50, 65, 71, 77, 83, or 89|
+|Top Speed| 50, 65, 71, 77, 83, or 89 MPH|
 
 | Electrical System  |-|
 | ------------- | ------------- |
