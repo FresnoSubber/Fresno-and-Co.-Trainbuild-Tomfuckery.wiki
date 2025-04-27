@@ -32,6 +32,9 @@ If you want to know what to use for these guys, follow this link [here](https://
 * GG10B
 * GK10B (My name’s not Shane kid)
 
+## **demons.demons.demons.demons.demons.**
+* Sierra Northern 193
+
 ## HortonMotive (Oh god oh fuck)
 okay hear me out. imagine that RJ Corman never closed the operations in Erie, PA
 
