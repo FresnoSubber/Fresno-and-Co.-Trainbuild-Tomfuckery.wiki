@@ -12,6 +12,7 @@
 ## 1990s Era Switchers
 * MK1200G
 * MK1500D (later MP1500D)/MK2000D (later MP2000D)
+* MP2000C
 
 ## MKx000 Series
 * [MK4000C](https://github.com/FresnoSubber/Trainbuild-Tomfuckery/wiki/MK4000C) ⛔
