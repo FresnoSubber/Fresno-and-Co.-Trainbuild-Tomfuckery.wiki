@@ -159,7 +159,7 @@ the only thing that could even be considered close to a success with this hybrid
 | Base  | EMD General Purpose or SW|
 | Trucks  | Blomberg B, *maybe* Flexicoil B too|
 | Engine Sounds | Don't use an engine sound. Use Mag's HEP Soundulator and slap in a KTA-19 or a 4BT into that sucker. The C9 was used purely as a generator for the batteries.|
-| Control Stand | EMD Modern is the usual choice for Railpower products.|
+| Control Stand | EMD Modern|
 |Traction Motor sounds| D77|
 
 ### GK10B
@@ -170,7 +170,7 @@ my name’s not shane kid.
 | Base  | EMD SW series|
 | Trucks  | AAR Type A or Flexicoil B|
 | Engine Sounds | Don't use an engine sound. Use Mag's HEP Soundulator and slap in a KTA-19 or a 4BT into that sucker. The C9 was used purely as a generator for the batteries.|
-| Control Stand | EMD Modern is the usual choice for Railpower products.|
+| Control Stand | EMD Modern|
 |Traction Motor sounds| D77|
 
 ### Sierra Northern 193 (No designation yet)
@@ -181,7 +181,7 @@ demon.
 | Base  | Use the BXX-7|
 | Trucks  |  FB-2|
 | Engine Sounds | Dude I don’t fucking know, fan sounds????|
-| Control Stand | EMD Modern is the usual choice for Railpower products.|
+| Control Stand | EMD Modern|
 |Traction Motor sounds| 752|
 
 
