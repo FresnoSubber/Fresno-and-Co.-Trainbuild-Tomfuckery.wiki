@@ -4,7 +4,7 @@ _BNSF was weird with these things lol. This was just a BNSF thing only. Converte
 
 The whole point of Railpower was to revolutionize rail transport with the concept of Hybrid locomotives using a diesel generator and a battery bank. They were one of, if not, the first North American locomotive manufacturers to do this, starting with the GGS2000D, which could be considered the predecessor to the GG20B. Only difference was that the long hood was made higher for a taller generator and more batteries, and, of course, the cab (which BNSF opted not to have them lol!!!! funny!!!!).
 
-The GG20B was, of course, not as successful as other Railpower products like the RP20BD with 52 examples. Probably because battery technology was less developed then (**hint hint it still is. i’m looking at you class ones**). 
+The GG20B was, of course, not as successful as other Railpower products like the RP20BD with 55 examples. Probably because battery technology was less developed then (**hint hint it still is. i’m looking at you class ones**). 
 
 It was so meh that CP literally cancelled their order, and their engines ended up on Amtrak, BNSF, Railpower themselves, and the US Army.
 
@@ -36,7 +36,7 @@ _The BNSF Hydrogen test unit. Photo Credit: Nathan Zachman_
 
 | Electrical System  |-|
 | ------------- | ------------- |
-| Generator Max Current  | 3000 Amps (5)|
+| Battery Max Current  | 1200 Amps ⚠️ (5)|
 | Max TM Current  | 1500 Amps (5)|
 | Max Continuous TM Current | 900 Amps (5)|
 | Traction Motor Type | DC |
@@ -73,7 +73,7 @@ Notes:
 
 (4): If your base model is a Dash 7, the minimum weight would be 253,000 LBS, and maximum 280,000
 
-(5): Okay. This one’s a doozy. For FB2 Traction Motors, 6676.3 amps for Generator Max Current, 1776 Max TM Max Current, and 1370 for Max Continuous TM Current. 
+(5): Okay. This one’s a doozy. For FB2 Traction Motors, 1776 Max TM Max Current, and 1370 for Max Continuous TM Current. The Generator doesn’t exist for the batteries do it. Big whoop. Wanna fight about it?
 
 (6): Adhesion is 33.5% for the FB-2.
 
