@@ -30,7 +30,7 @@ _The BNSF Hydrogen test unit. Photo Credit: Nathan Zachman_
 | Axles | 4 |
 |Traction Motors| 4|
 |Minimum Weight| 238,000 lbs (4)|
-|Maximum Weight| 275,000 lbs (4)|
+|Maximum Weight| 280,000 lbs (4)|
 |Model Base Speed| 65 MPH|
 |Top Speed| 65, 70, or 86 MPH|
 
