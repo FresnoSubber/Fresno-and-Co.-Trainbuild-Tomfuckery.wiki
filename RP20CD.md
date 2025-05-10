@@ -33,8 +33,8 @@ Similarly to their 4 axle counterparts and even rival engines, the gensets were 
 | Traction Motor Type | DC |
 |Adhesion| 27% |
 |Transition Mode| Automatic with no Selector|
-|Transition Groups| 1 (4)|
-|Transition Shunts| 1 (4)|
+|Transition Groups| 2, 1, 1 (4)|
+|Transition Shunts| 1, 1, 0.5 (4)|
 |Generator Transition| Yes|
 |Traction Control| ETC|
 |Dynamic Braking Mode| Electronic Blowers|
