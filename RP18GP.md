@@ -11,12 +11,12 @@ The RP18GP can be somewhat considered as a spiritual successor to the RP20BD, or
 | Prime Mover  | Cummins QSK19R |
 | Horsepower  | 1800 |
 | Truck Type  | Blomberg B |
-| Axles | 4 |
+| Axles | 4|
 |Traction Motors| 4|
 |Minimum Weight| 240,000 lbs (1)|
 |Maximum Weight| 285,000 lbs (1)|
-|Model Base Speed| 65 MPH|
-|Top Speed| 50, 65, 71, 77, 83, or 89 MPH|
+|Model Base Speed| 65 MPH (1)|
+|Top Speed| 50, 65, 71, 77, 83, or 89 MPH (1)|
 
 | Electrical System  |-|
 | ------------- | ------------- |
@@ -26,8 +26,8 @@ The RP18GP can be somewhat considered as a spiritual successor to the RP20BD, or
 | Traction Motor Type | DC |
 |Adhesion| 25% |
 |Transition Mode| Automatic with no Selector|
-|Transition Groups| 1|
-|Transition Shunts| 1|
+|Transition Groups| 1 (1)|
+|Transition Shunts| 1 (1)|
 |Generator Transition| Yes|
 |Traction Control| ETC|
 |Dynamic Braking Mode| Electronic Blowers|
@@ -45,7 +45,7 @@ The RP18GP can be somewhat considered as a spiritual successor to the RP20BD, or
 |Start Mode| Fully Automatic Start|
 |Air Brake Schedule| 26-L|
 |Compressor CFM| 159 (Atlas GAR37 @ 2750 RPM) (2)|
-|Main Air Reservoir| 35 Cubic Feet ⚠️|
+|Main Air Reservoir| 35 Cubic Feet (1)⚠️|
 
 Notes:
 
