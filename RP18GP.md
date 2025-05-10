@@ -44,11 +44,11 @@ The RP18GP can be somewhat considered as a spiritual successor to the RP20BD, or
 |TM Overload Protection| No|
 |Start Mode| Fully Automatic Start|
 |Air Brake Schedule| 26-L|
-|Compressor CFM| 159 (Atlas GAR37 @ 2750 RPM)|
+|Compressor CFM| 159 (Atlas GAR37 @ 2750 RPM) (2)|
 |Main Air Reservoir| 35 Cubic Feet ⚠️|
 
 Notes:
 
 (1): Dependent on the core unit (Specs shown are based on the GP15-1).
 
-(2): Multiply this by 3, as these engines would have more than one generator. Hence the name "genset".
+(2): Multiply this by 3, as these engines would have more than one generator and compressor. Hence the name "genset".
