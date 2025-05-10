@@ -26,21 +26,21 @@ Today, BNSF made sure those things never saw the light of day ever again, NS 212
 | Truck Type  | AAR Type A (3)|
 | Axles | 4 |
 |Traction Motors| 4|
-|Minimum Weight| 248,000 lbs (4)|
-|Maximum Weight| 275,000 lbs (4)|
+|Minimum Weight| 248,000 lbs (3)|
+|Maximum Weight| 275,000 lbs (3)|
 |Model Base Speed| 45 MPH|
 |Top Speed| 45 MPH (3)|
 
 | Electrical System  |-|
 | ------------- | ------------- |
-| Generator Max Current  | 3000 Amps (5)|
-| Max TM Current  | 1500 Amps (5)|
-| Max Continuous TM Current | 1050 Amps (5)|
+| Generator Max Current  | 735 Amps (2)|
+| Max TM Current  | 1500 Amps (3)|
+| Max Continuous TM Current | 1050 Amps (3)|
 | Traction Motor Type | DC |
 |Adhesion| 25% |
 |Transition Mode| Automatic with no Selector|
-|Transition Groups| 1|
-|Transition Shunts| 1|
+|Transition Groups| 2, 2, 1, 1 (3)|
+|Transition Shunts| 1, 0.53, 1, 0.53 (3)|
 |Generator Transition| Yes|
 |Traction Control| ETC|
 |Dynamic Braking Mode| I don’t think any of them had them|
@@ -57,20 +57,20 @@ Today, BNSF made sure those things never saw the light of day ever again, NS 212
 |TM Overload Protection| No|
 |Start Mode| Fully Automatic Start|
 |Air Brake Schedule| 26-L|
-|Compressor CFM| 159 (Atlas GAR37 @ 2750 RPM)|
-|Main Air Reservoir| 33.8 Cubic Feet ⚠️|
+|Compressor CFM| 159 (Atlas GAR37 @ 2750 RPM) (4)|
+|Main Air Reservoir| 33.8 Cubic Feet (3) ⚠️|
 
 Notes:
 
 (1): While most Railpower products use Deutz engines, Cummins engines such as QSK19s were available.
 
-(2): If the above applies to what you’re doing, the horsepower would be increased to 1400 Horsepower, as the QSK19s are rated for 700 HP each.
+(2): If the above applies to what you’re doing, the horsepower would be increased to 1400 Horsepower, as the QSK19s are rated for 700 HP each. The QSK19 also has a max generator current of 900 Amps, using the Stamford HCI554F.
 
-(3): Theoretically Blomberg Bs and Flexicoil Bs work too. Both would have led to an increase from 45 to 65 MPH.
+(3): Depends on the core unit (Core specs based on the SW1500).
 
-(4): Look up the GP9 and MP15 Weights 
+(4): Multiply these variables by 2, for the separate engines. One generator per engine, one air compressor per engine. These things are fucking weird and I love that.
 
-(5): Look up the traction motor crap of those two too.
+
 
 
 
