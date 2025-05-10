@@ -27,7 +27,7 @@ Similarly to their 4 axle counterparts and even rival engines, the gensets were 
 
 | Electrical System  |-|
 | ------------- | ------------- |
-| Generator Max Current  | 6000 Amps |
+| Generator Max Current  | 735 Amps ⚠️ (3) |
 | Max TM Current  | 1500 Amps |
 | Max Continuous TM Current | 1050 Amps |
 | Traction Motor Type | DC |
@@ -51,7 +51,7 @@ Similarly to their 4 axle counterparts and even rival engines, the gensets were 
 |TM Overload Protection| No|
 |Start Mode| Fully Automatic Start|
 |Air Brake Schedule| 26-L|
-|Compressor CFM| 159 (Atlas GAR37 @ 2750 RPM)|
+|Compressor CFM| 159 (Atlas GAR37 @ 2750 RPM) (3)|
 |Main Air Reservoir| 35 Cubic Feet ⚠️|
 
 Notes:
@@ -60,3 +60,4 @@ Notes:
 
 (2): If the above applies to what you’re doing, the horsepower would be increased to 2100 Horsepower, as the QSK19s are rated for 700 HP each.
 
+(3): Multiply this by 3. Gensets had multiple generators and air compressors, hence their name.
