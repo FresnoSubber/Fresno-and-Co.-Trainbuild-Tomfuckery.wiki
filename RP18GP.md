@@ -20,7 +20,7 @@ The RP18GP can be somewhat considered as a spiritual successor to the RP20BD, or
 
 | Electrical System  |-|
 | ------------- | ------------- |
-| Generator Max Current  | 3000 Amps (1)|
+| Generator Max Current  | 900 Amps (2)|
 | Max TM Current  | 2350 Amps (1)|
 | Max Continuous TM Current | 920 Amps (1)|
 | Traction Motor Type | DC |
@@ -50,3 +50,4 @@ The RP18GP can be somewhat considered as a spiritual successor to the RP20BD, or
 Notes:
 
 (1): Dependent on the core unit (Specs shown are based on the GP15-1).
+(2): Multiply this by 3, as these engines would have more than one generator. Hence the name "genset".
