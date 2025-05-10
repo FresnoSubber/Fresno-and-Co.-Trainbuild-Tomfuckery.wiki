@@ -17,7 +17,7 @@ Similarly to their 4 axle counterparts and even rival engines, the gensets were 
 | ------------- | ------------- |
 | Prime Mover  | Deutz TCD2015V08 x3 (1)|
 | Horsepower  | 2001 (2)|
-| Truck Type  | EMD HTC |
+| Truck Type  | EMD HTC (4)|
 | Axles | 6|
 |Traction Motors| 6|
 |Minimum Weight| 368,000 lbs (4)|
