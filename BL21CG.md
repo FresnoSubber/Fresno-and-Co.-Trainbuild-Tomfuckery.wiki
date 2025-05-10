@@ -12,24 +12,24 @@ Today, contrary to what sources say, 2101 is found mostly at the Port of Stockto
 | ------------- | ------------- |
 | Prime Mover  | Cummins QSK19L x3|
 | Horsepower  | 2100|
-| Truck Type  | Blomberg B |
+| Truck Type  | Blomberg B (2)|
 | Axles | 4 |
 |Traction Motors| 4|
-|Minimum Weight| 244,800 lbs |
-|Maximum Weight| 278,000 lbs |
-|Model Base Speed| 65 MPH|
-|Top Speed| 65, 71, 77, 83, 90, or 96 MPH|
+|Minimum Weight| 244,800 lbs (2)|
+|Maximum Weight| 278,000 lbs (2)|
+|Model Base Speed| 65 MPH (2)|
+|Top Speed| 65, 71, 77, 83, 90, or 96 MPH (2)|
 
 | Electrical System  |-|
 | ------------- | ------------- |
-| Generator Max Current  | 3000 Amps |
-| Max TM Current  | 1500 Amps |
-| Max Continuous TM Current | 1050 Amps |
+| Generator Max Current  | 900 Amps (1)|
+| Max TM Current  | 1500 Amps (2)|
+| Max Continuous TM Current | 1050 Amps (2)|
 | Traction Motor Type | DC |
 |Adhesion| 25%|
 |Transition Mode| Automatic with no Selector|
-|Transition Groups| 1|
-|Transition Shunts| 1|
+|Transition Groups| 1 (2)|
+|Transition Shunts| 1 (2)|
 |Generator Transition| Yes|
 |Traction Control| ETC|
 |Dynamic Braking Mode| Electronic Blowers|
@@ -46,5 +46,9 @@ Today, contrary to what sources say, 2101 is found mostly at the Port of Stockto
 |TM Overload Protection| No|
 |Start Mode| Fully Automatic Start|
 |Air Brake Schedule| 26-L|
-|Compressor CFM| 159 (Atlas GAR37 @ 2750 RPM)|
-|Main Air Reservoir| 33.8 Cubic Feet ⚠️|
+|Compressor CFM| 159 (Atlas GAR37 @ 2750 RPM) (1)|
+|Main Air Reservoir| 33.8 Cubic Feet (2) ⚠️|
+
+## Notes:
+
+(1): Multiply these values by 3. These engines had 3 air compressors and 3 separate generators.
