@@ -28,7 +28,7 @@ Today, BNSF made sure those things never saw the light of day ever again, NS 212
 |Traction Motors| 4|
 |Minimum Weight| 248,000 lbs (3)|
 |Maximum Weight| 275,000 lbs (3)|
-|Model Base Speed| 45 MPH|
+|Model Base Speed| 45 MPH (3)|
 |Top Speed| 45 MPH (3)|
 
 | Electrical System  |-|
