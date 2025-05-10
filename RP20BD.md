@@ -23,18 +23,18 @@ As of 2024, none of the RP20BDs on Class Is are still serving them. Nowadays, sh
 | Truck Type  | Blomberg B (3)|
 | Axles | 4 |
 |Traction Motors| 4|
-|Minimum Weight| 238,000 lbs (4)|
-|Maximum Weight| 275,000 lbs (4)|
+|Minimum Weight| 238,000 lbs (3)|
+|Maximum Weight| 275,000 lbs (3)|
 |Model Base Speed| 65 MPH|
 |Top Speed| 65, 70, or 86 MPH|
 
 | Electrical System  |-|
 | ------------- | ------------- |
-| Generator Max Current  | 3000 Amps (5)|
-| Max TM Current  | 1500 Amps (5)|
-| Max Continuous TM Current | 900 Amps (5)|
+| Generator Max Current  | 735 Amps (2)(4)|
+| Max TM Current  | 1500 Amps (3)|
+| Max Continuous TM Current | 900 Amps (3)|
 | Traction Motor Type | DC |
-|Adhesion| 25% (6)|
+|Adhesion| 25% (3)|
 |Transition Mode| Automatic with no Selector|
 |Transition Groups| 1|
 |Transition Shunts| 1|
@@ -54,22 +54,20 @@ As of 2024, none of the RP20BDs on Class Is are still serving them. Nowadays, sh
 |TM Overload Protection| No|
 |Start Mode| Fully Automatic Start|
 |Air Brake Schedule| 26-L|
-|Compressor CFM| 159 (Atlas GAR37 @ 2750 RPM)|
-|Main Air Reservoir| 35 Cubic Feet ⚠️|
+|Compressor CFM| 159 (Atlas GAR37 @ 2750 RPM) (4)|
+|Main Air Reservoir| 35 Cubic Feet (3) ⚠️|
 
 Notes:
 
 (1): While most Railpower products use Deutz engines, Cummins engines such as QSK19s were available.
 
-(2): If the above applies to what you’re doing, the horsepower would be increased to 2100 Horsepower, as the QSK19s are rated for 700 HP each.
+(2): If the above applies to what you’re doing, the horsepower would be increased to 2100 Horsepower, as the QSK19s are rated for 700 HP each. The Max Generator Current would be 900 Amps, as the QSK19 uses the Stamford HCI544F.
 
-(3): If your base model is a Dash 7, use FB-2s.
+(3): These stats vary depending on the core unit (core unit here is based on the GP9).
 
-(4): If your base model is a Dash 7, the minimum weight would be 253,000 LBS, and maximum 280,000
+(4): Multiply these variables by 3 to represent the 3 different generator sets. 
 
-(5): Okay. This one’s a doozy. For FB2 Traction Motors, 6676.3 amps for Generator Max Current, 1776 Max TM Max Current, and 1370 for Max Continuous TM Current. 
 
-(6): Adhesion is 33.5% for the FB-2.
 
 
 
