@@ -36,8 +36,8 @@ As of 2024, none of the RP20BDs on Class Is are still serving them. Nowadays, sh
 | Traction Motor Type | DC |
 |Adhesion| 25% (3)|
 |Transition Mode| Automatic with no Selector|
-|Transition Groups| 1|
-|Transition Shunts| 1|
+|Transition Groups| 2, 2, 1, 1 (3)|
+|Transition Shunts| 1, 0.75, 1, 0.75 (3)|
 |Generator Transition| Yes|
 |Traction Control| ETC|
 |Dynamic Braking Mode| Electronic Blowers|
