@@ -25,8 +25,8 @@ As of 2024, none of the RP20BDs on Class Is are still serving them. Nowadays, sh
 |Traction Motors| 4|
 |Minimum Weight| 238,000 lbs (3)|
 |Maximum Weight| 275,000 lbs (3)|
-|Model Base Speed| 65 MPH|
-|Top Speed| 65, 70, or 86 MPH|
+|Model Base Speed| 65 MPH (3)|
+|Top Speed| 65, 70, or 86 MPH (3)|
 
 | Electrical System  |-|
 | ------------- | ------------- |
