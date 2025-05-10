@@ -8,7 +8,7 @@ The RP18GP can be somewhat considered as a spiritual successor to the RP20BD, or
 
 | General Info  |-|
 | ------------- | ------------- |
-| Prime Mover  | Cummins QSK19 |
+| Prime Mover  | Cummins QSK19R |
 | Horsepower  | 1800 |
 | Truck Type  | Blomberg B |
 | Axles | 4 |
