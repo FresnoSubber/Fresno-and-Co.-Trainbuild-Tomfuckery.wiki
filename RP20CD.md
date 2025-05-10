@@ -20,10 +20,10 @@ Similarly to their 4 axle counterparts and even rival engines, the gensets were 
 | Truck Type  | EMD HTC |
 | Axles | 6|
 |Traction Motors| 6|
-|Minimum Weight| 368,000 lbs |
-|Maximum Weight| 420,000 lbs |
-|Model Base Speed| 65 MPH|
-|Top Speed| 65, 70, 76, or 82 MPH|
+|Minimum Weight| 368,000 lbs (4)|
+|Maximum Weight| 420,000 lbs (4)|
+|Model Base Speed| 65 MPH (4)|
+|Top Speed| 65, 70, 76, or 82 MPH (4)|
 
 | Electrical System  |-|
 | ------------- | ------------- |
@@ -33,8 +33,8 @@ Similarly to their 4 axle counterparts and even rival engines, the gensets were 
 | Traction Motor Type | DC |
 |Adhesion| 27% |
 |Transition Mode| Automatic with no Selector|
-|Transition Groups| 1|
-|Transition Shunts| 1|
+|Transition Groups| 1 (4)|
+|Transition Shunts| 1 (4)|
 |Generator Transition| Yes|
 |Traction Control| ETC|
 |Dynamic Braking Mode| Electronic Blowers|
@@ -52,12 +52,14 @@ Similarly to their 4 axle counterparts and even rival engines, the gensets were 
 |Start Mode| Fully Automatic Start|
 |Air Brake Schedule| 26-L|
 |Compressor CFM| 159 (Atlas GAR37 @ 2750 RPM) (3)|
-|Main Air Reservoir| 35 Cubic Feet ⚠️|
+|Main Air Reservoir| 35 Cubic Feet (4) ⚠️|
 
 Notes:
 
 (1): While most Railpower products use Deutz engines, Cummins engines such as QSK19s were available. After 2015, most Railpower units were STRICTLY QSK powered.
 
-(2): If the above applies to what you’re doing, the horsepower would be increased to 2100 Horsepower, as the QSK19s are rated for 700 HP each.
-
+(2): If the above applies to what you’re doing, the horsepower would be increased to 2100 Horsepower, as the QSK19s are rated for 700 HP each. The Max Generator Current would also be 900, as the QSK19s used the Stamford HCI554F.
+ 
 (3): Multiply this by 3. Gensets had multiple generators and air compressors, hence their name.
+
+(4): Specs may differ with the donor unit (Specs are based on the SD40-2).
