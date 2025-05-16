@@ -1,6 +1,6 @@
-![](https://www.trains.com/wp-content/uploads/2023/11/TRN_Napa_new_engine_1_Gillman-768x432.jpg)
+![](https://cdn.discordapp.com/attachments/1066609171975376938/1372932778378919997/IMG_6060.jpg?ex=682892ca&is=6827414a&hm=ce0b36bb7d2c1002a7ae720039730f05625345fc53e26a0a91c07c318f3822fb&)
 
-_One Napa Valley Wine Train’s NZE15Bs. These were rather controversial engines, as they were rostered to displace the old ALCOs that have been running on the NVWT since 1989_
+_AL Gilbert’s NZE15BE. This unit replaced a GP10 at the grain elevator in Keyes, not far from Turlock, CA. Photo Credit: FresnoSubber_
 
 The SE15B, later the NZE15B, is Knoxville’s response for a heavy duty switcher/light duty branchline worker. It is for this reason why railroads like the Napa Valley Wine Train and SEPTA went for these engines, for their proven reliability. They can have the old NRE Cab, or can be an end-cab switcher. 
 
