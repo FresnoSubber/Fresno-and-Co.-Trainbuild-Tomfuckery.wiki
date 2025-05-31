@@ -1,4 +1,6 @@
-![](https://cdn.discordapp.com/attachments/1066609171975376938/1372932778378919997/IMG_6060.jpg?ex=682892ca&is=6827414a&hm=ce0b36bb7d2c1002a7ae720039730f05625345fc53e26a0a91c07c318f3822fb&)
+
+![IMG_6060](https://github.com/user-attachments/assets/24d25053-cbe9-437a-af5a-b90f383f24b1)
+
 
 _AL Gilbert’s NZE15BE. This unit replaced a GP10 at the grain elevator in Keyes, not far from Turlock, CA. Photo Credit: FresnoSubber_
 
