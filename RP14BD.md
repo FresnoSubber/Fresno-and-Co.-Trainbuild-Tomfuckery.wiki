@@ -15,7 +15,7 @@ Despite this, railroads converted/purchased them. 3 of them did. KCS, NS, and BN
 
 Yeah it didn’t take long for them to shid in cup as a tow truck once said. 
 
-Today, BNSF made sure those things never saw the light of day ever again, NS 2120 is stored in Roanoke while 2121 was sold to LTEX in 2020, and KCS’s converted units were auctioned off to Motive Rail Industries of Scott City, Missouri in 2019.
+Today, BNSF made sure those things never saw the light of day ever again, NS 2120 is stored in Roanoke while 2121 was sold to LTEX in 2020, and KCS’s converted units were auctioned off to Motive Rail Industries of Scott City, Missouri in 2019. As of 2025, the Sierra Northern has got a hold of the former KCS units.
 
  # Technical Specifications
 
