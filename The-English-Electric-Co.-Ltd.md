@@ -61,6 +61,10 @@ Basically the Australian market units on steroids.
 * RS188A/RS188B/RS188C
 
 ## Mainline
+
+### Pre-1947
+* [[A1AA1A-DE]]
+
 ### 1947 Series
 * DE1290B/DE1290C
 * DE1760B/[DE1760C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/DE1760C)
