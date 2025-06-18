@@ -1,4 +1,5 @@
-I'm just gonna say this right now. This is completely custom. According to West, you could specify what kind of loco you'd want it to be built similar to or some shit like that (EMD F3 for example) and EE would send out the parts to you to assemble the loco in a custom-made body. This is SPECIFICALLY how my fictional railroad, the Shasta Route, would have ordered their units.
+I'm just gonna say this right now. This is completely custom. According to West, you could specify what kind of loco you'd want it to be built similar to or some shit like that (EMD F3 for example) and EE would send out the parts to you to assemble the loco in a custom-made body. This is SPECIFICALLY how my fictional railroad, the Shasta Route, would have ordered units similar to EMD E Units and ALCO DL109s.
+
 
 General Info |-|
 | ------------- | ------------- |
