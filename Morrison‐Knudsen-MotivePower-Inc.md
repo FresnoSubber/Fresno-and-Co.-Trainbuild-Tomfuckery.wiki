@@ -2,6 +2,10 @@
 
 <Insert M-K Rail/MotivePower history here. And yes, that includes the bit where M-K had the license to build MLW products for the US market (MLW-US)>
 
+## MLW-US (1972-1994)
+* [HR616 (GE)](https://github.com/MagnumMacKivler/RLCPT2/wiki/HR-616)
+* [HR616 (HT/MELCO)](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/HR616)
+
 ## EMD Rebuilds
 * AT26C-2M/AT26HC-2M/JT26C-2M (AN CLF/CLP/ALF Classes) 🛠
 
@@ -37,3 +41,8 @@
 * MP45C ⛔
 * MP45AC ⛔
 * MP45AC-T4 ⛔
+
+## ALCo/MLW/BBD Export
+* RS-8 `DL532`
+* RSD-8 `DL531`
+* [CE615](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/CE615) `NSWGR 80 Class`
