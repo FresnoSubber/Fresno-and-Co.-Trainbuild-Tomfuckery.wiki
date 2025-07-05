@@ -87,7 +87,7 @@ now for the better stuff. this will not include exports. Maybe in the future I w
 ### 710 Engined Units
 * F59PH/F59PHI
 * F69PHAC
-* [SD75M] (https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/SD75M)
+* [[SD75M]]
 
 ### Miscellaneous 
 * Model 40
