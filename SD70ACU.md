@@ -45,9 +45,9 @@ The SD70ACU is an SD90MAC that has been rebuilt to replace its Siemens electrica
 | TM Overload Protection | N/A |
 | Starter Mode | Fully Automatic Start |
 | Air Brake Schedule | 26L |
-| Compressor CFM | 274.3125 ([Gardner-Denver WBO] (https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 950rpm) ⚠ |
-| Main Reservoir Volume | 33.8cu-ft ⚠ |
+| Compressor CFM | 254 ([Gardner-Denver WBO] (https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 950rpm) ⚠ |
+| Main Reservoir Volume | 35cu-ft ⚠ |
 
 ### Notes
 
-(1) AC electrical gear is _three-phase_. Value shown here is for a single phase; the value used by RLC PT2 should be **3 times** the value shown. This is done by typing "*3" (without quotes) after the number value when editing the locomotive config in the E2 editor.
+(1) Later units were fitted with automatic starters in the cab.
