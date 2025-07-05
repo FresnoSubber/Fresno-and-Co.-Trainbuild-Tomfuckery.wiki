@@ -41,9 +41,9 @@ The SD70ACU is an SD90MAC that has been rebuilt to replace its Siemens electrica
 | Head End Power (HEP) | No |
 | HEP Consumption | N/A |
 | HEP Stand By/Run Mode | N/A |
-| Load Ramp Speed | 2A/Tick |
+| Load Ramp Speed | 1A/Tick |
 | TM Overload Protection | N/A |
-| Starter Mode | Manual Prime, Manual Start (1)|
+| Starter Mode | Fully Automatic Start |
 | Air Brake Schedule | 26L |
 | Compressor CFM | 274.3125 ([Gardner-Denver WBO] (https://github.com/MagnumMacKivler/RLCPT2/wiki/Compressor-Options) @ 950rpm) ⚠ |
 | Main Reservoir Volume | 33.8cu-ft ⚠ |
