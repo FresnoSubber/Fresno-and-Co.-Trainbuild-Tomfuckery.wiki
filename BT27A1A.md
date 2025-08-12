@@ -23,8 +23,8 @@ An American locomotive with Class 47 guts.
 | Traction Motor Type | DC (Brush TM64-68) |
 | Factor Of Adhesion | 25% |
 | Transition Mode | Fully Automatic |
-| Transition Groups | 1 (3)|
-| Transition Shunts | 1 ⚠ (3)|
+| Transition Groups | 2,1 (3)|
+| Transition Shunts | 1,1 ⚠ (3)|
 | Alternator Transition | No |
 | Traction Control | APR + Sand |
 | Dynamic Braking (DB) Mode (if used) | Electrically Driven Blowers |
@@ -50,5 +50,5 @@ An American locomotive with Class 47 guts.
 
 (2) The Class 47s powered by Sulzers were derated to run at 2580 Horsepower by the mid-1960s, so it's safe to assume that this will also apply here.
 
-(3) brush i fucking hate you. Some Class 47s apparently had Series-Parallel Transitions, and others straight Parallel Transitions. Why? I haven't the faintest fucking clue. The All Parallel Units would have 4260 Amps for the Max Generator Current. The Max Traction Motor Currents would remain the same. As for the steps and shunts: 2, 1 for Steps, 1, 1 for Shunts.
+(3) brush i fucking hate you. Some Class 47s apparently had Series-Parallel Transitions, and others straight Parallel Transitions. Why? I haven't the faintest fucking clue. The All Parallel Units would have 4260 Amps for the Max Generator Current. The Max Traction Motor Currents would remain the same. As for the steps and shunts: 1 for Steps, 1 for Shunts.
 
