@@ -1,6 +1,12 @@
 ![EE](https://upload.wikimedia.org/wikipedia/en/8/8c/English_Electric.png)
 
-Insert EE loco history here
+Formed in 1918 by merging 5 different companies, English Electric would start off with the Aviation Industry, but it would not be just that alone by the time the 1920s came around. Starting in 1923, EE introduced its very first locomotive, the electric New Zealand Railways EO Class. They would follow up on this with the Canadian National Z4a Class Electrics between 1924 and 1926. The production of electric locomotives were EE’s sole locomotives until 1936.
+
+In 1936, EE began offering its first diesel locomotives in the form of "Do-It-Yourself" kits, where they send the locomotives in pieces for the customer to assemble. Take the SAR 900 Class built in 1951 for example. This was how EE made its diesels for 11 years.
+
+In 1947, EE standardized its diesel locomotive line. They didn’t stop making the kits (see the aforementioned SAR 900 Class), but after EE standardized its locomotives, it was more few and far between.
+
+Cut to 1968 and oh that’s the General Electric Company of Britain consuming EE. GEC continued producing EE locomotives until 1976, when EE Rocklea was closed when the last engine, Tasmanian Government Railways’ ZA6, came out of the factory.
 
 # British Railways
 * Class 20 (EE Type 1)
