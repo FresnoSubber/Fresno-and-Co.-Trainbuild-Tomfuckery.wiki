@@ -23,8 +23,8 @@ An American locomotive with Class 47 guts.
 | Traction Motor Type | DC (Brush TM64-68) |
 | Factor Of Adhesion | 25% |
 | Transition Mode | Fully Automatic |
-| Transition Groups | 1 (2)|
-| Transition Shunts | 1 ⚠ (2)|
+| Transition Groups | 1 (3)|
+| Transition Shunts | 1 ⚠ (3)|
 | Alternator Transition | No |
 | Traction Control | APR + Sand |
 | Dynamic Braking (DB) Mode (if used) | Electrically Driven Blowers |
