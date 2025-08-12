@@ -97,10 +97,3 @@ Basically the Australian market units on steroids.
 * ML342B/[ML342C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/ML342C)
 * ML376B/[ML376C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/ML376C)
 
-## Shasta Route (1976-1983)
-
-The Shasta Route and its existing subsidiary were avid customers of English Electric, so when the General Electric Company of the UK (not to be confused with the American GE) pulled out of the American Locomotive Market, they sold EE’s North American Assets to the Shasta Route, who would start making their own locomotives. This would last until the Shasta Route was bought out by the Sacramento Southeastern Railroad and when its subsidiary (Alameda & Contra Costa) was merged into the SSE, having the assets sold to another company. This mainly includes rebuilds and home brews, with more standardized locomotives being seen in the BREL page.
-
-* U28BE 🛠️
-* B330SR/C330SR
-* B352SR/C352SR
