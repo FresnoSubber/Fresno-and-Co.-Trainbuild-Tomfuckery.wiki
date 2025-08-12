@@ -17,7 +17,7 @@ An American locomotive with Class 47 guts.
 ***
 | Electrical System | - |
 | - | - |
-| Generator Max Current | 2130A (Brush TG160-60 Mk IV) (2) |
+| Generator Max Current | 2130A (Brush TG160-60 Mk IV) (3) |
 | Max Traction Motor (TM) Current | 1850A  |
 | Max Continuous TM Current | 710A  |
 | Traction Motor Type | DC (Brush TM64-68) |
