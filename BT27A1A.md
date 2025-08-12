@@ -26,7 +26,7 @@ An American locomotive with Class 47 guts.
 | Transition Groups | 1 (2)|
 | Transition Shunts | 1 ⚠ (2)|
 | Alternator Transition | No |
-| Traction Control | APR (4) |
+| Traction Control | APR + Sand |
 | Dynamic Braking (DB) Mode (if used) | Electrically Driven Blowers |
 | DB Max Current | 1850A |
 | DB Max Continuous Current | 710A |
