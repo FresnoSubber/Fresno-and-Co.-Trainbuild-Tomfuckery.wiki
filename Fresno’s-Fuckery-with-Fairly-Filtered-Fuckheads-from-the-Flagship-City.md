@@ -50,6 +50,8 @@ then there’s Sierra 193. what the fuck is this.
 
 All Railpower genset products are diesel-electrics, and all are usually rebuilt from EMD GP9s and GE B-Boats, although, in theory, you could turn ANY hood unit into a genset (although why would you turn an ES44AC into one if I see one I will ask if you are genuinely okay). 
 
+Can you tell this was made before Sierra 193 started testing? Because it was.
+
 ### Electricals
 
 This one is a little weird. I guess Railpower did their own electronics??? I have no clue. One thing that remains the same however is the traction motors, which is why it’s CRITICAL that you do research on the core unit too, and not just what you want from Railpower.
