@@ -100,8 +100,7 @@ now for the better stuff. this will not include exports. Maybe in the future I w
 * MRS-1
 
 ### Rebuilds (god why me)
-* Beep 🛠️
-* CF7 🛠️
+
 * F9PH 🛠️
 * F40PH-2C (ew) 🛠️
 * F40PH-3C (what the fuck) 🛠️
@@ -123,4 +122,3 @@ now for the better stuff. this will not include exports. Maybe in the future I w
 * GP49H-3 🛠️
 * SD20 🛠️
 * SD20-2 🛠️
-* SD26 🛠️
