@@ -17,13 +17,15 @@ So cut ALLLLLLLLLLLL the way to 2007, the U.S. is fucking dying because they did
 * [[BL21CG]]
 * [[BL36PH (Eagle)]]
 
-## Brush-Brookville-Sulzer (1957-1997) :no_entry:
+# Brush-Brookville-Sulzer (1957-1997) :no_entry:
 Let's say, in an alternate universe, in a similar fashion to MLW-US, which offered MLW products to the United States via Morrison-Knudsen, Brookville in some method gained the licenses from both Brush Traction and Sulzer to build their locomotives for the United States. This would probably last until 1997 when New Sulzer Diesel was sold to Wärtsilä and Brush stopped making their own locomotives.
-
+## Brush Traction
 * BT13A1A/BT13B/BT13C
-* BT20A1A/BT20B/BT20C
-* BT23A1A/BT23B/BT23C
-* BT25A1A/BT25B/BT25C
 * BT26A1A/BT26B/BT26C
 * [[BT27A1A]]/BT27B/BT27C
 * BT31B/BT31C
+
+## Sulzer
+* S20A1A/BT20B/BT20C
+* S23A1A/BT23B/BT23C
+* S25A1A/BT25B/BT25C
