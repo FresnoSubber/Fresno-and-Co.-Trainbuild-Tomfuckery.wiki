@@ -3,6 +3,7 @@ From the early diesel era to today, many railroads in the United States have tak
 # Real Railroads
 ## Atchison, Topeka, and Santa Fe (ATSF)
 * Beep 🛠️ 
+* CF7 🛠️
 * SF30B 🛠️ 
 * SF30C 🛠️ 
 
