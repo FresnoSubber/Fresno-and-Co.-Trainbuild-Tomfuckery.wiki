@@ -19,7 +19,7 @@ From the early diesel era to today, many railroads in the United States have tak
 
 # Fictional Railroads ⛔ 
 ## Amargosa and Death Valley (ADVR)
-* RS16TE
+* RS7TE
 
 ## Shasta Route
 * U28BE 🛠️
