@@ -22,7 +22,7 @@ Cut to 1968 and oh that’s the General Electric Company of Britain consuming EE
 * QR 1200 Class
 * QR 1250 Class
 * QR 1270 Class
-* QR 1300 Class
+* QR 1300 Class(https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/M195C-Phase-2)
 * QR 1600 Class
 * QR 1620 Class
 * QR 2350/2370 Classes
@@ -32,12 +32,12 @@ Cut to 1968 and oh that’s the General Electric Company of Britain consuming EE
 * SAR 900 Class
 * TGR X/XA Class
 * TGR Y Class
-* TGR Z Class
+* TGR Z Class(https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/M195C-Phase-2)
 * TGR ZA Class
 * WAGR C Class
 * WAGR H Class
 * WAGR K Class/GML3-9
-* WAGR KA/R/RA Classes
+* WAGR KA/R/RA Classes(https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/M195C-Phase-2) 
 
 # Export Locomotives
 * [JRC Class 81](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/DE750B)
