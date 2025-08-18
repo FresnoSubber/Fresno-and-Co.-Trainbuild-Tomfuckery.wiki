@@ -25,7 +25,7 @@ Cut to 1968 and oh that’s the General Electric Company of Britain consuming EE
 * [QR 1300 Class](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/M195C-Phase-2)
 * QR 1600 Class
 * QR 1620 Class
-* QR 2350/2370 Classes
+* [QR 2350/2370 Classes](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/ML255C)
 * SAR 350 Class
 * SAR 500 Class
 * SAR 800 Class
@@ -33,7 +33,7 @@ Cut to 1968 and oh that’s the General Electric Company of Britain consuming EE
 * TGR X/XA Class
 * TGR Y Class
 * [TGR Z Class](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/M195C-Phase-2)
-* TGR ZA Class
+* [TGR ZA Class](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/ML255C)
 * WAGR C Class
 * WAGR H Class
 * WAGR K Class/GML3-9
