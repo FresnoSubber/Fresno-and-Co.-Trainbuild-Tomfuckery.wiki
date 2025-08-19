@@ -6,9 +6,6 @@
 
 Insert BR’s Diesel History and BREL’s history here.
 
-## Pre-BREL
-* Class 08
-
 ## British Rail Engineering Limited
 * Class 41 (HSDT)
 * Class 43 (HST)
