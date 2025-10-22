@@ -170,6 +170,7 @@ As part of their 1957 locomotive catalogue revamp, EE changed their nomenclature
 
 ### Pre-1947
 * [[A1AA1A-DE]]
+* [[BB-DE]]
 
 ### 1947 Series
 * DE1290B/DE1290C
