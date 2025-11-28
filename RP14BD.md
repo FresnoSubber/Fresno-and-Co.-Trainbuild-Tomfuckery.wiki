@@ -64,7 +64,7 @@ Notes:
 
 (1): While most Railpower products use Deutz engines, Cummins engines such as QSK19s were available.
 
-(2): If the above applies to what you’re doing, the horsepower would be increased to 1400 Horsepower, as the QSK19s are rated for 700 HP each. The QSK19 also has a max generator current of 900 Amps, using the Marathon 572RDL.
+(2): If the above applies to what you’re doing, the horsepower would be increased to 1400 Horsepower, as the QSK19s are rated for 700 HP each. The QSK19 also has a max generator current of 855 Amps, using the Marathon 572RDL.
 
 (3): Depends on the core unit (Core specs based on the SW1500).
 
