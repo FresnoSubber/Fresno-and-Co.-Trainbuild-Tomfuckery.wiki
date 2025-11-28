@@ -58,7 +58,7 @@ Notes:
 
 (1): While most Railpower products use Deutz engines, Cummins engines such as QSK19s were available. After 2015, most Railpower units were STRICTLY QSK powered.
 
-(2): If the above applies to what you’re doing, the horsepower would be increased to 2100 Horsepower, as the QSK19s are rated for 700 HP each. The Max Generator Current would also be 900, as the QSK19s used the Stamford HCI554F.
+(2): If the above applies to what you’re doing, the horsepower would be increased to 2100 Horsepower, as the QSK19s are rated for 700 HP each. The Max Generator Current would also be 900, as the QSK19s used the Marathon 572RDL.
  
 (3): Multiply this by 3. Gensets had multiple generators and air compressors, hence their name.
 
