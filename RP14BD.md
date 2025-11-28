@@ -1,6 +1,6 @@
-![](http://www.trainweb.org/gensets/railpower/kcs/1401a.jpg)
+<img width="1024" height="702" alt="image" src="https://github.com/user-attachments/assets/b0d25b84-a45d-4978-81ca-fc9c93fda539" />
 
-_KCS sent their GG20Bs back to Railpower to convert them to RP14BDs. This was one of them. Photo Credit: Bob Heathorn_
+_KCS sent their GG20Bs back to Railpower to convert them to RP14BDs. This was one of them. Photo Credit: Joe Rogers_
 
 The RP14BD is a more economical alternative to the successful RP20BD. However, more economical in this case meant less powerful and more prone to grenading themselves.
 
