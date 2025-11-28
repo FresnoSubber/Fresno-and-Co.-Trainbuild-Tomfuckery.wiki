@@ -1,6 +1,6 @@
-![](http://www.trainweb.org/gensets/railpower/upy/896a.jpg)
+<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/7b3867d0-a5ec-43d6-8217-e3cf2f6aac55" />
 
-_Passing through a winter wonderland in Ontario, this UP RP20CD, fresh from Railpower's Saint-Jean-sur-Richelieu plant, is pulled dead on this CP train, on its way to Roseville for the beginning of its operating life. Photo Credit: Bob Heathorn_
+_Passing through a winter wonderland in Ontario, this UP RP20CD, fresh from CAD's Saint-Jean-sur-Richelieu plant, is pulled dead on this CP train, on its way to Roseville for the beginning of its operating life. Photo Credit: Bob Heathorn_
 
 While not as widespread as their 4 axle counterparts, the RP20CD were essentially heavier duty versions of those. 17 units were built for 3 railroads. UP with 13, CSX with 3, and NS with a single example. 
 
