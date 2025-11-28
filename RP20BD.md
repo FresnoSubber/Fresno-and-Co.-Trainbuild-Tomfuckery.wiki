@@ -1,6 +1,6 @@
 <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/de91a4d0-2e49-4b55-b68f-526e37869081" />
 
-_A then-freshly converted Union Pacific RP20BD, formerly a B23-7, at Railpower’s facility in Lachine, Quebec. This unit would be sent to Houston for service in UP’s Englewood Yard. Photo Credit: Marc Caya._
+_A then-freshly converted Union Pacific RP20BD, formerly a B23-7, at CAD’s facility in Lachine, Quebec. This unit would be sent to Houston for service in UP’s Englewood Yard. Photo Credit: Marc Caya._
 
 
 
