@@ -47,7 +47,7 @@ Notes:
 
 (1): While most Railpower products use Deutz engines, Cummins engines such as QSK19s were available.
 
-(2): If the above applies to what you’re doing, the horsepower would be increased to 700 Horsepower, as the QSK19s are rated for 700 HP each. The Generator Current would also be 900, as the QSK19 generator set uses the Stamford HCI554F.
+(2): If the above applies to what you’re doing, the horsepower would be increased to 700 Horsepower, as the QSK19s are rated for 700 HP each. The Generator Current would also be 900, as the QSK19 generator set uses the Marathon 572RDL.
 
 (3): Look up the specs of the donor unit for these (Specs are based off of early EMD Switchers).
 
