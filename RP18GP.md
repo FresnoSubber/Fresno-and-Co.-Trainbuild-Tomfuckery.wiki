@@ -20,7 +20,7 @@ The RP18GP can be somewhat considered as a spiritual successor to the RP20BD, or
 
 | Electrical System  |-|
 | ------------- | ------------- |
-| Generator Max Current  | 900 Amps (2)|
+| Generator Max Current  | 855 Amps (2)|
 | Max TM Current  | 2350 Amps (1)|
 | Max Continuous TM Current | 920 Amps (1)|
 | Traction Motor Type | DC |
