@@ -64,7 +64,7 @@ now for the better stuff. this will not include exports. Maybe in the future I w
 * BL2
 * DH2
 * E3/E4/E5/E6
-* E7
+* [E7](https://github.com/MagnumMacKivler/RLCPT2/wiki/E7)
 * FT
 * F2/F3
 * FL9
