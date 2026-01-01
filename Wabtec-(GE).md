@@ -15,4 +15,4 @@ In 2019, Wabtec acquired GE Transportation. Basically anything you hear come fro
 * [[BEL44AC]] (stupid fucking battery powered thing)
 
 # General Electric
-* SL-80/SL-100/[[SL-144]]
+* SL-80/SL-110/[[SL-144]]
