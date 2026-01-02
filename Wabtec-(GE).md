@@ -11,8 +11,7 @@ In 2019, Wabtec acquired GE Transportation. Basically anything you hear come fro
 
 
 # a reason to nuke erie 
-
 * [[BEL44AC]] (stupid fucking battery powered thing)
 
 # General Electric
-* SL-80/SL-110/[[SL-144]]
+* [SL-80](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/SL-80)/[SL-110](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/SL-110)/[SL-144](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/SL-144)
