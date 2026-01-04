@@ -6,7 +6,7 @@ _Insert some info 'n' shit here_
 ## RLC PT2 Specific Information
 | General Info | - |
 | - | - |
-| Battery Pack | 7MWh |
+| Battery Pack | 7MWh (Wabtec FLXdrive) |
 | Power Output | 4,240hp |
 | Truck Type | GE Hi-Ad (1) |
 | Axles | 6 |
