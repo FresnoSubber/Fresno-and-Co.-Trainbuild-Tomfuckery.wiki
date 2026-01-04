@@ -38,7 +38,7 @@ _Insert some info 'n' shit here_
 | Head End Power (HEP) | No |
 | HEP Consumption | N/A |
 | HEP Stand By/Run Mode | N/A |
-| Load Ramp Speed | 1A/Tick |
+| Load Ramp Speed | 0.5A/Tick |
 | TM Overload Protection | N/A |
 | Starter Mode | Fully Automatic Start |
 | Air Brake Schedule | 26-L |
