@@ -6,12 +6,11 @@ Wabtec is the merger between WABCO and Motive Power Incorporated (previously Mor
 
 In 2019, Wabtec acquired GE Transportation. Basically anything you hear come from GE is Wabtec’s doing. Wabtec’s like a slightly less terrible Progress Rail. 
 
-# Locomotives
-* SD23T4 (ET23DCM)
+# Battery-Electric Locomotives
+* [FXH70C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/FXH70C)
 
+# Rebuilds
+* ET23DCM 🛠
 
-# a reason to nuke erie 
-* [[BEL44AC]] (stupid fucking battery powered thing)
-
-# General Electric
+# Switchers
 * [SL-80](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/SL-80)/[SL-110](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/SL-110)/[SL-144](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/SL-144)
