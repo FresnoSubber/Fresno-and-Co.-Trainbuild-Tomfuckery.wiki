@@ -28,7 +28,7 @@ the fuckheads ruin everything they touch. makes hamilton and turner roll in thei
 
 ## reasons to nuke muncie 
 * SD40JR
-* SD70J
+* [SD70J](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/SD70J)
 * SD70J-BB (Export)
 * GT38JB (Export)
 * GT38JC (Export)
