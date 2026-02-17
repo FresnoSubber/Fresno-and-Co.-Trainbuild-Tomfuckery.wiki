@@ -19,12 +19,13 @@ the fuckheads ruin everything they touch. makes hamilton and turner roll in thei
 
 ## Rebuilds
 * [GP2xECO](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/GP2xECO) 🛠
-* [[SD3xECO]] 🛠️
+* [[SD3xECO]] 🛠
+* [[SD70ACC]]/SD75IACC 🛠
 * [[SD70ACU]] 🛠
 * SD80ACU 📄
 * GBRf Class 69 🛠 (EMD JT42CMR)
-* [[SD70MAC-H]] 🛠️
-* 24B (GP22T4)🛠️
+* [[SD70MAC-H]] 🛠
+* 24B (GP22T4) 🛠
 
 ## reasons to nuke muncie 
 * SD40JR
