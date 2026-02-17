@@ -1,3 +1,6 @@
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/d6bb3502-6527-4edf-8063-5524179a8d02" />
+_NS 1800, the very first of the SD70ACCs, arrives at Chicago about a week after it left NS's Altoona Shops. Photo Credit: Trains Magazine_
+
 ## RLC PT2 Specific Information
 | General Info | - |
 | - | - |
