@@ -17,9 +17,9 @@ _SD70ACe demonstrator EMDX 1201 stands still with NS 055 at Huntingburg, IN on O
 ***
 | Electrical System | - |
 | - | - |
-| Alternator Max Current | 11,460A (3) |
-| Max Traction Motor (TM) Current | 1,910A (3) |
-| Max Continuous TM Current | 1,910A (3) |
+| Alternator Max Current | 8,100A (3) |
+| Max Traction Motor (TM) Current | 1,350A (3) |
+| Max Continuous TM Current | 1,350A (3) |
 | Traction Motor Type | AC (EMD A3432) |
 | Factor Of Adhesion | 46.3% ⚠ |
 | Transition Mode | Automatic, no Selector |
@@ -28,8 +28,8 @@ _SD70ACe demonstrator EMDX 1201 stands still with NS 055 at Huntingburg, IN on O
 | Alternator Transition | No |
 | Traction Control | ETC |
 | Dynamic Braking (DB) Mode (if used) | Electric Blowers (4) |
-| DB Max Current | 1,910A ⚠ |
-| DB Max Continuous Current | 1,910A ⚠ |
+| DB Max Current | 1,350A ⚠ |
+| DB Max Continuous Current | 1,350A ⚠ |
 | Blended Braking | No |
 ***
 | Miscellaneous | - |
