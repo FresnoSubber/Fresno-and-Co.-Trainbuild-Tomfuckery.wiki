@@ -1,6 +1,6 @@
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/487b02e1-88b0-47a0-addf-cf2c1c85d7f1" />
+<img width="1024" height="703" alt="image" src="https://github.com/user-attachments/assets/710dd2d1-81b1-4e74-857d-e324291beed6" />
 
-_NS 1800, the very first of the SD70ACCs, arrives at Chicago about a week after it left NS's Altoona Shops. Photo Credit: Trains Magazine_
+_NS 1800, the very first of the SD70ACCs, trailing on an intermodal run in Jacksonville, Florida. Photo Credit: Trains Magazine_
 
 ## RLC PT2 Specific Information
 | General Info | - |
