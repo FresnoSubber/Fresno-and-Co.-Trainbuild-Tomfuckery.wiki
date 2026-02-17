@@ -12,9 +12,10 @@ From the early diesel era to today, many railroads in the United States have tak
 * Centercab Diesels
 
 ## Milwaukee Road
+* Diesel Electric Motor Cars
 
 ## Norfolk Southern
-* SD70ACC
+* [[SD70ACC]] 🛠️
 
 ## Texas & Northern
 * S2m
