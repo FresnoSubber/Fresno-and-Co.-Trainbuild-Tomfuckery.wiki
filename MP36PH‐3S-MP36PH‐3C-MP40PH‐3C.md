@@ -20,7 +20,7 @@ MPI went out of their way to make 5 different units for railroads to choose from
 ***
 | Electrical System | - |
 | - | - |
-| Alternator Max Current | 6,600A (EMD D78(BTR)) |
+| Alternator Max Current | 6,600A |
 | Max Traction Motor (TM) Current | 1,650A |
 | Max Continuous TM Current | 1,205A |
 | Traction Motor Type | DC (EMD D78(BTR)) |
