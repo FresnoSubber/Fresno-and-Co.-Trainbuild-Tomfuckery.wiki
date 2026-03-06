@@ -7,6 +7,11 @@ Produced in 2003, the world needed a new(er) passenger rail equipment to go up a
 
 MPI went out of their way to make 5 different units for railroads to choose from, three of which will be spoken here
 
+The MP36PH-3S was originally purchased by Metra for their Chicago area lines in 2003, those units having around 3,600hp
+
+The MP36PH-3C was similar to the 3S, with the exception of instead of shaft-driven head end power, it was a discrete Head End Generator. This variant was also built in 2003.
+
+The final _normal_ variant, is the MP40PH-3C, created between 2007 and 2008, it is the same rough design of the MP36, but instead of 3600hp, it was given 4000hp, cause, ya know, you kinda need 4000hp to pull **12 bi-levels at 93MP/H (150km/h for my non-Americans)**.
 
 ## RLC PT2 Specific Information
 | General Info | - |
