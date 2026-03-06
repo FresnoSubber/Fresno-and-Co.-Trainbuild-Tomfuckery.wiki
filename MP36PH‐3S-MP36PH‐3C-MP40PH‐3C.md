@@ -1,3 +1,6 @@
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/GO_locomotive_623_outside_Union_Station.jpg/1280px-GO_locomotive_623_outside_Union_Station.jpg)
+_GO Transit 623 Departing Toronto Union Station_
+
 The **M**otive **P**ower **I**ndustries MPXpress MP36PH-3S, MP36PH-3C and MP40PH-3C, are streamlined bullet like passenger locomotives, which from a distance, look like the F59PHI, but do not confuse them for that, they are better looking.
 
 Produced in 2003, the world needed a new(er) passenger rail equipment to go up against the now aging EMD F59PH(I) units, and the EMD F40PHs. 
