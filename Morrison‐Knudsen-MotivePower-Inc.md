@@ -27,7 +27,6 @@
 ## MPXpress Series
 * MP32PH-Q
 * [MP36PH-3S/MP36PH-3C/MP40PH-3C]
-(https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/MP36PH-3S)
 * MP54AC
 
 ## MotivePower Products
