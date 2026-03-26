@@ -4,4 +4,4 @@ Insert CRRC history here and something about a failure to deliver shit on time a
 
 ## There's these things but like you can only do one of them so far.
 * [ZJ1](https://github.com/FresnoSubber/Trainbuild-Tomfuckery/wiki/ZJ1) ⛔
-* [ZJ2](https://github.com/FresnoSubber/Trainbuild-Tomfuckery/wiki/NJM2) ⛔
+* [ZJ2](https://github.com/FresnoSubber/Trainbuild-Tomfuckery/wiki/ZJ2) ⛔
