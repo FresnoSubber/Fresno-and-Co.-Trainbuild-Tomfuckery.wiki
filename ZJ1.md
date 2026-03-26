@@ -1,5 +1,5 @@
 ![SDA1 and SDA2 but given major steroids](https://github.com/user-attachments/assets/f4cd044c-bfb3-46af-9ca0-e0f7f28f29a1)
-_Together at long last. Three NJM1s owned by two Australian customers and one American customer, Westralia Transportation, Sacramento Southeastern and Victoria National, sit next to each other at Sunset Gulch's Wolfram Yard to have their group photo taken. Another SSE unit can be seen on the left._
+_Together at long last. Three ZJ1s owned by two Australian customers and one American customer, Westralia Transportation, Sacramento Southeastern and Victoria National, sit next to each other at Sunset Gulch's Wolfram Yard to have their group photo taken. Another SSE unit can be seen on the left._
 
 The **Z**hòngxíng yùnshū **J**iāoliúdiàn **1** (literally: heavy haul, Alternating Current, Type 1) is a 4,250hp diesel-electric locomotive built by the China Railway Rolling Stock Corporation (CRRC) and their predecessor, the China South Locomotive & Rolling Stock Corporation (CSR) from 2011 to the current day.
 
