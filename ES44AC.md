@@ -21,7 +21,7 @@ _Brand new UP 7392 passes Hesperia, CA on Sunday, April 19th, 2009. UP denote th
 | Max Traction Motor (TM) Current | 1,120A (3) |
 | Max Continuous TM Current | 1,120A (3) |
 | Traction Motor Type | AC (GE 5GEB132B) |
-| Factor Of Adhesion | 46.8% (2) |
+| Factor Of Adhesion | 43.6% (2) ⚠ |
 | Transition Mode | Automatic, no Selector |
 | Transition Groups | 1 |
 | Transition Shunts | 1 |
@@ -48,6 +48,6 @@ _Brand new UP 7392 passes Hesperia, CA on Sunday, April 19th, 2009. UP denote th
 ### Notes
 (1) Could also be ordered with GE's Steerable truck.
 
-(2) Ballasting to 432,000lbs creates an ES44AH, which has an adhesion factor of 47.4%.
+(2) Ballasting to 432,000lbs creates an ES44AH, which has an adhesion factor of 47.4%. Another value I've found is 46.8%.
 
 (3) AC electrical gear is three-phase. Values shown here is for a single phase; the value used by RLC PT2 should be 3 times the value shown. This is done by typing "*3" (without quotes) after the number value when editing the locomotive config in the E2 editor. TM values shown are for a GE B22 which is similar to the B132Bs found on these locomotives.
