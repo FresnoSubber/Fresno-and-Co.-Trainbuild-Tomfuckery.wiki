@@ -181,7 +181,7 @@ As part of their 1957 locomotive catalogue revamp, EE changed their nomenclature
 * DE2045B/DE2045C
 
 ### 1957 Series
-* M139B/M139C `[1957-1959]`
+* M139B/[[M139C]] `[1957-1959]`
 * M153B/M153C `[1960-1967]`
 * [[M195B]]/[M195C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/M195C-Phase-1) `[1960-1967]`
 * M204B/M204C `[1957-1961]`
