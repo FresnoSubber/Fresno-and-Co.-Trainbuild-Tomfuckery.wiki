@@ -8,6 +8,7 @@ On February 25th, 2019, Wabtec acquired GE Transportation. Basically anything yo
 
 # FLX Drive (Battery-Electric Locomotives)
 * [FXH70C](https://github.com/FresnoSubber/Fresno-and-Co.-Trainbuild-Tomfuckery/wiki/FXH70C)
+* FLXSwitch (temporary filler name for the UP Units)
 
 # Diesel-Electric Locomotives
 ### Universal Series (U-Boats)
