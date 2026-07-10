@@ -34,8 +34,8 @@ Today, BNSF made sure those things never saw the light of day ever again, NS 212
 | Electrical System  |-|
 | ------------- | ------------- |
 | Generator Max Current  | 735 Amps (2)(4)|
-| Max TM Current  | 1500 Amps (3)(4)|
-| Max Continuous TM Current | 1050 Amps (3)(4)|
+| Max TM Current  | 1500 Amps (3)|
+| Max Continuous TM Current | 1050 Amps (3)|
 | Traction Motor Type | DC |
 |Adhesion| 25% |
 |Transition Mode| Automatic with no Selector|
