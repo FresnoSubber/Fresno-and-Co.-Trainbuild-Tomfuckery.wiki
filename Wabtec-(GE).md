@@ -11,6 +11,11 @@ On February 25th, 2019, Wabtec acquired GE Transportation. Basically anything yo
 * [[FXS27C]]
 
 # Diesel-Electric Locomotives
+
+### Pre-Universal Series (Tonners)
+* 44-ton
+* [[70-ton]]
+
 ### Universal Series (U-Boats)
 * UD18
 * U25B/U25C
